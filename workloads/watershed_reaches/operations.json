@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "watershed_reaches-threshold-10",
+    "walker": "FlowAudit",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "watershed_reaches-threshold-25",
+    "walker": "FlowAudit",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "watershed_reaches-threshold-50",
+    "walker": "FlowAudit",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

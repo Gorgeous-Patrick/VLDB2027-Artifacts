@@ -1,0 +1,20 @@
+[
+  {
+    "op_id": "expand_root",
+    "walker": "ConceptSetRead",
+    "body": {},
+    "target_key": "set:0"
+  },
+  {
+    "op_id": "expand_shared",
+    "walker": "ConceptSetRead",
+    "body": {},
+    "target_key": "set:1"
+  },
+  {
+    "op_id": "expand_leaf",
+    "walker": "ConceptSetRead",
+    "body": {},
+    "target_key": "leaf:0"
+  }
+]

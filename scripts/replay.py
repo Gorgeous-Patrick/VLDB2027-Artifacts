@@ -3,6 +3,7 @@ from pathlib import Path
 import os
 os.environ.setdefault("MPLBACKEND", "Agg")
 from verify import DATA, SUPP, verify, read
+from tables import build
 import matplotlib.pyplot as plt
 from plot_read_grouping import plot as grouping
 from plot_protocol_comparison import draw as comparison
@@ -16,6 +17,7 @@ def main():
     verify()
     out = DATA.parent / "out"
     out.mkdir(exist_ok=True)
+    build(out)
     with plt.rc_context():
         grouping(DATA, out)
     for exchanges in [False, True]:

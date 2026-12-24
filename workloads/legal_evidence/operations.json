@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "legal_evidence-threshold-10",
+    "walker": "EvidenceReview",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "legal_evidence-threshold-25",
+    "walker": "EvidenceReview",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "legal_evidence-threshold-50",
+    "walker": "EvidenceReview",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "op_id": "trash-readwrite",
+    "walker": "FolderTrashWorkflow",
+    "target_key": "folder:0",
+    "body": {
+      "new_trashed": true,
+      "target_id": "e556037671e14e08813d3c2cbcf62fe9"
+    }
+  }
+]

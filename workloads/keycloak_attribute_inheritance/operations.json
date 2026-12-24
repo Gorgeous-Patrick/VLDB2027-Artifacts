@@ -1,0 +1,47 @@
+[
+  {
+    "op_id": "local",
+    "walker": "AttributeRead",
+    "target_key": "user:0",
+    "body": {
+      "attribute_name": "local",
+      "aggregate": false
+    }
+  },
+  {
+    "op_id": "near",
+    "walker": "AttributeRead",
+    "target_key": "user:0",
+    "body": {
+      "attribute_name": "near",
+      "aggregate": false
+    }
+  },
+  {
+    "op_id": "distant",
+    "walker": "AttributeRead",
+    "target_key": "user:0",
+    "body": {
+      "attribute_name": "distant",
+      "aggregate": false
+    }
+  },
+  {
+    "op_id": "absent",
+    "walker": "AttributeRead",
+    "target_key": "user:0",
+    "body": {
+      "attribute_name": "absent",
+      "aggregate": false
+    }
+  },
+  {
+    "op_id": "aggregate",
+    "walker": "AttributeRead",
+    "target_key": "user:0",
+    "body": {
+      "attribute_name": "shared",
+      "aggregate": true
+    }
+  }
+]

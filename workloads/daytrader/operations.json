@@ -1,0 +1,7 @@
+[
+  {
+    "op_id": "portfolio",
+    "walker": "PortfolioRead",
+    "payload": {}
+  }
+]

@@ -1,0 +1,5829 @@
+{
+  "nodes": [
+    {
+      "id": "group:4:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:21",
+        "port_order": 4,
+        "parent_key": "group:4:22"
+      }
+    },
+    {
+      "id": "group:5:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:7",
+        "port_order": 5,
+        "parent_key": "group:5:8"
+      }
+    },
+    {
+      "id": "group:5:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:36",
+        "port_order": 5,
+        "parent_key": "group:5:37"
+      }
+    },
+    {
+      "id": "group:6:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:10",
+        "port_order": 6,
+        "parent_key": "group:6:11"
+      }
+    },
+    {
+      "id": "group:3:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:5",
+        "port_order": 3,
+        "parent_key": "group:3:6"
+      }
+    },
+    {
+      "id": "group:0:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:0",
+        "port_order": 0,
+        "parent_key": "group:0:1"
+      }
+    },
+    {
+      "id": "group:7:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:27",
+        "port_order": 7,
+        "parent_key": "group:7:28"
+      }
+    },
+    {
+      "id": "group:0:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:9",
+        "port_order": 0,
+        "parent_key": "group:0:10"
+      }
+    },
+    {
+      "id": "group:5:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:22",
+        "port_order": 5,
+        "parent_key": "group:5:23"
+      }
+    },
+    {
+      "id": "group:0:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:43",
+        "port_order": 0,
+        "parent_key": "group:0:44"
+      }
+    },
+    {
+      "id": "group:4:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:15",
+        "port_order": 4,
+        "parent_key": "group:4:16"
+      }
+    },
+    {
+      "id": "group:5:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:0",
+        "port_order": 5,
+        "parent_key": "group:5:1"
+      }
+    },
+    {
+      "id": "group:0:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:41",
+        "port_order": 0,
+        "parent_key": "group:0:42"
+      }
+    },
+    {
+      "id": "group:3:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:42",
+        "port_order": 3,
+        "parent_key": "group:3:43"
+      }
+    },
+    {
+      "id": "group:4:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:33",
+        "port_order": 4,
+        "parent_key": "group:4:34"
+      }
+    },
+    {
+      "id": "group:3:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:18",
+        "port_order": 3,
+        "parent_key": "group:3:19"
+      }
+    },
+    {
+      "id": "group:7:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:46",
+        "port_order": 7,
+        "parent_key": "group:7:47"
+      }
+    },
+    {
+      "id": "group:0:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:36",
+        "port_order": 0,
+        "parent_key": "group:0:37"
+      }
+    },
+    {
+      "id": "group:1:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:25",
+        "port_order": 1,
+        "parent_key": "group:1:26"
+      }
+    },
+    {
+      "id": "group:3:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:44",
+        "port_order": 3,
+        "parent_key": "group:3:45"
+      }
+    },
+    {
+      "id": "group:0:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:7",
+        "port_order": 0,
+        "parent_key": "group:0:8"
+      }
+    },
+    {
+      "id": "attribute:3",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:3",
+        "name": "near",
+        "value": "first-parent",
+        "position": 3
+      }
+    },
+    {
+      "id": "group:6:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:46",
+        "port_order": 6,
+        "parent_key": "group:6:47"
+      }
+    },
+    {
+      "id": "group:3:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:34",
+        "port_order": 3,
+        "parent_key": "group:3:35"
+      }
+    },
+    {
+      "id": "group:5:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:47",
+        "port_order": 5,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:1:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:38",
+        "port_order": 1,
+        "parent_key": "group:1:39"
+      }
+    },
+    {
+      "id": "group:2:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:35",
+        "port_order": 2,
+        "parent_key": "group:2:36"
+      }
+    },
+    {
+      "id": "attribute:11",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:11",
+        "name": "shared",
+        "value": "team-1",
+        "position": 11
+      }
+    },
+    {
+      "id": "group:3:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:12",
+        "port_order": 3,
+        "parent_key": "group:3:13"
+      }
+    },
+    {
+      "id": "group:6:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:2",
+        "port_order": 6,
+        "parent_key": "group:6:3"
+      }
+    },
+    {
+      "id": "group:1:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:35",
+        "port_order": 1,
+        "parent_key": "group:1:36"
+      }
+    },
+    {
+      "id": "group:3:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:24",
+        "port_order": 3,
+        "parent_key": "group:3:25"
+      }
+    },
+    {
+      "id": "group:2:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:45",
+        "port_order": 2,
+        "parent_key": "group:2:46"
+      }
+    },
+    {
+      "id": "group:4:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:6",
+        "port_order": 4,
+        "parent_key": "group:4:7"
+      }
+    },
+    {
+      "id": "attribute:5",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:5",
+        "name": "shared",
+        "value": "user",
+        "position": 5
+      }
+    },
+    {
+      "id": "group:1:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:9",
+        "port_order": 1,
+        "parent_key": "group:1:10"
+      }
+    },
+    {
+      "id": "group:7:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:40",
+        "port_order": 7,
+        "parent_key": "group:7:41"
+      }
+    },
+    {
+      "id": "group:5:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:1",
+        "port_order": 5,
+        "parent_key": "group:5:2"
+      }
+    },
+    {
+      "id": "group:7:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:14",
+        "port_order": 7,
+        "parent_key": "group:7:15"
+      }
+    },
+    {
+      "id": "group:3:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:31",
+        "port_order": 3,
+        "parent_key": "group:3:32"
+      }
+    },
+    {
+      "id": "group:7:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:12",
+        "port_order": 7,
+        "parent_key": "group:7:13"
+      }
+    },
+    {
+      "id": "group:1:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:27",
+        "port_order": 1,
+        "parent_key": "group:1:28"
+      }
+    },
+    {
+      "id": "group:2:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:41",
+        "port_order": 2,
+        "parent_key": "group:2:42"
+      }
+    },
+    {
+      "id": "group:7:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:20",
+        "port_order": 7,
+        "parent_key": "group:7:21"
+      }
+    },
+    {
+      "id": "group:3:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:10",
+        "port_order": 3,
+        "parent_key": "group:3:11"
+      }
+    },
+    {
+      "id": "group:4:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:31",
+        "port_order": 4,
+        "parent_key": "group:4:32"
+      }
+    },
+    {
+      "id": "group:4:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:27",
+        "port_order": 4,
+        "parent_key": "group:4:28"
+      }
+    },
+    {
+      "id": "group:3:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:8",
+        "port_order": 3,
+        "parent_key": "group:3:9"
+      }
+    },
+    {
+      "id": "group:0:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:32",
+        "port_order": 0,
+        "parent_key": "group:0:33"
+      }
+    },
+    {
+      "id": "group:1:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:5",
+        "port_order": 1,
+        "parent_key": "group:1:6"
+      }
+    },
+    {
+      "id": "group:4:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:47",
+        "port_order": 4,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:4:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:39",
+        "port_order": 4,
+        "parent_key": "group:4:40"
+      }
+    },
+    {
+      "id": "group:0:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:37",
+        "port_order": 0,
+        "parent_key": "group:0:38"
+      }
+    },
+    {
+      "id": "group:2:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:46",
+        "port_order": 2,
+        "parent_key": "group:2:47"
+      }
+    },
+    {
+      "id": "group:7:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:42",
+        "port_order": 7,
+        "parent_key": "group:7:43"
+      }
+    },
+    {
+      "id": "group:5:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:11",
+        "port_order": 5,
+        "parent_key": "group:5:12"
+      }
+    },
+    {
+      "id": "group:2:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:22",
+        "port_order": 2,
+        "parent_key": "group:2:23"
+      }
+    },
+    {
+      "id": "group:6:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:34",
+        "port_order": 6,
+        "parent_key": "group:6:35"
+      }
+    },
+    {
+      "id": "group:0:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:27",
+        "port_order": 0,
+        "parent_key": "group:0:28"
+      }
+    },
+    {
+      "id": "group:2:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:31",
+        "port_order": 2,
+        "parent_key": "group:2:32"
+      }
+    },
+    {
+      "id": "group:0:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:39",
+        "port_order": 0,
+        "parent_key": "group:0:40"
+      }
+    },
+    {
+      "id": "group:2:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:32",
+        "port_order": 2,
+        "parent_key": "group:2:33"
+      }
+    },
+    {
+      "id": "group:5:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:25",
+        "port_order": 5,
+        "parent_key": "group:5:26"
+      }
+    },
+    {
+      "id": "group:1:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:0",
+        "port_order": 1,
+        "parent_key": "group:1:1"
+      }
+    },
+    {
+      "id": "group:1:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:18",
+        "port_order": 1,
+        "parent_key": "group:1:19"
+      }
+    },
+    {
+      "id": "group:6:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:20",
+        "port_order": 6,
+        "parent_key": "group:6:21"
+      }
+    },
+    {
+      "id": "group:1:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:47",
+        "port_order": 1,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:0:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:24",
+        "port_order": 0,
+        "parent_key": "group:0:25"
+      }
+    },
+    {
+      "id": "group:6:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:23",
+        "port_order": 6,
+        "parent_key": "group:6:24"
+      }
+    },
+    {
+      "id": "attribute:14",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:14",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 14
+      }
+    },
+    {
+      "id": "group:1:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:16",
+        "port_order": 1,
+        "parent_key": "group:1:17"
+      }
+    },
+    {
+      "id": "group:1:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:3",
+        "port_order": 1,
+        "parent_key": "group:1:4"
+      }
+    },
+    {
+      "id": "group:6:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:39",
+        "port_order": 6,
+        "parent_key": "group:6:40"
+      }
+    },
+    {
+      "id": "group:3:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:46",
+        "port_order": 3,
+        "parent_key": "group:3:47"
+      }
+    },
+    {
+      "id": "group:2:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:8",
+        "port_order": 2,
+        "parent_key": "group:2:9"
+      }
+    },
+    {
+      "id": "group:0:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:29",
+        "port_order": 0,
+        "parent_key": "group:0:30"
+      }
+    },
+    {
+      "id": "group:1:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:22",
+        "port_order": 1,
+        "parent_key": "group:1:23"
+      }
+    },
+    {
+      "id": "group:5:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:19",
+        "port_order": 5,
+        "parent_key": "group:5:20"
+      }
+    },
+    {
+      "id": "group:7:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:9",
+        "port_order": 7,
+        "parent_key": "group:7:10"
+      }
+    },
+    {
+      "id": "group:7:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:43",
+        "port_order": 7,
+        "parent_key": "group:7:44"
+      }
+    },
+    {
+      "id": "group:5:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:4",
+        "port_order": 5,
+        "parent_key": "group:5:5"
+      }
+    },
+    {
+      "id": "group:1:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:26",
+        "port_order": 1,
+        "parent_key": "group:1:27"
+      }
+    },
+    {
+      "id": "group:3:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:33",
+        "port_order": 3,
+        "parent_key": "group:3:34"
+      }
+    },
+    {
+      "id": "group:6:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:6",
+        "port_order": 6,
+        "parent_key": "group:6:7"
+      }
+    },
+    {
+      "id": "group:0:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:8",
+        "port_order": 0,
+        "parent_key": "group:0:9"
+      }
+    },
+    {
+      "id": "group:1:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:15",
+        "port_order": 1,
+        "parent_key": "group:1:16"
+      }
+    },
+    {
+      "id": "group:5:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:3",
+        "port_order": 5,
+        "parent_key": "group:5:4"
+      }
+    },
+    {
+      "id": "group:4:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:37",
+        "port_order": 4,
+        "parent_key": "group:4:38"
+      }
+    },
+    {
+      "id": "group:5:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:39",
+        "port_order": 5,
+        "parent_key": "group:5:40"
+      }
+    },
+    {
+      "id": "group:1:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:14",
+        "port_order": 1,
+        "parent_key": "group:1:15"
+      }
+    },
+    {
+      "id": "attribute:16",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:16",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 16
+      }
+    },
+    {
+      "id": "group:2:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:1",
+        "port_order": 2,
+        "parent_key": "group:2:2"
+      }
+    },
+    {
+      "id": "group:0:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:4",
+        "port_order": 0,
+        "parent_key": "group:0:5"
+      }
+    },
+    {
+      "id": "group:1:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:46",
+        "port_order": 1,
+        "parent_key": "group:1:47"
+      }
+    },
+    {
+      "id": "group:7:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:2",
+        "port_order": 7,
+        "parent_key": "group:7:3"
+      }
+    },
+    {
+      "id": "group:4:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:7",
+        "port_order": 4,
+        "parent_key": "group:4:8"
+      }
+    },
+    {
+      "id": "group:2:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:11",
+        "port_order": 2,
+        "parent_key": "group:2:12"
+      }
+    },
+    {
+      "id": "group:1:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:19",
+        "port_order": 1,
+        "parent_key": "group:1:20"
+      }
+    },
+    {
+      "id": "group:1:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:44",
+        "port_order": 1,
+        "parent_key": "group:1:45"
+      }
+    },
+    {
+      "id": "group:1:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:24",
+        "port_order": 1,
+        "parent_key": "group:1:25"
+      }
+    },
+    {
+      "id": "group:2:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:24",
+        "port_order": 2,
+        "parent_key": "group:2:25"
+      }
+    },
+    {
+      "id": "group:6:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:7",
+        "port_order": 6,
+        "parent_key": "group:6:8"
+      }
+    },
+    {
+      "id": "group:0:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:35",
+        "port_order": 0,
+        "parent_key": "group:0:36"
+      }
+    },
+    {
+      "id": "group:3:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:14",
+        "port_order": 3,
+        "parent_key": "group:3:15"
+      }
+    },
+    {
+      "id": "group:5:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:24",
+        "port_order": 5,
+        "parent_key": "group:5:25"
+      }
+    },
+    {
+      "id": "group:3:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:19",
+        "port_order": 3,
+        "parent_key": "group:3:20"
+      }
+    },
+    {
+      "id": "group:5:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:20",
+        "port_order": 5,
+        "parent_key": "group:5:21"
+      }
+    },
+    {
+      "id": "group:3:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:32",
+        "port_order": 3,
+        "parent_key": "group:3:33"
+      }
+    },
+    {
+      "id": "group:4:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:24",
+        "port_order": 4,
+        "parent_key": "group:4:25"
+      }
+    },
+    {
+      "id": "group:2:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:29",
+        "port_order": 2,
+        "parent_key": "group:2:30"
+      }
+    },
+    {
+      "id": "group:1:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:43",
+        "port_order": 1,
+        "parent_key": "group:1:44"
+      }
+    },
+    {
+      "id": "group:1:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:39",
+        "port_order": 1,
+        "parent_key": "group:1:40"
+      }
+    },
+    {
+      "id": "group:3:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:27",
+        "port_order": 3,
+        "parent_key": "group:3:28"
+      }
+    },
+    {
+      "id": "attribute:24",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:24",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 24
+      }
+    },
+    {
+      "id": "group:3:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:38",
+        "port_order": 3,
+        "parent_key": "group:3:39"
+      }
+    },
+    {
+      "id": "group:7:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:4",
+        "port_order": 7,
+        "parent_key": "group:7:5"
+      }
+    },
+    {
+      "id": "group:2:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:2",
+        "port_order": 2,
+        "parent_key": "group:2:3"
+      }
+    },
+    {
+      "id": "group:3:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:23",
+        "port_order": 3,
+        "parent_key": "group:3:24"
+      }
+    },
+    {
+      "id": "group:3:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:21",
+        "port_order": 3,
+        "parent_key": "group:3:22"
+      }
+    },
+    {
+      "id": "group:5:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:6",
+        "port_order": 5,
+        "parent_key": "group:5:7"
+      }
+    },
+    {
+      "id": "group:4:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:26",
+        "port_order": 4,
+        "parent_key": "group:4:27"
+      }
+    },
+    {
+      "id": "group:4:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:36",
+        "port_order": 4,
+        "parent_key": "group:4:37"
+      }
+    },
+    {
+      "id": "group:0:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:5",
+        "port_order": 0,
+        "parent_key": "group:0:6"
+      }
+    },
+    {
+      "id": "group:4:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:4",
+        "port_order": 4,
+        "parent_key": "group:4:5"
+      }
+    },
+    {
+      "id": "group:4:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:13",
+        "port_order": 4,
+        "parent_key": "group:4:14"
+      }
+    },
+    {
+      "id": "group:3:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:13",
+        "port_order": 3,
+        "parent_key": "group:3:14"
+      }
+    },
+    {
+      "id": "group:3:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:3",
+        "port_order": 3,
+        "parent_key": "group:3:4"
+      }
+    },
+    {
+      "id": "group:2:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:25",
+        "port_order": 2,
+        "parent_key": "group:2:26"
+      }
+    },
+    {
+      "id": "group:7:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:29",
+        "port_order": 7,
+        "parent_key": "group:7:30"
+      }
+    },
+    {
+      "id": "group:3:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:17",
+        "port_order": 3,
+        "parent_key": "group:3:18"
+      }
+    },
+    {
+      "id": "group:4:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:23",
+        "port_order": 4,
+        "parent_key": "group:4:24"
+      }
+    },
+    {
+      "id": "group:3:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:29",
+        "port_order": 3,
+        "parent_key": "group:3:30"
+      }
+    },
+    {
+      "id": "group:7:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:6",
+        "port_order": 7,
+        "parent_key": "group:7:7"
+      }
+    },
+    {
+      "id": "group:7:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:37",
+        "port_order": 7,
+        "parent_key": "group:7:38"
+      }
+    },
+    {
+      "id": "attribute:22",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:22",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 22
+      }
+    },
+    {
+      "id": "group:5:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:5",
+        "port_order": 5,
+        "parent_key": "group:5:6"
+      }
+    },
+    {
+      "id": "group:2:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:15",
+        "port_order": 2,
+        "parent_key": "group:2:16"
+      }
+    },
+    {
+      "id": "group:0:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:17",
+        "port_order": 0,
+        "parent_key": "group:0:18"
+      }
+    },
+    {
+      "id": "group:7:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:3",
+        "port_order": 7,
+        "parent_key": "group:7:4"
+      }
+    },
+    {
+      "id": "group:2:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:20",
+        "port_order": 2,
+        "parent_key": "group:2:21"
+      }
+    },
+    {
+      "id": "group:5:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:29",
+        "port_order": 5,
+        "parent_key": "group:5:30"
+      }
+    },
+    {
+      "id": "group:5:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:44",
+        "port_order": 5,
+        "parent_key": "group:5:45"
+      }
+    },
+    {
+      "id": "group:3:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:11",
+        "port_order": 3,
+        "parent_key": "group:3:12"
+      }
+    },
+    {
+      "id": "group:7:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:7",
+        "port_order": 7,
+        "parent_key": "group:7:8"
+      }
+    },
+    {
+      "id": "attribute:18",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:18",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 18
+      }
+    },
+    {
+      "id": "group:7:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:22",
+        "port_order": 7,
+        "parent_key": "group:7:23"
+      }
+    },
+    {
+      "id": "group:3:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:16",
+        "port_order": 3,
+        "parent_key": "group:3:17"
+      }
+    },
+    {
+      "id": "group:7:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:25",
+        "port_order": 7,
+        "parent_key": "group:7:26"
+      }
+    },
+    {
+      "id": "group:4:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:29",
+        "port_order": 4,
+        "parent_key": "group:4:30"
+      }
+    },
+    {
+      "id": "group:0:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:25",
+        "port_order": 0,
+        "parent_key": "group:0:26"
+      }
+    },
+    {
+      "id": "group:4:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:16",
+        "port_order": 4,
+        "parent_key": "group:4:17"
+      }
+    },
+    {
+      "id": "group:2:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:5",
+        "port_order": 2,
+        "parent_key": "group:2:6"
+      }
+    },
+    {
+      "id": "group:4:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:44",
+        "port_order": 4,
+        "parent_key": "group:4:45"
+      }
+    },
+    {
+      "id": "group:0:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:23",
+        "port_order": 0,
+        "parent_key": "group:0:24"
+      }
+    },
+    {
+      "id": "attribute:1",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:1",
+        "name": "local",
+        "value": "en",
+        "position": 1
+      }
+    },
+    {
+      "id": "group:7:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:1",
+        "port_order": 7,
+        "parent_key": "group:7:2"
+      }
+    },
+    {
+      "id": "group:2:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:7",
+        "port_order": 2,
+        "parent_key": "group:2:8"
+      }
+    },
+    {
+      "id": "group:4:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:19",
+        "port_order": 4,
+        "parent_key": "group:4:20"
+      }
+    },
+    {
+      "id": "group:1:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:40",
+        "port_order": 1,
+        "parent_key": "group:1:41"
+      }
+    },
+    {
+      "id": "group:7:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:30",
+        "port_order": 7,
+        "parent_key": "group:7:31"
+      }
+    },
+    {
+      "id": "group:7:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:24",
+        "port_order": 7,
+        "parent_key": "group:7:25"
+      }
+    },
+    {
+      "id": "group:6:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:27",
+        "port_order": 6,
+        "parent_key": "group:6:28"
+      }
+    },
+    {
+      "id": "group:0:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:46",
+        "port_order": 0,
+        "parent_key": "group:0:47"
+      }
+    },
+    {
+      "id": "group:2:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:6",
+        "port_order": 2,
+        "parent_key": "group:2:7"
+      }
+    },
+    {
+      "id": "attribute:10",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:10",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 10
+      }
+    },
+    {
+      "id": "group:1:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:12",
+        "port_order": 1,
+        "parent_key": "group:1:13"
+      }
+    },
+    {
+      "id": "group:6:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:3",
+        "port_order": 6,
+        "parent_key": "group:6:4"
+      }
+    },
+    {
+      "id": "group:3:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:1",
+        "port_order": 3,
+        "parent_key": "group:3:2"
+      }
+    },
+    {
+      "id": "group:3:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:0",
+        "port_order": 3,
+        "parent_key": "group:3:1"
+      }
+    },
+    {
+      "id": "attribute:2",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:2",
+        "name": "local",
+        "value": "fr",
+        "position": 2
+      }
+    },
+    {
+      "id": "group:4:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:17",
+        "port_order": 4,
+        "parent_key": "group:4:18"
+      }
+    },
+    {
+      "id": "group:5:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:35",
+        "port_order": 5,
+        "parent_key": "group:5:36"
+      }
+    },
+    {
+      "id": "group:4:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:34",
+        "port_order": 4,
+        "parent_key": "group:4:35"
+      }
+    },
+    {
+      "id": "group:4:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:9",
+        "port_order": 4,
+        "parent_key": "group:4:10"
+      }
+    },
+    {
+      "id": "group:6:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:8",
+        "port_order": 6,
+        "parent_key": "group:6:9"
+      }
+    },
+    {
+      "id": "group:1:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:10",
+        "port_order": 1,
+        "parent_key": "group:1:11"
+      }
+    },
+    {
+      "id": "group:2:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:33",
+        "port_order": 2,
+        "parent_key": "group:2:34"
+      }
+    },
+    {
+      "id": "group:6:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:1",
+        "port_order": 6,
+        "parent_key": "group:6:2"
+      }
+    },
+    {
+      "id": "group:1:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:34",
+        "port_order": 1,
+        "parent_key": "group:1:35"
+      }
+    },
+    {
+      "id": "group:0:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:6",
+        "port_order": 0,
+        "parent_key": "group:0:7"
+      }
+    },
+    {
+      "id": "group:4:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:32",
+        "port_order": 4,
+        "parent_key": "group:4:33"
+      }
+    },
+    {
+      "id": "group:6:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:41",
+        "port_order": 6,
+        "parent_key": "group:6:42"
+      }
+    },
+    {
+      "id": "attribute:7",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:7",
+        "name": "shared",
+        "value": "common",
+        "position": 7
+      }
+    },
+    {
+      "id": "group:6:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:15",
+        "port_order": 6,
+        "parent_key": "group:6:16"
+      }
+    },
+    {
+      "id": "group:6:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:40",
+        "port_order": 6,
+        "parent_key": "group:6:41"
+      }
+    },
+    {
+      "id": "group:0:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:16",
+        "port_order": 0,
+        "parent_key": "group:0:17"
+      }
+    },
+    {
+      "id": "group:5:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:23",
+        "port_order": 5,
+        "parent_key": "group:5:24"
+      }
+    },
+    {
+      "id": "group:5:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:42",
+        "port_order": 5,
+        "parent_key": "group:5:43"
+      }
+    },
+    {
+      "id": "group:5:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:21",
+        "port_order": 5,
+        "parent_key": "group:5:22"
+      }
+    },
+    {
+      "id": "group:6:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:33",
+        "port_order": 6,
+        "parent_key": "group:6:34"
+      }
+    },
+    {
+      "id": "group:2:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:43",
+        "port_order": 2,
+        "parent_key": "group:2:44"
+      }
+    },
+    {
+      "id": "group:5:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:27",
+        "port_order": 5,
+        "parent_key": "group:5:28"
+      }
+    },
+    {
+      "id": "group:7:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:18",
+        "port_order": 7,
+        "parent_key": "group:7:19"
+      }
+    },
+    {
+      "id": "group:1:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:36",
+        "port_order": 1,
+        "parent_key": "group:1:37"
+      }
+    },
+    {
+      "id": "group:6:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:22",
+        "port_order": 6,
+        "parent_key": "group:6:23"
+      }
+    },
+    {
+      "id": "group:5:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:34",
+        "port_order": 5,
+        "parent_key": "group:5:35"
+      }
+    },
+    {
+      "id": "group:7:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:17",
+        "port_order": 7,
+        "parent_key": "group:7:18"
+      }
+    },
+    {
+      "id": "group:0:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:28",
+        "port_order": 0,
+        "parent_key": "group:0:29"
+      }
+    },
+    {
+      "id": "group:2:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:17",
+        "port_order": 2,
+        "parent_key": "group:2:18"
+      }
+    },
+    {
+      "id": "group:2:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:34",
+        "port_order": 2,
+        "parent_key": "group:2:35"
+      }
+    },
+    {
+      "id": "group:6:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:16",
+        "port_order": 6,
+        "parent_key": "group:6:17"
+      }
+    },
+    {
+      "id": "group:1:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:45",
+        "port_order": 1,
+        "parent_key": "group:1:46"
+      }
+    },
+    {
+      "id": "group:6:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:25",
+        "port_order": 6,
+        "parent_key": "group:6:26"
+      }
+    },
+    {
+      "id": "group:3:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:25",
+        "port_order": 3,
+        "parent_key": "group:3:26"
+      }
+    },
+    {
+      "id": "group:2:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:4",
+        "port_order": 2,
+        "parent_key": "group:2:5"
+      }
+    },
+    {
+      "id": "group:7:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:31",
+        "port_order": 7,
+        "parent_key": "group:7:32"
+      }
+    },
+    {
+      "id": "group:3:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:36",
+        "port_order": 3,
+        "parent_key": "group:3:37"
+      }
+    },
+    {
+      "id": "group:7:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:5",
+        "port_order": 7,
+        "parent_key": "group:7:6"
+      }
+    },
+    {
+      "id": "group:7:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:23",
+        "port_order": 7,
+        "parent_key": "group:7:24"
+      }
+    },
+    {
+      "id": "group:6:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:43",
+        "port_order": 6,
+        "parent_key": "group:6:44"
+      }
+    },
+    {
+      "id": "group:7:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:16",
+        "port_order": 7,
+        "parent_key": "group:7:17"
+      }
+    },
+    {
+      "id": "group:5:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:12",
+        "port_order": 5,
+        "parent_key": "group:5:13"
+      }
+    },
+    {
+      "id": "group:5:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:46",
+        "port_order": 5,
+        "parent_key": "group:5:47"
+      }
+    },
+    {
+      "id": "group:6:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:14",
+        "port_order": 6,
+        "parent_key": "group:6:15"
+      }
+    },
+    {
+      "id": "group:3:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:9",
+        "port_order": 3,
+        "parent_key": "group:3:10"
+      }
+    },
+    {
+      "id": "group:5:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:8",
+        "port_order": 5,
+        "parent_key": "group:5:9"
+      }
+    },
+    {
+      "id": "group:1:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:17",
+        "port_order": 1,
+        "parent_key": "group:1:18"
+      }
+    },
+    {
+      "id": "group:0:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:40",
+        "port_order": 0,
+        "parent_key": "group:0:41"
+      }
+    },
+    {
+      "id": "attribute:20",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:20",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 20
+      }
+    },
+    {
+      "id": "group:2:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:23",
+        "port_order": 2,
+        "parent_key": "group:2:24"
+      }
+    },
+    {
+      "id": "group:3:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:22",
+        "port_order": 3,
+        "parent_key": "group:3:23"
+      }
+    },
+    {
+      "id": "group:5:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:26",
+        "port_order": 5,
+        "parent_key": "group:5:27"
+      }
+    },
+    {
+      "id": "group:5:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:38",
+        "port_order": 5,
+        "parent_key": "group:5:39"
+      }
+    },
+    {
+      "id": "group:4:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:2",
+        "port_order": 4,
+        "parent_key": "group:4:3"
+      }
+    },
+    {
+      "id": "group:5:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:30",
+        "port_order": 5,
+        "parent_key": "group:5:31"
+      }
+    },
+    {
+      "id": "group:6:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:29",
+        "port_order": 6,
+        "parent_key": "group:6:30"
+      }
+    },
+    {
+      "id": "group:0:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:15",
+        "port_order": 0,
+        "parent_key": "group:0:16"
+      }
+    },
+    {
+      "id": "group:4:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:14",
+        "port_order": 4,
+        "parent_key": "group:4:15"
+      }
+    },
+    {
+      "id": "group:2:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:26",
+        "port_order": 2,
+        "parent_key": "group:2:27"
+      }
+    },
+    {
+      "id": "group:3:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:41",
+        "port_order": 3,
+        "parent_key": "group:3:42"
+      }
+    },
+    {
+      "id": "group:0:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:19",
+        "port_order": 0,
+        "parent_key": "group:0:20"
+      }
+    },
+    {
+      "id": "group:0:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:18",
+        "port_order": 0,
+        "parent_key": "group:0:19"
+      }
+    },
+    {
+      "id": "group:2:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:47",
+        "port_order": 2,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:4:46",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:46",
+        "port_order": 4,
+        "parent_key": "group:4:47"
+      }
+    },
+    {
+      "id": "group:5:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:9",
+        "port_order": 5,
+        "parent_key": "group:5:10"
+      }
+    },
+    {
+      "id": "group:0:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:12",
+        "port_order": 0,
+        "parent_key": "group:0:13"
+      }
+    },
+    {
+      "id": "group:1:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:11",
+        "port_order": 1,
+        "parent_key": "group:1:12"
+      }
+    },
+    {
+      "id": "group:5:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:15",
+        "port_order": 5,
+        "parent_key": "group:5:16"
+      }
+    },
+    {
+      "id": "group:4:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:12",
+        "port_order": 4,
+        "parent_key": "group:4:13"
+      }
+    },
+    {
+      "id": "group:4:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:18",
+        "port_order": 4,
+        "parent_key": "group:4:19"
+      }
+    },
+    {
+      "id": "group:4:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:30",
+        "port_order": 4,
+        "parent_key": "group:4:31"
+      }
+    },
+    {
+      "id": "group:1:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:42",
+        "port_order": 1,
+        "parent_key": "group:1:43"
+      }
+    },
+    {
+      "id": "group:4:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:43",
+        "port_order": 4,
+        "parent_key": "group:4:44"
+      }
+    },
+    {
+      "id": "group:6:24",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:24",
+        "port_order": 6,
+        "parent_key": "group:6:25"
+      }
+    },
+    {
+      "id": "group:0:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:2",
+        "port_order": 0,
+        "parent_key": "group:0:3"
+      }
+    },
+    {
+      "id": "group:6:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:32",
+        "port_order": 6,
+        "parent_key": "group:6:33"
+      }
+    },
+    {
+      "id": "group:6:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:13",
+        "port_order": 6,
+        "parent_key": "group:6:14"
+      }
+    },
+    {
+      "id": "group:3:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:7",
+        "port_order": 3,
+        "parent_key": "group:3:8"
+      }
+    },
+    {
+      "id": "user:0",
+      "type": "UserAccount",
+      "fields": {
+        "key": "user:0"
+      }
+    },
+    {
+      "id": "group:7:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:35",
+        "port_order": 7,
+        "parent_key": "group:7:36"
+      }
+    },
+    {
+      "id": "group:6:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:9",
+        "port_order": 6,
+        "parent_key": "group:6:10"
+      }
+    },
+    {
+      "id": "group:6:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:30",
+        "port_order": 6,
+        "parent_key": "group:6:31"
+      }
+    },
+    {
+      "id": "group:4:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:5",
+        "port_order": 4,
+        "parent_key": "group:4:6"
+      }
+    },
+    {
+      "id": "group:5:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:2",
+        "port_order": 5,
+        "parent_key": "group:5:3"
+      }
+    },
+    {
+      "id": "group:6:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:28",
+        "port_order": 6,
+        "parent_key": "group:6:29"
+      }
+    },
+    {
+      "id": "group:1:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:32",
+        "port_order": 1,
+        "parent_key": "group:1:33"
+      }
+    },
+    {
+      "id": "group:3:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:45",
+        "port_order": 3,
+        "parent_key": "group:3:46"
+      }
+    },
+    {
+      "id": "group:5:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:41",
+        "port_order": 5,
+        "parent_key": "group:5:42"
+      }
+    },
+    {
+      "id": "group:7:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:47",
+        "port_order": 7,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:3:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:6",
+        "port_order": 3,
+        "parent_key": "group:3:7"
+      }
+    },
+    {
+      "id": "group:1:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:4",
+        "port_order": 1,
+        "parent_key": "group:1:5"
+      }
+    },
+    {
+      "id": "group:5:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:17",
+        "port_order": 5,
+        "parent_key": "group:5:18"
+      }
+    },
+    {
+      "id": "group:1:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:41",
+        "port_order": 1,
+        "parent_key": "group:1:42"
+      }
+    },
+    {
+      "id": "group:5:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:14",
+        "port_order": 5,
+        "parent_key": "group:5:15"
+      }
+    },
+    {
+      "id": "group:6:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:4",
+        "port_order": 6,
+        "parent_key": "group:6:5"
+      }
+    },
+    {
+      "id": "group:shared",
+      "type": "Group",
+      "fields": {
+        "key": "group:shared",
+        "port_order": 8,
+        "parent_key": null
+      }
+    },
+    {
+      "id": "group:6:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:45",
+        "port_order": 6,
+        "parent_key": "group:6:46"
+      }
+    },
+    {
+      "id": "group:1:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:30",
+        "port_order": 1,
+        "parent_key": "group:1:31"
+      }
+    },
+    {
+      "id": "group:4:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:28",
+        "port_order": 4,
+        "parent_key": "group:4:29"
+      }
+    },
+    {
+      "id": "group:7:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:13",
+        "port_order": 7,
+        "parent_key": "group:7:14"
+      }
+    },
+    {
+      "id": "attribute:23",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:23",
+        "name": "shared",
+        "value": "team-7",
+        "position": 23
+      }
+    },
+    {
+      "id": "group:7:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:33",
+        "port_order": 7,
+        "parent_key": "group:7:34"
+      }
+    },
+    {
+      "id": "group:6:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:38",
+        "port_order": 6,
+        "parent_key": "group:6:39"
+      }
+    },
+    {
+      "id": "group:1:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:8",
+        "port_order": 1,
+        "parent_key": "group:1:9"
+      }
+    },
+    {
+      "id": "group:0:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:3",
+        "port_order": 0,
+        "parent_key": "group:0:4"
+      }
+    },
+    {
+      "id": "group:2:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:30",
+        "port_order": 2,
+        "parent_key": "group:2:31"
+      }
+    },
+    {
+      "id": "group:5:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:28",
+        "port_order": 5,
+        "parent_key": "group:5:29"
+      }
+    },
+    {
+      "id": "group:4:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:45",
+        "port_order": 4,
+        "parent_key": "group:4:46"
+      }
+    },
+    {
+      "id": "group:4:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:1",
+        "port_order": 4,
+        "parent_key": "group:4:2"
+      }
+    },
+    {
+      "id": "group:4:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:3",
+        "port_order": 4,
+        "parent_key": "group:4:4"
+      }
+    },
+    {
+      "id": "group:0:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:30",
+        "port_order": 0,
+        "parent_key": "group:0:31"
+      }
+    },
+    {
+      "id": "group:7:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:34",
+        "port_order": 7,
+        "parent_key": "group:7:35"
+      }
+    },
+    {
+      "id": "group:7:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:36",
+        "port_order": 7,
+        "parent_key": "group:7:37"
+      }
+    },
+    {
+      "id": "group:1:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:28",
+        "port_order": 1,
+        "parent_key": "group:1:29"
+      }
+    },
+    {
+      "id": "group:1:6",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:6",
+        "port_order": 1,
+        "parent_key": "group:1:7"
+      }
+    },
+    {
+      "id": "group:0:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:22",
+        "port_order": 0,
+        "parent_key": "group:0:23"
+      }
+    },
+    {
+      "id": "group:0:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:44",
+        "port_order": 0,
+        "parent_key": "group:0:45"
+      }
+    },
+    {
+      "id": "group:5:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:10",
+        "port_order": 5,
+        "parent_key": "group:5:11"
+      }
+    },
+    {
+      "id": "group:5:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:18",
+        "port_order": 5,
+        "parent_key": "group:5:19"
+      }
+    },
+    {
+      "id": "group:1:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:20",
+        "port_order": 1,
+        "parent_key": "group:1:21"
+      }
+    },
+    {
+      "id": "group:7:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:11",
+        "port_order": 7,
+        "parent_key": "group:7:12"
+      }
+    },
+    {
+      "id": "group:7:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:10",
+        "port_order": 7,
+        "parent_key": "group:7:11"
+      }
+    },
+    {
+      "id": "group:4:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:10",
+        "port_order": 4,
+        "parent_key": "group:4:11"
+      }
+    },
+    {
+      "id": "group:4:25",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:25",
+        "port_order": 4,
+        "parent_key": "group:4:26"
+      }
+    },
+    {
+      "id": "group:2:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:36",
+        "port_order": 2,
+        "parent_key": "group:2:37"
+      }
+    },
+    {
+      "id": "group:5:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:33",
+        "port_order": 5,
+        "parent_key": "group:5:34"
+      }
+    },
+    {
+      "id": "attribute:0",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:0",
+        "name": "local",
+        "value": "en",
+        "position": 0
+      }
+    },
+    {
+      "id": "group:2:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:28",
+        "port_order": 2,
+        "parent_key": "group:2:29"
+      }
+    },
+    {
+      "id": "attribute:17",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:17",
+        "name": "shared",
+        "value": "team-4",
+        "position": 17
+      }
+    },
+    {
+      "id": "group:7:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:44",
+        "port_order": 7,
+        "parent_key": "group:7:45"
+      }
+    },
+    {
+      "id": "group:1:23",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:23",
+        "port_order": 1,
+        "parent_key": "group:1:24"
+      }
+    },
+    {
+      "id": "group:4:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:40",
+        "port_order": 4,
+        "parent_key": "group:4:41"
+      }
+    },
+    {
+      "id": "group:4:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:8",
+        "port_order": 4,
+        "parent_key": "group:4:9"
+      }
+    },
+    {
+      "id": "group:5:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:13",
+        "port_order": 5,
+        "parent_key": "group:5:14"
+      }
+    },
+    {
+      "id": "group:6:17",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:17",
+        "port_order": 6,
+        "parent_key": "group:6:18"
+      }
+    },
+    {
+      "id": "group:6:36",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:36",
+        "port_order": 6,
+        "parent_key": "group:6:37"
+      }
+    },
+    {
+      "id": "group:6:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:0",
+        "port_order": 6,
+        "parent_key": "group:6:1"
+      }
+    },
+    {
+      "id": "group:2:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:10",
+        "port_order": 2,
+        "parent_key": "group:2:11"
+      }
+    },
+    {
+      "id": "group:0:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:31",
+        "port_order": 0,
+        "parent_key": "group:0:32"
+      }
+    },
+    {
+      "id": "group:2:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:39",
+        "port_order": 2,
+        "parent_key": "group:2:40"
+      }
+    },
+    {
+      "id": "group:4:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:11",
+        "port_order": 4,
+        "parent_key": "group:4:12"
+      }
+    },
+    {
+      "id": "group:3:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:15",
+        "port_order": 3,
+        "parent_key": "group:3:16"
+      }
+    },
+    {
+      "id": "attribute:8",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:8",
+        "name": "shared",
+        "value": "common",
+        "position": 8
+      }
+    },
+    {
+      "id": "group:2:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:19",
+        "port_order": 2,
+        "parent_key": "group:2:20"
+      }
+    },
+    {
+      "id": "group:0:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:26",
+        "port_order": 0,
+        "parent_key": "group:0:27"
+      }
+    },
+    {
+      "id": "group:3:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:20",
+        "port_order": 3,
+        "parent_key": "group:3:21"
+      }
+    },
+    {
+      "id": "attribute:13",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:13",
+        "name": "shared",
+        "value": "team-2",
+        "position": 13
+      }
+    },
+    {
+      "id": "group:5:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:43",
+        "port_order": 5,
+        "parent_key": "group:5:44"
+      }
+    },
+    {
+      "id": "group:2:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:40",
+        "port_order": 2,
+        "parent_key": "group:2:41"
+      }
+    },
+    {
+      "id": "group:6:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:47",
+        "port_order": 6,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:4:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:42",
+        "port_order": 4,
+        "parent_key": "group:4:43"
+      }
+    },
+    {
+      "id": "group:7:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:45",
+        "port_order": 7,
+        "parent_key": "group:7:46"
+      }
+    },
+    {
+      "id": "attribute:19",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:19",
+        "name": "shared",
+        "value": "team-5",
+        "position": 19
+      }
+    },
+    {
+      "id": "group:5:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:31",
+        "port_order": 5,
+        "parent_key": "group:5:32"
+      }
+    },
+    {
+      "id": "group:1:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:37",
+        "port_order": 1,
+        "parent_key": "group:1:38"
+      }
+    },
+    {
+      "id": "group:6:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:44",
+        "port_order": 6,
+        "parent_key": "group:6:45"
+      }
+    },
+    {
+      "id": "group:6:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:21",
+        "port_order": 6,
+        "parent_key": "group:6:22"
+      }
+    },
+    {
+      "id": "group:0:34",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:34",
+        "port_order": 0,
+        "parent_key": "group:0:35"
+      }
+    },
+    {
+      "id": "group:2:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:38",
+        "port_order": 2,
+        "parent_key": "group:2:39"
+      }
+    },
+    {
+      "id": "group:2:9",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:9",
+        "port_order": 2,
+        "parent_key": "group:2:10"
+      }
+    },
+    {
+      "id": "group:3:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:35",
+        "port_order": 3,
+        "parent_key": "group:3:36"
+      }
+    },
+    {
+      "id": "group:3:43",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:43",
+        "port_order": 3,
+        "parent_key": "group:3:44"
+      }
+    },
+    {
+      "id": "group:1:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:33",
+        "port_order": 1,
+        "parent_key": "group:1:34"
+      }
+    },
+    {
+      "id": "group:3:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:40",
+        "port_order": 3,
+        "parent_key": "group:3:41"
+      }
+    },
+    {
+      "id": "group:6:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:35",
+        "port_order": 6,
+        "parent_key": "group:6:36"
+      }
+    },
+    {
+      "id": "group:4:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:38",
+        "port_order": 4,
+        "parent_key": "group:4:39"
+      }
+    },
+    {
+      "id": "group:7:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:32",
+        "port_order": 7,
+        "parent_key": "group:7:33"
+      }
+    },
+    {
+      "id": "group:7:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:26",
+        "port_order": 7,
+        "parent_key": "group:7:27"
+      }
+    },
+    {
+      "id": "group:1:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:1",
+        "port_order": 1,
+        "parent_key": "group:1:2"
+      }
+    },
+    {
+      "id": "attribute:4",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:4",
+        "name": "distant",
+        "value": "ancestor",
+        "position": 4
+      }
+    },
+    {
+      "id": "group:7:15",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:15",
+        "port_order": 7,
+        "parent_key": "group:7:16"
+      }
+    },
+    {
+      "id": "group:3:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:2",
+        "port_order": 3,
+        "parent_key": "group:3:3"
+      }
+    },
+    {
+      "id": "group:2:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:18",
+        "port_order": 2,
+        "parent_key": "group:2:19"
+      }
+    },
+    {
+      "id": "group:7:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:0",
+        "port_order": 7,
+        "parent_key": "group:7:1"
+      }
+    },
+    {
+      "id": "group:0:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:21",
+        "port_order": 0,
+        "parent_key": "group:0:22"
+      }
+    },
+    {
+      "id": "group:0:33",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:33",
+        "port_order": 0,
+        "parent_key": "group:0:34"
+      }
+    },
+    {
+      "id": "group:2:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:0",
+        "port_order": 2,
+        "parent_key": "group:2:1"
+      }
+    },
+    {
+      "id": "group:6:5",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:5",
+        "port_order": 6,
+        "parent_key": "group:6:6"
+      }
+    },
+    {
+      "id": "group:3:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:39",
+        "port_order": 3,
+        "parent_key": "group:3:40"
+      }
+    },
+    {
+      "id": "group:6:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:26",
+        "port_order": 6,
+        "parent_key": "group:6:27"
+      }
+    },
+    {
+      "id": "group:6:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:31",
+        "port_order": 6,
+        "parent_key": "group:6:32"
+      }
+    },
+    {
+      "id": "group:3:4",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:4",
+        "port_order": 3,
+        "parent_key": "group:3:5"
+      }
+    },
+    {
+      "id": "group:5:40",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:40",
+        "port_order": 5,
+        "parent_key": "group:5:41"
+      }
+    },
+    {
+      "id": "group:0:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:38",
+        "port_order": 0,
+        "parent_key": "group:0:39"
+      }
+    },
+    {
+      "id": "group:3:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:47",
+        "port_order": 3,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:1:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:13",
+        "port_order": 1,
+        "parent_key": "group:1:14"
+      }
+    },
+    {
+      "id": "group:5:32",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:32",
+        "port_order": 5,
+        "parent_key": "group:5:33"
+      }
+    },
+    {
+      "id": "group:4:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:41",
+        "port_order": 4,
+        "parent_key": "group:4:42"
+      }
+    },
+    {
+      "id": "group:0:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:20",
+        "port_order": 0,
+        "parent_key": "group:0:21"
+      }
+    },
+    {
+      "id": "group:2:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:37",
+        "port_order": 2,
+        "parent_key": "group:2:38"
+      }
+    },
+    {
+      "id": "group:6:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:19",
+        "port_order": 6,
+        "parent_key": "group:6:20"
+      }
+    },
+    {
+      "id": "group:3:30",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:30",
+        "port_order": 3,
+        "parent_key": "group:3:31"
+      }
+    },
+    {
+      "id": "group:3:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:37",
+        "port_order": 3,
+        "parent_key": "group:3:38"
+      }
+    },
+    {
+      "id": "group:0:47",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:47",
+        "port_order": 0,
+        "parent_key": "group:shared"
+      }
+    },
+    {
+      "id": "group:4:0",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:0",
+        "port_order": 4,
+        "parent_key": "group:4:1"
+      }
+    },
+    {
+      "id": "attribute:6",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:6",
+        "name": "shared",
+        "value": "user",
+        "position": 6
+      }
+    },
+    {
+      "id": "attribute:15",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:15",
+        "name": "shared",
+        "value": "team-3",
+        "position": 15
+      }
+    },
+    {
+      "id": "group:3:26",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:26",
+        "port_order": 3,
+        "parent_key": "group:3:27"
+      }
+    },
+    {
+      "id": "group:2:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:12",
+        "port_order": 2,
+        "parent_key": "group:2:13"
+      }
+    },
+    {
+      "id": "group:1:29",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:29",
+        "port_order": 1,
+        "parent_key": "group:1:30"
+      }
+    },
+    {
+      "id": "group:7:38",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:38",
+        "port_order": 7,
+        "parent_key": "group:7:39"
+      }
+    },
+    {
+      "id": "group:3:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:3:28",
+        "port_order": 3,
+        "parent_key": "group:3:29"
+      }
+    },
+    {
+      "id": "attribute:9",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:9",
+        "name": "shared",
+        "value": "team-0",
+        "position": 9
+      }
+    },
+    {
+      "id": "group:7:19",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:19",
+        "port_order": 7,
+        "parent_key": "group:7:20"
+      }
+    },
+    {
+      "id": "group:1:31",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:31",
+        "port_order": 1,
+        "parent_key": "group:1:32"
+      }
+    },
+    {
+      "id": "group:0:1",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:1",
+        "port_order": 0,
+        "parent_key": "group:0:2"
+      }
+    },
+    {
+      "id": "group:2:44",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:44",
+        "port_order": 2,
+        "parent_key": "group:2:45"
+      }
+    },
+    {
+      "id": "group:6:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:11",
+        "port_order": 6,
+        "parent_key": "group:6:12"
+      }
+    },
+    {
+      "id": "group:4:35",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:35",
+        "port_order": 4,
+        "parent_key": "group:4:36"
+      }
+    },
+    {
+      "id": "group:2:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:14",
+        "port_order": 2,
+        "parent_key": "group:2:15"
+      }
+    },
+    {
+      "id": "group:4:20",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:20",
+        "port_order": 4,
+        "parent_key": "group:4:21"
+      }
+    },
+    {
+      "id": "attribute:12",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:12",
+        "name": "unrelated",
+        "value": "irrelevant",
+        "position": 12
+      }
+    },
+    {
+      "id": "group:7:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:21",
+        "port_order": 7,
+        "parent_key": "group:7:22"
+      }
+    },
+    {
+      "id": "group:6:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:42",
+        "port_order": 6,
+        "parent_key": "group:6:43"
+      }
+    },
+    {
+      "id": "group:7:28",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:28",
+        "port_order": 7,
+        "parent_key": "group:7:29"
+      }
+    },
+    {
+      "id": "group:2:3",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:3",
+        "port_order": 2,
+        "parent_key": "group:2:4"
+      }
+    },
+    {
+      "id": "group:5:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:45",
+        "port_order": 5,
+        "parent_key": "group:5:46"
+      }
+    },
+    {
+      "id": "group:0:11",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:11",
+        "port_order": 0,
+        "parent_key": "group:0:12"
+      }
+    },
+    {
+      "id": "group:6:18",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:18",
+        "port_order": 6,
+        "parent_key": "group:6:19"
+      }
+    },
+    {
+      "id": "group:5:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:16",
+        "port_order": 5,
+        "parent_key": "group:5:17"
+      }
+    },
+    {
+      "id": "group:2:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:21",
+        "port_order": 2,
+        "parent_key": "group:2:22"
+      }
+    },
+    {
+      "id": "group:2:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:13",
+        "port_order": 2,
+        "parent_key": "group:2:14"
+      }
+    },
+    {
+      "id": "group:0:45",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:45",
+        "port_order": 0,
+        "parent_key": "group:0:46"
+      }
+    },
+    {
+      "id": "group:0:13",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:13",
+        "port_order": 0,
+        "parent_key": "group:0:14"
+      }
+    },
+    {
+      "id": "group:0:14",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:14",
+        "port_order": 0,
+        "parent_key": "group:0:15"
+      }
+    },
+    {
+      "id": "group:4:22",
+      "type": "Group",
+      "fields": {
+        "key": "group:4:22",
+        "port_order": 4,
+        "parent_key": "group:4:23"
+      }
+    },
+    {
+      "id": "group:6:12",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:12",
+        "port_order": 6,
+        "parent_key": "group:6:13"
+      }
+    },
+    {
+      "id": "group:0:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:42",
+        "port_order": 0,
+        "parent_key": "group:0:43"
+      }
+    },
+    {
+      "id": "group:5:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:5:37",
+        "port_order": 5,
+        "parent_key": "group:5:38"
+      }
+    },
+    {
+      "id": "attribute:21",
+      "type": "Attribute",
+      "fields": {
+        "key": "attribute:21",
+        "name": "shared",
+        "value": "team-6",
+        "position": 21
+      }
+    },
+    {
+      "id": "group:7:8",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:8",
+        "port_order": 7,
+        "parent_key": "group:7:9"
+      }
+    },
+    {
+      "id": "group:1:2",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:2",
+        "port_order": 1,
+        "parent_key": "group:1:3"
+      }
+    },
+    {
+      "id": "group:7:39",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:39",
+        "port_order": 7,
+        "parent_key": "group:7:40"
+      }
+    },
+    {
+      "id": "group:1:21",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:21",
+        "port_order": 1,
+        "parent_key": "group:1:22"
+      }
+    },
+    {
+      "id": "group:2:16",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:16",
+        "port_order": 2,
+        "parent_key": "group:2:17"
+      }
+    },
+    {
+      "id": "group:2:27",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:27",
+        "port_order": 2,
+        "parent_key": "group:2:28"
+      }
+    },
+    {
+      "id": "group:2:42",
+      "type": "Group",
+      "fields": {
+        "key": "group:2:42",
+        "port_order": 2,
+        "parent_key": "group:2:43"
+      }
+    },
+    {
+      "id": "group:7:41",
+      "type": "Group",
+      "fields": {
+        "key": "group:7:41",
+        "port_order": 7,
+        "parent_key": "group:7:42"
+      }
+    },
+    {
+      "id": "group:0:10",
+      "type": "Group",
+      "fields": {
+        "key": "group:0:10",
+        "port_order": 0,
+        "parent_key": "group:0:11"
+      }
+    },
+    {
+      "id": "group:1:7",
+      "type": "Group",
+      "fields": {
+        "key": "group:1:7",
+        "port_order": 1,
+        "parent_key": "group:1:8"
+      }
+    },
+    {
+      "id": "group:6:37",
+      "type": "Group",
+      "fields": {
+        "key": "group:6:37",
+        "port_order": 6,
+        "parent_key": "group:6:38"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "group:1:42",
+      "type": "ParentGroup",
+      "target": "group:1:43"
+    },
+    {
+      "source": "group:3:26",
+      "type": "ParentGroup",
+      "target": "group:3:27"
+    },
+    {
+      "source": "group:2:24",
+      "type": "HasAttribute",
+      "target": "attribute:14"
+    },
+    {
+      "source": "group:5:24",
+      "type": "HasAttribute",
+      "target": "attribute:20"
+    },
+    {
+      "source": "group:6:12",
+      "type": "ParentGroup",
+      "target": "group:6:13"
+    },
+    {
+      "source": "group:4:27",
+      "type": "ParentGroup",
+      "target": "group:4:28"
+    },
+    {
+      "source": "group:1:1",
+      "type": "ParentGroup",
+      "target": "group:1:2"
+    },
+    {
+      "source": "group:6:29",
+      "type": "ParentGroup",
+      "target": "group:6:30"
+    },
+    {
+      "source": "group:1:43",
+      "type": "ParentGroup",
+      "target": "group:1:44"
+    },
+    {
+      "source": "group:2:18",
+      "type": "ParentGroup",
+      "target": "group:2:19"
+    },
+    {
+      "source": "user:0",
+      "type": "HasAttribute",
+      "target": "attribute:6"
+    },
+    {
+      "source": "group:0:25",
+      "type": "ParentGroup",
+      "target": "group:0:26"
+    },
+    {
+      "source": "group:1:32",
+      "type": "ParentGroup",
+      "target": "group:1:33"
+    },
+    {
+      "source": "group:7:32",
+      "type": "ParentGroup",
+      "target": "group:7:33"
+    },
+    {
+      "source": "group:1:28",
+      "type": "ParentGroup",
+      "target": "group:1:29"
+    },
+    {
+      "source": "group:4:1",
+      "type": "ParentGroup",
+      "target": "group:4:2"
+    },
+    {
+      "source": "group:2:6",
+      "type": "ParentGroup",
+      "target": "group:2:7"
+    },
+    {
+      "source": "group:6:32",
+      "type": "ParentGroup",
+      "target": "group:6:33"
+    },
+    {
+      "source": "group:6:17",
+      "type": "ParentGroup",
+      "target": "group:6:18"
+    },
+    {
+      "source": "group:5:5",
+      "type": "ParentGroup",
+      "target": "group:5:6"
+    },
+    {
+      "source": "group:2:11",
+      "type": "ParentGroup",
+      "target": "group:2:12"
+    },
+    {
+      "source": "group:3:37",
+      "type": "ParentGroup",
+      "target": "group:3:38"
+    },
+    {
+      "source": "group:0:35",
+      "type": "ParentGroup",
+      "target": "group:0:36"
+    },
+    {
+      "source": "group:2:32",
+      "type": "ParentGroup",
+      "target": "group:2:33"
+    },
+    {
+      "source": "group:7:7",
+      "type": "ParentGroup",
+      "target": "group:7:8"
+    },
+    {
+      "source": "group:6:7",
+      "type": "ParentGroup",
+      "target": "group:6:8"
+    },
+    {
+      "source": "group:7:14",
+      "type": "ParentGroup",
+      "target": "group:7:15"
+    },
+    {
+      "source": "group:6:20",
+      "type": "ParentGroup",
+      "target": "group:6:21"
+    },
+    {
+      "source": "group:0:9",
+      "type": "ParentGroup",
+      "target": "group:0:10"
+    },
+    {
+      "source": "group:3:17",
+      "type": "ParentGroup",
+      "target": "group:3:18"
+    },
+    {
+      "source": "group:7:25",
+      "type": "ParentGroup",
+      "target": "group:7:26"
+    },
+    {
+      "source": "group:6:9",
+      "type": "ParentGroup",
+      "target": "group:6:10"
+    },
+    {
+      "source": "group:5:24",
+      "type": "ParentGroup",
+      "target": "group:5:25"
+    },
+    {
+      "source": "group:0:23",
+      "type": "ParentGroup",
+      "target": "group:0:24"
+    },
+    {
+      "source": "group:1:37",
+      "type": "ParentGroup",
+      "target": "group:1:38"
+    },
+    {
+      "source": "group:5:30",
+      "type": "ParentGroup",
+      "target": "group:5:31"
+    },
+    {
+      "source": "group:7:30",
+      "type": "ParentGroup",
+      "target": "group:7:31"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:0:0"
+    },
+    {
+      "source": "group:4:32",
+      "type": "ParentGroup",
+      "target": "group:4:33"
+    },
+    {
+      "source": "group:2:9",
+      "type": "ParentGroup",
+      "target": "group:2:10"
+    },
+    {
+      "source": "group:4:42",
+      "type": "ParentGroup",
+      "target": "group:4:43"
+    },
+    {
+      "source": "group:5:43",
+      "type": "ParentGroup",
+      "target": "group:5:44"
+    },
+    {
+      "source": "group:5:22",
+      "type": "ParentGroup",
+      "target": "group:5:23"
+    },
+    {
+      "source": "group:1:8",
+      "type": "ParentGroup",
+      "target": "group:1:9"
+    },
+    {
+      "source": "group:3:13",
+      "type": "ParentGroup",
+      "target": "group:3:14"
+    },
+    {
+      "source": "group:7:46",
+      "type": "ParentGroup",
+      "target": "group:7:47"
+    },
+    {
+      "source": "group:4:40",
+      "type": "ParentGroup",
+      "target": "group:4:41"
+    },
+    {
+      "source": "group:5:44",
+      "type": "ParentGroup",
+      "target": "group:5:45"
+    },
+    {
+      "source": "group:0:16",
+      "type": "ParentGroup",
+      "target": "group:0:17"
+    },
+    {
+      "source": "group:0:40",
+      "type": "ParentGroup",
+      "target": "group:0:41"
+    },
+    {
+      "source": "group:0:32",
+      "type": "ParentGroup",
+      "target": "group:0:33"
+    },
+    {
+      "source": "group:2:42",
+      "type": "ParentGroup",
+      "target": "group:2:43"
+    },
+    {
+      "source": "group:0:10",
+      "type": "ParentGroup",
+      "target": "group:0:11"
+    },
+    {
+      "source": "group:6:45",
+      "type": "ParentGroup",
+      "target": "group:6:46"
+    },
+    {
+      "source": "group:1:30",
+      "type": "ParentGroup",
+      "target": "group:1:31"
+    },
+    {
+      "source": "group:0:44",
+      "type": "ParentGroup",
+      "target": "group:0:45"
+    },
+    {
+      "source": "group:0:28",
+      "type": "ParentGroup",
+      "target": "group:0:29"
+    },
+    {
+      "source": "group:1:17",
+      "type": "ParentGroup",
+      "target": "group:1:18"
+    },
+    {
+      "source": "group:5:0",
+      "type": "HasAttribute",
+      "target": "attribute:19"
+    },
+    {
+      "source": "group:6:40",
+      "type": "ParentGroup",
+      "target": "group:6:41"
+    },
+    {
+      "source": "group:5:25",
+      "type": "ParentGroup",
+      "target": "group:5:26"
+    },
+    {
+      "source": "group:3:0",
+      "type": "ParentGroup",
+      "target": "group:3:1"
+    },
+    {
+      "source": "group:2:24",
+      "type": "ParentGroup",
+      "target": "group:2:25"
+    },
+    {
+      "source": "group:1:12",
+      "type": "ParentGroup",
+      "target": "group:1:13"
+    },
+    {
+      "source": "group:1:3",
+      "type": "ParentGroup",
+      "target": "group:1:4"
+    },
+    {
+      "source": "group:3:0",
+      "type": "HasAttribute",
+      "target": "attribute:15"
+    },
+    {
+      "source": "group:1:0",
+      "type": "HasAttribute",
+      "target": "attribute:11"
+    },
+    {
+      "source": "group:4:30",
+      "type": "ParentGroup",
+      "target": "group:4:31"
+    },
+    {
+      "source": "group:5:2",
+      "type": "ParentGroup",
+      "target": "group:5:3"
+    },
+    {
+      "source": "group:6:28",
+      "type": "ParentGroup",
+      "target": "group:6:29"
+    },
+    {
+      "source": "group:3:2",
+      "type": "ParentGroup",
+      "target": "group:3:3"
+    },
+    {
+      "source": "group:1:18",
+      "type": "ParentGroup",
+      "target": "group:1:19"
+    },
+    {
+      "source": "group:3:24",
+      "type": "ParentGroup",
+      "target": "group:3:25"
+    },
+    {
+      "source": "group:6:24",
+      "type": "HasAttribute",
+      "target": "attribute:22"
+    },
+    {
+      "source": "group:7:2",
+      "type": "ParentGroup",
+      "target": "group:7:3"
+    },
+    {
+      "source": "group:2:0",
+      "type": "HasAttribute",
+      "target": "attribute:13"
+    },
+    {
+      "source": "group:6:6",
+      "type": "ParentGroup",
+      "target": "group:6:7"
+    },
+    {
+      "source": "group:1:38",
+      "type": "ParentGroup",
+      "target": "group:1:39"
+    },
+    {
+      "source": "group:4:44",
+      "type": "ParentGroup",
+      "target": "group:4:45"
+    },
+    {
+      "source": "user:0",
+      "type": "HasAttribute",
+      "target": "attribute:1"
+    },
+    {
+      "source": "group:0:8",
+      "type": "ParentGroup",
+      "target": "group:0:9"
+    },
+    {
+      "source": "group:3:11",
+      "type": "ParentGroup",
+      "target": "group:3:12"
+    },
+    {
+      "source": "group:1:0",
+      "type": "ParentGroup",
+      "target": "group:1:1"
+    },
+    {
+      "source": "group:0:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:4:5",
+      "type": "ParentGroup",
+      "target": "group:4:6"
+    },
+    {
+      "source": "group:4:19",
+      "type": "ParentGroup",
+      "target": "group:4:20"
+    },
+    {
+      "source": "group:4:35",
+      "type": "ParentGroup",
+      "target": "group:4:36"
+    },
+    {
+      "source": "group:1:24",
+      "type": "ParentGroup",
+      "target": "group:1:25"
+    },
+    {
+      "source": "group:0:12",
+      "type": "ParentGroup",
+      "target": "group:0:13"
+    },
+    {
+      "source": "group:4:24",
+      "type": "ParentGroup",
+      "target": "group:4:25"
+    },
+    {
+      "source": "group:2:29",
+      "type": "ParentGroup",
+      "target": "group:2:30"
+    },
+    {
+      "source": "group:7:21",
+      "type": "ParentGroup",
+      "target": "group:7:22"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:7:0"
+    },
+    {
+      "source": "group:1:44",
+      "type": "ParentGroup",
+      "target": "group:1:45"
+    },
+    {
+      "source": "group:1:27",
+      "type": "ParentGroup",
+      "target": "group:1:28"
+    },
+    {
+      "source": "group:5:35",
+      "type": "ParentGroup",
+      "target": "group:5:36"
+    },
+    {
+      "source": "group:5:32",
+      "type": "ParentGroup",
+      "target": "group:5:33"
+    },
+    {
+      "source": "group:6:11",
+      "type": "ParentGroup",
+      "target": "group:6:12"
+    },
+    {
+      "source": "group:6:5",
+      "type": "ParentGroup",
+      "target": "group:6:6"
+    },
+    {
+      "source": "group:5:0",
+      "type": "ParentGroup",
+      "target": "group:5:1"
+    },
+    {
+      "source": "group:0:26",
+      "type": "ParentGroup",
+      "target": "group:0:27"
+    },
+    {
+      "source": "group:1:22",
+      "type": "ParentGroup",
+      "target": "group:1:23"
+    },
+    {
+      "source": "group:7:0",
+      "type": "ParentGroup",
+      "target": "group:7:1"
+    },
+    {
+      "source": "group:7:37",
+      "type": "ParentGroup",
+      "target": "group:7:38"
+    },
+    {
+      "source": "group:4:4",
+      "type": "ParentGroup",
+      "target": "group:4:5"
+    },
+    {
+      "source": "group:3:39",
+      "type": "ParentGroup",
+      "target": "group:3:40"
+    },
+    {
+      "source": "group:0:29",
+      "type": "ParentGroup",
+      "target": "group:0:30"
+    },
+    {
+      "source": "group:5:16",
+      "type": "ParentGroup",
+      "target": "group:5:17"
+    },
+    {
+      "source": "group:7:41",
+      "type": "ParentGroup",
+      "target": "group:7:42"
+    },
+    {
+      "source": "group:2:27",
+      "type": "ParentGroup",
+      "target": "group:2:28"
+    },
+    {
+      "source": "group:6:30",
+      "type": "ParentGroup",
+      "target": "group:6:31"
+    },
+    {
+      "source": "group:0:24",
+      "type": "ParentGroup",
+      "target": "group:0:25"
+    },
+    {
+      "source": "group:4:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:0:2",
+      "type": "ParentGroup",
+      "target": "group:0:3"
+    },
+    {
+      "source": "group:1:46",
+      "type": "ParentGroup",
+      "target": "group:1:47"
+    },
+    {
+      "source": "group:3:27",
+      "type": "ParentGroup",
+      "target": "group:3:28"
+    },
+    {
+      "source": "group:4:39",
+      "type": "ParentGroup",
+      "target": "group:4:40"
+    },
+    {
+      "source": "group:4:34",
+      "type": "ParentGroup",
+      "target": "group:4:35"
+    },
+    {
+      "source": "group:0:7",
+      "type": "ParentGroup",
+      "target": "group:0:8"
+    },
+    {
+      "source": "group:2:35",
+      "type": "ParentGroup",
+      "target": "group:2:36"
+    },
+    {
+      "source": "group:0:27",
+      "type": "ParentGroup",
+      "target": "group:0:28"
+    },
+    {
+      "source": "group:0:43",
+      "type": "ParentGroup",
+      "target": "group:0:44"
+    },
+    {
+      "source": "group:4:22",
+      "type": "ParentGroup",
+      "target": "group:4:23"
+    },
+    {
+      "source": "group:5:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:4:33",
+      "type": "ParentGroup",
+      "target": "group:4:34"
+    },
+    {
+      "source": "group:1:45",
+      "type": "ParentGroup",
+      "target": "group:1:46"
+    },
+    {
+      "source": "group:6:16",
+      "type": "ParentGroup",
+      "target": "group:6:17"
+    },
+    {
+      "source": "group:5:31",
+      "type": "ParentGroup",
+      "target": "group:5:32"
+    },
+    {
+      "source": "group:4:28",
+      "type": "ParentGroup",
+      "target": "group:4:29"
+    },
+    {
+      "source": "group:1:14",
+      "type": "ParentGroup",
+      "target": "group:1:15"
+    },
+    {
+      "source": "group:6:13",
+      "type": "ParentGroup",
+      "target": "group:6:14"
+    },
+    {
+      "source": "group:1:21",
+      "type": "ParentGroup",
+      "target": "group:1:22"
+    },
+    {
+      "source": "group:0:1",
+      "type": "HasAttribute",
+      "target": "attribute:3"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:5:0"
+    },
+    {
+      "source": "group:3:18",
+      "type": "ParentGroup",
+      "target": "group:3:19"
+    },
+    {
+      "source": "group:5:23",
+      "type": "ParentGroup",
+      "target": "group:5:24"
+    },
+    {
+      "source": "group:3:40",
+      "type": "ParentGroup",
+      "target": "group:3:41"
+    },
+    {
+      "source": "group:7:42",
+      "type": "ParentGroup",
+      "target": "group:7:43"
+    },
+    {
+      "source": "group:3:25",
+      "type": "ParentGroup",
+      "target": "group:3:26"
+    },
+    {
+      "source": "group:6:1",
+      "type": "ParentGroup",
+      "target": "group:6:2"
+    },
+    {
+      "source": "group:5:3",
+      "type": "ParentGroup",
+      "target": "group:5:4"
+    },
+    {
+      "source": "group:0:45",
+      "type": "ParentGroup",
+      "target": "group:0:46"
+    },
+    {
+      "source": "group:7:23",
+      "type": "ParentGroup",
+      "target": "group:7:24"
+    },
+    {
+      "source": "group:5:38",
+      "type": "ParentGroup",
+      "target": "group:5:39"
+    },
+    {
+      "source": "group:6:0",
+      "type": "HasAttribute",
+      "target": "attribute:21"
+    },
+    {
+      "source": "group:shared",
+      "type": "HasAttribute",
+      "target": "attribute:7"
+    },
+    {
+      "source": "group:6:39",
+      "type": "ParentGroup",
+      "target": "group:6:40"
+    },
+    {
+      "source": "group:2:45",
+      "type": "ParentGroup",
+      "target": "group:2:46"
+    },
+    {
+      "source": "group:6:24",
+      "type": "ParentGroup",
+      "target": "group:6:25"
+    },
+    {
+      "source": "group:0:5",
+      "type": "ParentGroup",
+      "target": "group:0:6"
+    },
+    {
+      "source": "group:7:29",
+      "type": "ParentGroup",
+      "target": "group:7:30"
+    },
+    {
+      "source": "group:0:31",
+      "type": "ParentGroup",
+      "target": "group:0:32"
+    },
+    {
+      "source": "group:4:6",
+      "type": "ParentGroup",
+      "target": "group:4:7"
+    },
+    {
+      "source": "group:0:41",
+      "type": "ParentGroup",
+      "target": "group:0:42"
+    },
+    {
+      "source": "group:2:4",
+      "type": "ParentGroup",
+      "target": "group:2:5"
+    },
+    {
+      "source": "group:6:41",
+      "type": "ParentGroup",
+      "target": "group:6:42"
+    },
+    {
+      "source": "group:7:11",
+      "type": "ParentGroup",
+      "target": "group:7:12"
+    },
+    {
+      "source": "group:0:6",
+      "type": "ParentGroup",
+      "target": "group:0:7"
+    },
+    {
+      "source": "group:3:14",
+      "type": "ParentGroup",
+      "target": "group:3:15"
+    },
+    {
+      "source": "group:2:12",
+      "type": "ParentGroup",
+      "target": "group:2:13"
+    },
+    {
+      "source": "group:4:3",
+      "type": "ParentGroup",
+      "target": "group:4:4"
+    },
+    {
+      "source": "group:4:17",
+      "type": "ParentGroup",
+      "target": "group:4:18"
+    },
+    {
+      "source": "group:6:14",
+      "type": "ParentGroup",
+      "target": "group:6:15"
+    },
+    {
+      "source": "group:1:6",
+      "type": "ParentGroup",
+      "target": "group:1:7"
+    },
+    {
+      "source": "group:1:24",
+      "type": "HasAttribute",
+      "target": "attribute:12"
+    },
+    {
+      "source": "group:2:40",
+      "type": "ParentGroup",
+      "target": "group:2:41"
+    },
+    {
+      "source": "group:2:38",
+      "type": "ParentGroup",
+      "target": "group:2:39"
+    },
+    {
+      "source": "group:5:6",
+      "type": "ParentGroup",
+      "target": "group:5:7"
+    },
+    {
+      "source": "group:3:43",
+      "type": "ParentGroup",
+      "target": "group:3:44"
+    },
+    {
+      "source": "group:3:24",
+      "type": "HasAttribute",
+      "target": "attribute:16"
+    },
+    {
+      "source": "group:5:9",
+      "type": "ParentGroup",
+      "target": "group:5:10"
+    },
+    {
+      "source": "group:0:0",
+      "type": "ParentGroup",
+      "target": "group:0:1"
+    },
+    {
+      "source": "group:2:23",
+      "type": "ParentGroup",
+      "target": "group:2:24"
+    },
+    {
+      "source": "group:6:31",
+      "type": "ParentGroup",
+      "target": "group:6:32"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:2:0"
+    },
+    {
+      "source": "group:0:4",
+      "type": "ParentGroup",
+      "target": "group:0:5"
+    },
+    {
+      "source": "group:3:1",
+      "type": "ParentGroup",
+      "target": "group:3:2"
+    },
+    {
+      "source": "group:5:19",
+      "type": "ParentGroup",
+      "target": "group:5:20"
+    },
+    {
+      "source": "group:5:46",
+      "type": "ParentGroup",
+      "target": "group:5:47"
+    },
+    {
+      "source": "group:7:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:0:14",
+      "type": "ParentGroup",
+      "target": "group:0:15"
+    },
+    {
+      "source": "group:6:23",
+      "type": "ParentGroup",
+      "target": "group:6:24"
+    },
+    {
+      "source": "group:2:20",
+      "type": "ParentGroup",
+      "target": "group:2:21"
+    },
+    {
+      "source": "group:7:6",
+      "type": "ParentGroup",
+      "target": "group:7:7"
+    },
+    {
+      "source": "group:1:34",
+      "type": "ParentGroup",
+      "target": "group:1:35"
+    },
+    {
+      "source": "group:2:5",
+      "type": "ParentGroup",
+      "target": "group:2:6"
+    },
+    {
+      "source": "group:2:7",
+      "type": "ParentGroup",
+      "target": "group:2:8"
+    },
+    {
+      "source": "group:0:15",
+      "type": "ParentGroup",
+      "target": "group:0:16"
+    },
+    {
+      "source": "group:5:12",
+      "type": "ParentGroup",
+      "target": "group:5:13"
+    },
+    {
+      "source": "group:3:32",
+      "type": "ParentGroup",
+      "target": "group:3:33"
+    },
+    {
+      "source": "group:0:38",
+      "type": "ParentGroup",
+      "target": "group:0:39"
+    },
+    {
+      "source": "group:3:29",
+      "type": "ParentGroup",
+      "target": "group:3:30"
+    },
+    {
+      "source": "group:6:8",
+      "type": "ParentGroup",
+      "target": "group:6:9"
+    },
+    {
+      "source": "group:6:34",
+      "type": "ParentGroup",
+      "target": "group:6:35"
+    },
+    {
+      "source": "group:4:24",
+      "type": "HasAttribute",
+      "target": "attribute:18"
+    },
+    {
+      "source": "group:6:21",
+      "type": "ParentGroup",
+      "target": "group:6:22"
+    },
+    {
+      "source": "group:shared",
+      "type": "HasAttribute",
+      "target": "attribute:4"
+    },
+    {
+      "source": "group:2:39",
+      "type": "ParentGroup",
+      "target": "group:2:40"
+    },
+    {
+      "source": "group:7:20",
+      "type": "ParentGroup",
+      "target": "group:7:21"
+    },
+    {
+      "source": "group:1:35",
+      "type": "ParentGroup",
+      "target": "group:1:36"
+    },
+    {
+      "source": "group:1:19",
+      "type": "ParentGroup",
+      "target": "group:1:20"
+    },
+    {
+      "source": "group:1:10",
+      "type": "ParentGroup",
+      "target": "group:1:11"
+    },
+    {
+      "source": "group:1:23",
+      "type": "ParentGroup",
+      "target": "group:1:24"
+    },
+    {
+      "source": "group:3:34",
+      "type": "ParentGroup",
+      "target": "group:3:35"
+    },
+    {
+      "source": "group:6:43",
+      "type": "ParentGroup",
+      "target": "group:6:44"
+    },
+    {
+      "source": "group:5:10",
+      "type": "ParentGroup",
+      "target": "group:5:11"
+    },
+    {
+      "source": "group:4:16",
+      "type": "ParentGroup",
+      "target": "group:4:17"
+    },
+    {
+      "source": "group:1:11",
+      "type": "ParentGroup",
+      "target": "group:1:12"
+    },
+    {
+      "source": "group:6:19",
+      "type": "ParentGroup",
+      "target": "group:6:20"
+    },
+    {
+      "source": "group:5:39",
+      "type": "ParentGroup",
+      "target": "group:5:40"
+    },
+    {
+      "source": "group:7:31",
+      "type": "ParentGroup",
+      "target": "group:7:32"
+    },
+    {
+      "source": "group:4:2",
+      "type": "ParentGroup",
+      "target": "group:4:3"
+    },
+    {
+      "source": "group:5:18",
+      "type": "ParentGroup",
+      "target": "group:5:19"
+    },
+    {
+      "source": "group:1:20",
+      "type": "ParentGroup",
+      "target": "group:1:21"
+    },
+    {
+      "source": "group:3:15",
+      "type": "ParentGroup",
+      "target": "group:3:16"
+    },
+    {
+      "source": "group:5:1",
+      "type": "ParentGroup",
+      "target": "group:5:2"
+    },
+    {
+      "source": "group:3:44",
+      "type": "ParentGroup",
+      "target": "group:3:45"
+    },
+    {
+      "source": "group:1:16",
+      "type": "ParentGroup",
+      "target": "group:1:17"
+    },
+    {
+      "source": "group:6:25",
+      "type": "ParentGroup",
+      "target": "group:6:26"
+    },
+    {
+      "source": "group:7:40",
+      "type": "ParentGroup",
+      "target": "group:7:41"
+    },
+    {
+      "source": "group:6:4",
+      "type": "ParentGroup",
+      "target": "group:6:5"
+    },
+    {
+      "source": "group:3:42",
+      "type": "ParentGroup",
+      "target": "group:3:43"
+    },
+    {
+      "source": "group:0:39",
+      "type": "ParentGroup",
+      "target": "group:0:40"
+    },
+    {
+      "source": "group:7:16",
+      "type": "ParentGroup",
+      "target": "group:7:17"
+    },
+    {
+      "source": "group:2:41",
+      "type": "ParentGroup",
+      "target": "group:2:42"
+    },
+    {
+      "source": "group:6:26",
+      "type": "ParentGroup",
+      "target": "group:6:27"
+    },
+    {
+      "source": "group:7:45",
+      "type": "ParentGroup",
+      "target": "group:7:46"
+    },
+    {
+      "source": "group:2:30",
+      "type": "ParentGroup",
+      "target": "group:2:31"
+    },
+    {
+      "source": "group:5:21",
+      "type": "ParentGroup",
+      "target": "group:5:22"
+    },
+    {
+      "source": "group:3:36",
+      "type": "ParentGroup",
+      "target": "group:3:37"
+    },
+    {
+      "source": "group:7:44",
+      "type": "ParentGroup",
+      "target": "group:7:45"
+    },
+    {
+      "source": "group:7:18",
+      "type": "ParentGroup",
+      "target": "group:7:19"
+    },
+    {
+      "source": "group:7:22",
+      "type": "ParentGroup",
+      "target": "group:7:23"
+    },
+    {
+      "source": "group:4:31",
+      "type": "ParentGroup",
+      "target": "group:4:32"
+    },
+    {
+      "source": "group:3:45",
+      "type": "ParentGroup",
+      "target": "group:3:46"
+    },
+    {
+      "source": "group:7:28",
+      "type": "ParentGroup",
+      "target": "group:7:29"
+    },
+    {
+      "source": "group:3:4",
+      "type": "ParentGroup",
+      "target": "group:3:5"
+    },
+    {
+      "source": "group:2:44",
+      "type": "ParentGroup",
+      "target": "group:2:45"
+    },
+    {
+      "source": "group:6:44",
+      "type": "ParentGroup",
+      "target": "group:6:45"
+    },
+    {
+      "source": "group:7:34",
+      "type": "ParentGroup",
+      "target": "group:7:35"
+    },
+    {
+      "source": "group:5:4",
+      "type": "ParentGroup",
+      "target": "group:5:5"
+    },
+    {
+      "source": "group:5:8",
+      "type": "ParentGroup",
+      "target": "group:5:9"
+    },
+    {
+      "source": "group:0:33",
+      "type": "ParentGroup",
+      "target": "group:0:34"
+    },
+    {
+      "source": "group:7:0",
+      "type": "HasAttribute",
+      "target": "attribute:23"
+    },
+    {
+      "source": "group:0:30",
+      "type": "ParentGroup",
+      "target": "group:0:31"
+    },
+    {
+      "source": "group:5:11",
+      "type": "ParentGroup",
+      "target": "group:5:12"
+    },
+    {
+      "source": "group:4:37",
+      "type": "ParentGroup",
+      "target": "group:4:38"
+    },
+    {
+      "source": "group:6:18",
+      "type": "ParentGroup",
+      "target": "group:6:19"
+    },
+    {
+      "source": "group:7:8",
+      "type": "ParentGroup",
+      "target": "group:7:9"
+    },
+    {
+      "source": "group:5:26",
+      "type": "ParentGroup",
+      "target": "group:5:27"
+    },
+    {
+      "source": "group:2:19",
+      "type": "ParentGroup",
+      "target": "group:2:20"
+    },
+    {
+      "source": "group:2:33",
+      "type": "ParentGroup",
+      "target": "group:2:34"
+    },
+    {
+      "source": "group:3:30",
+      "type": "ParentGroup",
+      "target": "group:3:31"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:4:0"
+    },
+    {
+      "source": "group:4:8",
+      "type": "ParentGroup",
+      "target": "group:4:9"
+    },
+    {
+      "source": "group:7:38",
+      "type": "ParentGroup",
+      "target": "group:7:39"
+    },
+    {
+      "source": "group:2:13",
+      "type": "ParentGroup",
+      "target": "group:2:14"
+    },
+    {
+      "source": "group:4:20",
+      "type": "ParentGroup",
+      "target": "group:4:21"
+    },
+    {
+      "source": "group:1:4",
+      "type": "ParentGroup",
+      "target": "group:1:5"
+    },
+    {
+      "source": "group:0:1",
+      "type": "ParentGroup",
+      "target": "group:0:2"
+    },
+    {
+      "source": "group:5:27",
+      "type": "ParentGroup",
+      "target": "group:5:28"
+    },
+    {
+      "source": "group:2:25",
+      "type": "ParentGroup",
+      "target": "group:2:26"
+    },
+    {
+      "source": "group:7:4",
+      "type": "ParentGroup",
+      "target": "group:7:5"
+    },
+    {
+      "source": "group:5:7",
+      "type": "ParentGroup",
+      "target": "group:5:8"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:3:0"
+    },
+    {
+      "source": "group:2:0",
+      "type": "ParentGroup",
+      "target": "group:2:1"
+    },
+    {
+      "source": "group:4:15",
+      "type": "ParentGroup",
+      "target": "group:4:16"
+    },
+    {
+      "source": "group:4:36",
+      "type": "ParentGroup",
+      "target": "group:4:37"
+    },
+    {
+      "source": "group:0:36",
+      "type": "ParentGroup",
+      "target": "group:0:37"
+    },
+    {
+      "source": "group:4:46",
+      "type": "ParentGroup",
+      "target": "group:4:47"
+    },
+    {
+      "source": "group:2:26",
+      "type": "ParentGroup",
+      "target": "group:2:27"
+    },
+    {
+      "source": "group:0:22",
+      "type": "ParentGroup",
+      "target": "group:0:23"
+    },
+    {
+      "source": "group:7:27",
+      "type": "ParentGroup",
+      "target": "group:7:28"
+    },
+    {
+      "source": "group:0:24",
+      "type": "HasAttribute",
+      "target": "attribute:10"
+    },
+    {
+      "source": "group:2:2",
+      "type": "ParentGroup",
+      "target": "group:2:3"
+    },
+    {
+      "source": "group:2:16",
+      "type": "ParentGroup",
+      "target": "group:2:17"
+    },
+    {
+      "source": "group:6:36",
+      "type": "ParentGroup",
+      "target": "group:6:37"
+    },
+    {
+      "source": "group:2:21",
+      "type": "ParentGroup",
+      "target": "group:2:22"
+    },
+    {
+      "source": "group:0:46",
+      "type": "ParentGroup",
+      "target": "group:0:47"
+    },
+    {
+      "source": "group:3:23",
+      "type": "ParentGroup",
+      "target": "group:3:24"
+    },
+    {
+      "source": "group:5:17",
+      "type": "ParentGroup",
+      "target": "group:5:18"
+    },
+    {
+      "source": "group:2:46",
+      "type": "ParentGroup",
+      "target": "group:2:47"
+    },
+    {
+      "source": "group:0:42",
+      "type": "ParentGroup",
+      "target": "group:0:43"
+    },
+    {
+      "source": "group:1:36",
+      "type": "ParentGroup",
+      "target": "group:1:37"
+    },
+    {
+      "source": "group:4:45",
+      "type": "ParentGroup",
+      "target": "group:4:46"
+    },
+    {
+      "source": "group:6:35",
+      "type": "ParentGroup",
+      "target": "group:6:36"
+    },
+    {
+      "source": "group:2:10",
+      "type": "ParentGroup",
+      "target": "group:2:11"
+    },
+    {
+      "source": "group:5:42",
+      "type": "ParentGroup",
+      "target": "group:5:43"
+    },
+    {
+      "source": "group:4:29",
+      "type": "ParentGroup",
+      "target": "group:4:30"
+    },
+    {
+      "source": "group:4:41",
+      "type": "ParentGroup",
+      "target": "group:4:42"
+    },
+    {
+      "source": "group:3:16",
+      "type": "ParentGroup",
+      "target": "group:3:17"
+    },
+    {
+      "source": "group:7:43",
+      "type": "ParentGroup",
+      "target": "group:7:44"
+    },
+    {
+      "source": "user:0",
+      "type": "HasAttribute",
+      "target": "attribute:2"
+    },
+    {
+      "source": "group:2:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:3:7",
+      "type": "ParentGroup",
+      "target": "group:3:8"
+    },
+    {
+      "source": "group:6:27",
+      "type": "ParentGroup",
+      "target": "group:6:28"
+    },
+    {
+      "source": "group:5:34",
+      "type": "ParentGroup",
+      "target": "group:5:35"
+    },
+    {
+      "source": "group:4:10",
+      "type": "ParentGroup",
+      "target": "group:4:11"
+    },
+    {
+      "source": "group:3:6",
+      "type": "ParentGroup",
+      "target": "group:3:7"
+    },
+    {
+      "source": "group:5:45",
+      "type": "ParentGroup",
+      "target": "group:5:46"
+    },
+    {
+      "source": "group:1:39",
+      "type": "ParentGroup",
+      "target": "group:1:40"
+    },
+    {
+      "source": "group:3:46",
+      "type": "ParentGroup",
+      "target": "group:3:47"
+    },
+    {
+      "source": "group:4:18",
+      "type": "ParentGroup",
+      "target": "group:4:19"
+    },
+    {
+      "source": "group:7:13",
+      "type": "ParentGroup",
+      "target": "group:7:14"
+    },
+    {
+      "source": "group:shared",
+      "type": "HasAttribute",
+      "target": "attribute:8"
+    },
+    {
+      "source": "group:5:37",
+      "type": "ParentGroup",
+      "target": "group:5:38"
+    },
+    {
+      "source": "group:3:3",
+      "type": "ParentGroup",
+      "target": "group:3:4"
+    },
+    {
+      "source": "group:4:9",
+      "type": "ParentGroup",
+      "target": "group:4:10"
+    },
+    {
+      "source": "group:3:19",
+      "type": "ParentGroup",
+      "target": "group:3:20"
+    },
+    {
+      "source": "group:4:12",
+      "type": "ParentGroup",
+      "target": "group:4:13"
+    },
+    {
+      "source": "group:3:10",
+      "type": "ParentGroup",
+      "target": "group:3:11"
+    },
+    {
+      "source": "group:5:13",
+      "type": "ParentGroup",
+      "target": "group:5:14"
+    },
+    {
+      "source": "group:3:5",
+      "type": "ParentGroup",
+      "target": "group:3:6"
+    },
+    {
+      "source": "group:1:13",
+      "type": "ParentGroup",
+      "target": "group:1:14"
+    },
+    {
+      "source": "group:6:38",
+      "type": "ParentGroup",
+      "target": "group:6:39"
+    },
+    {
+      "source": "group:7:1",
+      "type": "ParentGroup",
+      "target": "group:7:2"
+    },
+    {
+      "source": "group:4:0",
+      "type": "HasAttribute",
+      "target": "attribute:17"
+    },
+    {
+      "source": "group:0:0",
+      "type": "HasAttribute",
+      "target": "attribute:9"
+    },
+    {
+      "source": "user:0",
+      "type": "HasAttribute",
+      "target": "attribute:5"
+    },
+    {
+      "source": "group:2:1",
+      "type": "ParentGroup",
+      "target": "group:2:2"
+    },
+    {
+      "source": "group:5:29",
+      "type": "ParentGroup",
+      "target": "group:5:30"
+    },
+    {
+      "source": "group:5:20",
+      "type": "ParentGroup",
+      "target": "group:5:21"
+    },
+    {
+      "source": "@actor",
+      "type": "SuiteEntry",
+      "target": "user:0"
+    },
+    {
+      "source": "group:6:37",
+      "type": "ParentGroup",
+      "target": "group:6:38"
+    },
+    {
+      "source": "group:0:21",
+      "type": "ParentGroup",
+      "target": "group:0:22"
+    },
+    {
+      "source": "group:2:31",
+      "type": "ParentGroup",
+      "target": "group:2:32"
+    },
+    {
+      "source": "group:1:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:6:0",
+      "type": "ParentGroup",
+      "target": "group:6:1"
+    },
+    {
+      "source": "group:4:0",
+      "type": "ParentGroup",
+      "target": "group:4:1"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:6:0"
+    },
+    {
+      "source": "group:5:15",
+      "type": "ParentGroup",
+      "target": "group:5:16"
+    },
+    {
+      "source": "group:6:15",
+      "type": "ParentGroup",
+      "target": "group:6:16"
+    },
+    {
+      "source": "group:4:26",
+      "type": "ParentGroup",
+      "target": "group:4:27"
+    },
+    {
+      "source": "group:3:12",
+      "type": "ParentGroup",
+      "target": "group:3:13"
+    },
+    {
+      "source": "group:3:28",
+      "type": "ParentGroup",
+      "target": "group:3:29"
+    },
+    {
+      "source": "group:4:25",
+      "type": "ParentGroup",
+      "target": "group:4:26"
+    },
+    {
+      "source": "group:6:10",
+      "type": "ParentGroup",
+      "target": "group:6:11"
+    },
+    {
+      "source": "group:7:26",
+      "type": "ParentGroup",
+      "target": "group:7:27"
+    },
+    {
+      "source": "group:7:24",
+      "type": "ParentGroup",
+      "target": "group:7:25"
+    },
+    {
+      "source": "group:2:36",
+      "type": "ParentGroup",
+      "target": "group:2:37"
+    },
+    {
+      "source": "group:6:2",
+      "type": "ParentGroup",
+      "target": "group:6:3"
+    },
+    {
+      "source": "group:7:35",
+      "type": "ParentGroup",
+      "target": "group:7:36"
+    },
+    {
+      "source": "group:2:34",
+      "type": "ParentGroup",
+      "target": "group:2:35"
+    },
+    {
+      "source": "group:1:9",
+      "type": "ParentGroup",
+      "target": "group:1:10"
+    },
+    {
+      "source": "group:0:13",
+      "type": "ParentGroup",
+      "target": "group:0:14"
+    },
+    {
+      "source": "group:3:21",
+      "type": "ParentGroup",
+      "target": "group:3:22"
+    },
+    {
+      "source": "group:5:28",
+      "type": "ParentGroup",
+      "target": "group:5:29"
+    },
+    {
+      "source": "group:7:3",
+      "type": "ParentGroup",
+      "target": "group:7:4"
+    },
+    {
+      "source": "group:7:12",
+      "type": "ParentGroup",
+      "target": "group:7:13"
+    },
+    {
+      "source": "group:5:14",
+      "type": "ParentGroup",
+      "target": "group:5:15"
+    },
+    {
+      "source": "group:6:33",
+      "type": "ParentGroup",
+      "target": "group:6:34"
+    },
+    {
+      "source": "group:7:19",
+      "type": "ParentGroup",
+      "target": "group:7:20"
+    },
+    {
+      "source": "group:7:10",
+      "type": "ParentGroup",
+      "target": "group:7:11"
+    },
+    {
+      "source": "group:0:34",
+      "type": "ParentGroup",
+      "target": "group:0:35"
+    },
+    {
+      "source": "group:2:43",
+      "type": "ParentGroup",
+      "target": "group:2:44"
+    },
+    {
+      "source": "group:3:20",
+      "type": "ParentGroup",
+      "target": "group:3:21"
+    },
+    {
+      "source": "group:4:7",
+      "type": "ParentGroup",
+      "target": "group:4:8"
+    },
+    {
+      "source": "user:0",
+      "type": "MemberOf",
+      "target": "group:1:0"
+    },
+    {
+      "source": "group:6:42",
+      "type": "ParentGroup",
+      "target": "group:6:43"
+    },
+    {
+      "source": "group:7:36",
+      "type": "ParentGroup",
+      "target": "group:7:37"
+    },
+    {
+      "source": "group:2:15",
+      "type": "ParentGroup",
+      "target": "group:2:16"
+    },
+    {
+      "source": "group:2:17",
+      "type": "ParentGroup",
+      "target": "group:2:18"
+    },
+    {
+      "source": "group:3:8",
+      "type": "ParentGroup",
+      "target": "group:3:9"
+    },
+    {
+      "source": "group:3:31",
+      "type": "ParentGroup",
+      "target": "group:3:32"
+    },
+    {
+      "source": "group:4:38",
+      "type": "ParentGroup",
+      "target": "group:4:39"
+    },
+    {
+      "source": "group:2:3",
+      "type": "ParentGroup",
+      "target": "group:2:4"
+    },
+    {
+      "source": "group:2:14",
+      "type": "ParentGroup",
+      "target": "group:2:15"
+    },
+    {
+      "source": "group:4:43",
+      "type": "ParentGroup",
+      "target": "group:4:44"
+    },
+    {
+      "source": "group:0:18",
+      "type": "ParentGroup",
+      "target": "group:0:19"
+    },
+    {
+      "source": "group:3:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:1:5",
+      "type": "ParentGroup",
+      "target": "group:1:6"
+    },
+    {
+      "source": "group:7:15",
+      "type": "ParentGroup",
+      "target": "group:7:16"
+    },
+    {
+      "source": "group:1:31",
+      "type": "ParentGroup",
+      "target": "group:1:32"
+    },
+    {
+      "source": "group:2:37",
+      "type": "ParentGroup",
+      "target": "group:2:38"
+    },
+    {
+      "source": "user:0",
+      "type": "HasAttribute",
+      "target": "attribute:0"
+    },
+    {
+      "source": "group:6:47",
+      "type": "ParentGroup",
+      "target": "group:shared"
+    },
+    {
+      "source": "group:4:13",
+      "type": "ParentGroup",
+      "target": "group:4:14"
+    },
+    {
+      "source": "group:3:22",
+      "type": "ParentGroup",
+      "target": "group:3:23"
+    },
+    {
+      "source": "group:7:33",
+      "type": "ParentGroup",
+      "target": "group:7:34"
+    },
+    {
+      "source": "group:1:41",
+      "type": "ParentGroup",
+      "target": "group:1:42"
+    },
+    {
+      "source": "group:0:11",
+      "type": "ParentGroup",
+      "target": "group:0:12"
+    },
+    {
+      "source": "group:4:14",
+      "type": "ParentGroup",
+      "target": "group:4:15"
+    },
+    {
+      "source": "group:1:40",
+      "type": "ParentGroup",
+      "target": "group:1:41"
+    },
+    {
+      "source": "group:1:33",
+      "type": "ParentGroup",
+      "target": "group:1:34"
+    },
+    {
+      "source": "group:2:22",
+      "type": "ParentGroup",
+      "target": "group:2:23"
+    },
+    {
+      "source": "group:1:29",
+      "type": "ParentGroup",
+      "target": "group:1:30"
+    },
+    {
+      "source": "group:7:39",
+      "type": "ParentGroup",
+      "target": "group:7:40"
+    },
+    {
+      "source": "group:6:22",
+      "type": "ParentGroup",
+      "target": "group:6:23"
+    },
+    {
+      "source": "group:4:11",
+      "type": "ParentGroup",
+      "target": "group:4:12"
+    },
+    {
+      "source": "group:5:40",
+      "type": "ParentGroup",
+      "target": "group:5:41"
+    },
+    {
+      "source": "group:3:33",
+      "type": "ParentGroup",
+      "target": "group:3:34"
+    },
+    {
+      "source": "group:1:2",
+      "type": "ParentGroup",
+      "target": "group:1:3"
+    },
+    {
+      "source": "group:6:46",
+      "type": "ParentGroup",
+      "target": "group:6:47"
+    },
+    {
+      "source": "group:2:28",
+      "type": "ParentGroup",
+      "target": "group:2:29"
+    },
+    {
+      "source": "group:7:5",
+      "type": "ParentGroup",
+      "target": "group:7:6"
+    },
+    {
+      "source": "group:2:8",
+      "type": "ParentGroup",
+      "target": "group:2:9"
+    },
+    {
+      "source": "group:3:35",
+      "type": "ParentGroup",
+      "target": "group:3:36"
+    },
+    {
+      "source": "group:0:19",
+      "type": "ParentGroup",
+      "target": "group:0:20"
+    },
+    {
+      "source": "group:3:38",
+      "type": "ParentGroup",
+      "target": "group:3:39"
+    },
+    {
+      "source": "group:3:9",
+      "type": "ParentGroup",
+      "target": "group:3:10"
+    },
+    {
+      "source": "group:0:20",
+      "type": "ParentGroup",
+      "target": "group:0:21"
+    },
+    {
+      "source": "group:1:15",
+      "type": "ParentGroup",
+      "target": "group:1:16"
+    },
+    {
+      "source": "group:4:23",
+      "type": "ParentGroup",
+      "target": "group:4:24"
+    },
+    {
+      "source": "group:1:25",
+      "type": "ParentGroup",
+      "target": "group:1:26"
+    },
+    {
+      "source": "group:7:24",
+      "type": "HasAttribute",
+      "target": "attribute:24"
+    },
+    {
+      "source": "group:6:3",
+      "type": "ParentGroup",
+      "target": "group:6:4"
+    },
+    {
+      "source": "group:3:41",
+      "type": "ParentGroup",
+      "target": "group:3:42"
+    },
+    {
+      "source": "group:0:17",
+      "type": "ParentGroup",
+      "target": "group:0:18"
+    },
+    {
+      "source": "group:5:33",
+      "type": "ParentGroup",
+      "target": "group:5:34"
+    },
+    {
+      "source": "group:1:26",
+      "type": "ParentGroup",
+      "target": "group:1:27"
+    },
+    {
+      "source": "group:7:9",
+      "type": "ParentGroup",
+      "target": "group:7:10"
+    },
+    {
+      "source": "group:0:37",
+      "type": "ParentGroup",
+      "target": "group:0:38"
+    },
+    {
+      "source": "group:1:7",
+      "type": "ParentGroup",
+      "target": "group:1:8"
+    },
+    {
+      "source": "group:0:3",
+      "type": "ParentGroup",
+      "target": "group:0:4"
+    },
+    {
+      "source": "group:5:41",
+      "type": "ParentGroup",
+      "target": "group:5:42"
+    },
+    {
+      "source": "group:4:21",
+      "type": "ParentGroup",
+      "target": "group:4:22"
+    },
+    {
+      "source": "group:7:17",
+      "type": "ParentGroup",
+      "target": "group:7:18"
+    },
+    {
+      "source": "group:5:36",
+      "type": "ParentGroup",
+      "target": "group:5:37"
+    }
+  ],
+  "metadata": {
+    "scale": "larger",
+    "seed": 42,
+    "constructed_stress_fixture": true,
+    "groups_per_user": 8,
+    "private_chain_depth": 48,
+    "shared_ancestor": true,
+    "maximum_group_entries_per_chain": 49,
+    "group_stream_order": "ascending port_order; upstream does not guarantee this order",
+    "attribute_rows_are_separate": true
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "energy_distribution-threshold-10",
+    "walker": "LoadBalance",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "energy_distribution-threshold-25",
+    "walker": "LoadBalance",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "energy_distribution-threshold-50",
+    "walker": "LoadBalance",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

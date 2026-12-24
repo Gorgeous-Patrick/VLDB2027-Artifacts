@@ -1,0 +1,6227 @@
+[
+  {
+    "operation": {
+      "op_id": "assembly_bom-threshold-10",
+      "walker": "MaterialRollup",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "part:00000",
+          "handler": "part",
+          "level": 1
+        },
+        {
+          "key": "part:00001",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00243",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00002",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00042",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00082",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00244",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00284",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00324",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00003",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00016",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00029",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00043",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00056",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00069",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00083",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00096",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00109",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00245",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00258",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00271",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00285",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00298",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00325",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00338",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00351",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00004",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00008",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00012",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00017",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00021",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00025",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00030",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00034",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00044",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00048",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00057",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00061",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00065",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00070",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00074",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00078",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00084",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00088",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00092",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00097",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00105",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00110",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00114",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00118",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00246",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00250",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00254",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00259",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00263",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00267",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00272",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00280",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00286",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00294",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00299",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00303",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00307",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00326",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00330",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00334",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00339",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00343",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00347",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00352",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00356",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00005",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00006",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00007",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00009",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00011",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00013",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00014",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00015",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00018",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00019",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00020",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00022",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00023",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00026",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00027",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00028",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00031",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00032",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00033",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00035",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00036",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00037",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00045",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00046",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00047",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00049",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00050",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00051",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00058",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00060",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00062",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00063",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00064",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00066",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00067",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00068",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00071",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00072",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00075",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00076",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00077",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00079",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00081",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00085",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00086",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00089",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00090",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00091",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00093",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00095",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00098",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00099",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00100",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00106",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00107",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00111",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00112",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00113",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00115",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00116",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00117",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00119",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00120",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00121",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00247",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00249",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00251",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00252",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00253",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00255",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00256",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00257",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00260",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00261",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00264",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00265",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00266",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00268",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00270",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00273",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00274",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00275",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00281",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00282",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00287",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00288",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00289",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00295",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00296",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00300",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00301",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00302",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00304",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00305",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00306",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00308",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00309",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00310",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00327",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00328",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00329",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00331",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00333",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00335",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00336",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00337",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00340",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00341",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00342",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00344",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00345",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00348",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00349",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00350",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00353",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00354",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00355",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00357",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00358",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00359",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "material:00000",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00001",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00002",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00004",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00005",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00006",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00007",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00010",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00011",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00012",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00013",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00014",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00015",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00016",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00018",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00019",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00020",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00021",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00022",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00023",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00024",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00025",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00026",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00027",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00030",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00032",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00033",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00034",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00035",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00036",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00037",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00038",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00039",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00040",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00041",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00042",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00043",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00044",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00046",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00047",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00054",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00055",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00056",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00057",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00058",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00060",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00061",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00062",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00063",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00064",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00065",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00072",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00076",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00077",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00078",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00079",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00080",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00081",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00082",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00083",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00084",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00085",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00086",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00088",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00089",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00090",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00091",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00092",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00093",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00096",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00097",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00098",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00099",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00100",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00102",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00103",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00106",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00107",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00108",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00109",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00110",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00111",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00114",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00116",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00117",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00118",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00119",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00120",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00121",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00124",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00125",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00126",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00127",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00128",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00130",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00131",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00138",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00139",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00140",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00141",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00144",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00145",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00146",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00147",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00148",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00149",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00150",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00151",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00152",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00153",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00154",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00155",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00156",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00158",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00159",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00160",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00161",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00324",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00328",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00329",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00330",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00331",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00332",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00333",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00334",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00335",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00336",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00337",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00338",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00340",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00341",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00342",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00343",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00344",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00345",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00348",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00349",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00350",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00351",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00352",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00354",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00355",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00358",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00359",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00360",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00361",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00362",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00363",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00364",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00365",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00372",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00373",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00374",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00375",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00378",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00379",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00380",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00382",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00383",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00390",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00391",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00392",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00393",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00396",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00397",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00398",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00399",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00400",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00401",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00402",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00403",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00404",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00405",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00406",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00407",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00408",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00410",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00411",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00412",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00413",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00432",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00433",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00434",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00435",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00436",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00438",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00439",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00442",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00443",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00444",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00445",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00446",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00447",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00448",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00449",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00450",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00452",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00453",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00454",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00455",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00456",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00457",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00458",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00459",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00462",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00463",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00464",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00466",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00467",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00468",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00469",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00470",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00471",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00472",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00473",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00474",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00475",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00476",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00477",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00478",
+          "handler": "material",
+          "level": 7
+        }
+      ],
+      "visited": 411,
+      "max_depth": 7,
+      "metrics": {
+        "assembly_overhead": 9433,
+        "material_mass": 10535,
+        "heavy_materials": 198
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "assembly_bom-threshold-25",
+      "walker": "MaterialRollup",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "part:00000",
+          "handler": "part",
+          "level": 1
+        },
+        {
+          "key": "part:00001",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00243",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00002",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00042",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00082",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00244",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00284",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00324",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00003",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00016",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00029",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00043",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00056",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00069",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00083",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00096",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00109",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00245",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00258",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00271",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00285",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00298",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00325",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00338",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00351",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00004",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00008",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00012",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00017",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00021",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00025",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00030",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00034",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00044",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00048",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00057",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00061",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00065",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00070",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00074",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00078",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00084",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00088",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00092",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00097",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00105",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00110",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00114",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00118",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00246",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00250",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00254",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00259",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00263",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00267",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00272",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00280",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00286",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00294",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00299",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00303",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00307",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00326",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00330",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00334",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00339",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00343",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00347",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00352",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00356",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00005",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00006",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00007",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00009",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00011",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00013",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00014",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00015",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00018",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00019",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00020",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00022",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00023",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00026",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00027",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00028",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00031",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00032",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00033",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00035",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00036",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00037",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00045",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00046",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00047",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00049",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00050",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00051",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00058",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00060",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00062",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00063",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00064",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00066",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00067",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00068",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00071",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00072",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00075",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00076",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00077",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00079",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00081",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00085",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00086",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00089",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00090",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00091",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00093",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00095",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00098",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00099",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00100",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00106",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00107",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00111",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00112",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00113",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00115",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00116",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00117",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00119",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00120",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00121",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00247",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00249",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00251",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00252",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00253",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00255",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00256",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00257",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00260",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00261",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00264",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00265",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00266",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00268",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00270",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00273",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00274",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00275",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00281",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00282",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00287",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00288",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00289",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00295",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00296",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00300",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00301",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00302",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00304",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00305",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00306",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00308",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00309",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00310",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00327",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00328",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00329",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00331",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00333",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00335",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00336",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00337",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00340",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00341",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00342",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00344",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00345",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00348",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00349",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00350",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00353",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00354",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00355",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00357",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00358",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00359",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "material:00000",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00001",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00002",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00004",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00005",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00006",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00007",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00010",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00011",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00012",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00013",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00014",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00015",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00016",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00018",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00019",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00020",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00021",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00022",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00023",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00024",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00025",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00026",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00027",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00030",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00032",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00033",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00034",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00035",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00036",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00037",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00038",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00039",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00040",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00041",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00042",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00043",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00044",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00046",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00047",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00054",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00055",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00056",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00057",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00058",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00060",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00061",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00062",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00063",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00064",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00065",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00072",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00076",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00077",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00078",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00079",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00080",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00081",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00082",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00083",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00084",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00085",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00086",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00088",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00089",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00090",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00091",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00092",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00093",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00096",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00097",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00098",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00099",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00100",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00102",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00103",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00106",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00107",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00108",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00109",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00110",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00111",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00114",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00116",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00117",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00118",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00119",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00120",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00121",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00124",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00125",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00126",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00127",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00128",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00130",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00131",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00138",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00139",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00140",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00141",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00144",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00145",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00146",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00147",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00148",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00149",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00150",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00151",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00152",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00153",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00154",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00155",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00156",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00158",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00159",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00160",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00161",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00324",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00328",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00329",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00330",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00331",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00332",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00333",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00334",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00335",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00336",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00337",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00338",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00340",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00341",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00342",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00343",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00344",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00345",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00348",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00349",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00350",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00351",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00352",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00354",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00355",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00358",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00359",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00360",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00361",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00362",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00363",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00364",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00365",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00372",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00373",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00374",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00375",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00378",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00379",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00380",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00382",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00383",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00390",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00391",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00392",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00393",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00396",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00397",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00398",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00399",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00400",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00401",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00402",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00403",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00404",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00405",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00406",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00407",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00408",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00410",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00411",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00412",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00413",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00432",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00433",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00434",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00435",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00436",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00438",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00439",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00442",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00443",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00444",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00445",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00446",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00447",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00448",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00449",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00450",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00452",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00453",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00454",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00455",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00456",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00457",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00458",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00459",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00462",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00463",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00464",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00466",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00467",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00468",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00469",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00470",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00471",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00472",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00473",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00474",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00475",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00476",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00477",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00478",
+          "handler": "material",
+          "level": 7
+        }
+      ],
+      "visited": 411,
+      "max_depth": 7,
+      "metrics": {
+        "assembly_overhead": 9433,
+        "material_mass": 10535,
+        "heavy_materials": 161
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "assembly_bom-threshold-50",
+      "walker": "MaterialRollup",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "part:00000",
+          "handler": "part",
+          "level": 1
+        },
+        {
+          "key": "part:00001",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00243",
+          "handler": "part",
+          "level": 2
+        },
+        {
+          "key": "part:00002",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00042",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00082",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00244",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00284",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00324",
+          "handler": "part",
+          "level": 3
+        },
+        {
+          "key": "part:00003",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00016",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00029",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00043",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00056",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00069",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00083",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00096",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00109",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00245",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00258",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00271",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00285",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00298",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00325",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00338",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00351",
+          "handler": "part",
+          "level": 4
+        },
+        {
+          "key": "part:00004",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00008",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00012",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00017",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00021",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00025",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00030",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00034",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00044",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00048",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00057",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00061",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00065",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00070",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00074",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00078",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00084",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00088",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00092",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00097",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00105",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00110",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00114",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00118",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00246",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00250",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00254",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00259",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00263",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00267",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00272",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00280",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00286",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00294",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00299",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00303",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00307",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00326",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00330",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00334",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00339",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00343",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00347",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00352",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00356",
+          "handler": "part",
+          "level": 5
+        },
+        {
+          "key": "part:00005",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00006",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00007",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00009",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00011",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00013",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00014",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00015",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00018",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00019",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00020",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00022",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00023",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00026",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00027",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00028",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00031",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00032",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00033",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00035",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00036",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00037",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00045",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00046",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00047",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00049",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00050",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00051",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00058",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00060",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00062",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00063",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00064",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00066",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00067",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00068",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00071",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00072",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00075",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00076",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00077",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00079",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00081",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00085",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00086",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00089",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00090",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00091",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00093",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00095",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00098",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00099",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00100",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00106",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00107",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00111",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00112",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00113",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00115",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00116",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00117",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00119",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00120",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00121",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00247",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00249",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00251",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00252",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00253",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00255",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00256",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00257",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00260",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00261",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00264",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00265",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00266",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00268",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00270",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00273",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00274",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00275",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00281",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00282",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00287",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00288",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00289",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00295",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00296",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00300",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00301",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00302",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00304",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00305",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00306",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00308",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00309",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00310",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00327",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00328",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00329",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00331",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00333",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00335",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00336",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00337",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00340",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00341",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00342",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00344",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00345",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00348",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00349",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00350",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00353",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00354",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00355",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00357",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00358",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "part:00359",
+          "handler": "part",
+          "level": 6
+        },
+        {
+          "key": "material:00000",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00001",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00002",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00004",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00005",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00006",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00007",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00010",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00011",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00012",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00013",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00014",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00015",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00016",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00018",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00019",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00020",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00021",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00022",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00023",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00024",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00025",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00026",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00027",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00030",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00032",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00033",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00034",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00035",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00036",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00037",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00038",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00039",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00040",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00041",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00042",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00043",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00044",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00046",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00047",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00054",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00055",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00056",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00057",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00058",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00060",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00061",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00062",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00063",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00064",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00065",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00072",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00076",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00077",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00078",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00079",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00080",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00081",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00082",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00083",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00084",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00085",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00086",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00088",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00089",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00090",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00091",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00092",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00093",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00096",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00097",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00098",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00099",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00100",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00102",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00103",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00106",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00107",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00108",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00109",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00110",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00111",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00114",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00116",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00117",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00118",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00119",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00120",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00121",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00124",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00125",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00126",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00127",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00128",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00130",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00131",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00138",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00139",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00140",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00141",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00144",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00145",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00146",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00147",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00148",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00149",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00150",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00151",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00152",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00153",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00154",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00155",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00156",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00158",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00159",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00160",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00161",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00324",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00328",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00329",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00330",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00331",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00332",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00333",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00334",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00335",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00336",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00337",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00338",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00340",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00341",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00342",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00343",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00344",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00345",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00348",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00349",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00350",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00351",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00352",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00354",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00355",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00358",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00359",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00360",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00361",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00362",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00363",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00364",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00365",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00372",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00373",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00374",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00375",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00378",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00379",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00380",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00382",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00383",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00390",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00391",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00392",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00393",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00396",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00397",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00398",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00399",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00400",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00401",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00402",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00403",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00404",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00405",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00406",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00407",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00408",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00410",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00411",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00412",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00413",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00432",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00433",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00434",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00435",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00436",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00438",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00439",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00442",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00443",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00444",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00445",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00446",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00447",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00448",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00449",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00450",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00452",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00453",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00454",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00455",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00456",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00457",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00458",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00459",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00462",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00463",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00464",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00466",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00467",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00468",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00469",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00470",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00471",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00472",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00473",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00474",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00475",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00476",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00477",
+          "handler": "material",
+          "level": 7
+        },
+        {
+          "key": "material:00478",
+          "handler": "material",
+          "level": 7
+        }
+      ],
+      "visited": 411,
+      "max_depth": 7,
+      "metrics": {
+        "assembly_overhead": 9433,
+        "material_mass": 10535,
+        "heavy_materials": 100
+      }
+    }
+  }
+]

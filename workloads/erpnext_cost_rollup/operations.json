@@ -1,0 +1,26 @@
+[
+  {
+    "op_id": "root",
+    "walker": "CostRollup",
+    "target_key": "bom:0",
+    "body": {
+      "initial_cost": 3.0
+    }
+  },
+  {
+    "op_id": "subassembly",
+    "walker": "CostRollup",
+    "target_key": "bom:1",
+    "body": {
+      "initial_cost": 0.0
+    }
+  },
+  {
+    "op_id": "bom_6",
+    "walker": "CostRollup",
+    "target_key": "bom:6",
+    "body": {
+      "initial_cost": 7.0
+    }
+  }
+]

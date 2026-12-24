@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "escalation_org-threshold-10",
+    "walker": "BudgetReview",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "escalation_org-threshold-25",
+    "walker": "BudgetReview",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "escalation_org-threshold-50",
+    "walker": "BudgetReview",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

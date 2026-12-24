@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "assembly_bom-threshold-10",
+    "walker": "MaterialRollup",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "assembly_bom-threshold-25",
+    "walker": "MaterialRollup",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "assembly_bom-threshold-50",
+    "walker": "MaterialRollup",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

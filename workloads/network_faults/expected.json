@@ -1,0 +1,3518 @@
+[
+  {
+    "operation": {
+      "op_id": "network_faults-threshold-10",
+      "walker": "FaultSurvey",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "site:00000",
+          "handler": "site",
+          "level": 1
+        },
+        {
+          "key": "rack:00000",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "rack:00001",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "device:00000",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00001",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00002",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "link:00000",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00001",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00002",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "site:00001",
+          "handler": "site",
+          "level": 5
+        },
+        {
+          "key": "rack:00002",
+          "handler": "rack",
+          "level": 6
+        },
+        {
+          "key": "device:00004",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "device:00005",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "link:00004",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "link:00005",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "site:00002",
+          "handler": "site",
+          "level": 9
+        },
+        {
+          "key": "rack:00004",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "rack:00005",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "device:00008",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00009",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00010",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00011",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "link:00008",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00009",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00010",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00011",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "site:00003",
+          "handler": "site",
+          "level": 13
+        },
+        {
+          "key": "rack:00006",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "rack:00007",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "device:00012",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00013",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00014",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00015",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "link:00012",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00013",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00014",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00015",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "site:00004",
+          "handler": "site",
+          "level": 17
+        },
+        {
+          "key": "rack:00008",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "rack:00009",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "device:00016",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00018",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00019",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "link:00016",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00018",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00019",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "site:00005",
+          "handler": "site",
+          "level": 21
+        },
+        {
+          "key": "rack:00010",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "rack:00011",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "device:00020",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00021",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00022",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00023",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "link:00020",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00021",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00022",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00023",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "site:00006",
+          "handler": "site",
+          "level": 25
+        },
+        {
+          "key": "rack:00012",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "rack:00013",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "device:00024",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00025",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00026",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00027",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "link:00024",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00025",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00026",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00027",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "site:00007",
+          "handler": "site",
+          "level": 29
+        },
+        {
+          "key": "rack:00014",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "rack:00015",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "device:00028",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00029",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00030",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "link:00028",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00029",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00030",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "site:00008",
+          "handler": "site",
+          "level": 33
+        },
+        {
+          "key": "rack:00016",
+          "handler": "rack",
+          "level": 34
+        },
+        {
+          "key": "device:00032",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "device:00033",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "link:00032",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "link:00033",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "site:00009",
+          "handler": "site",
+          "level": 37
+        },
+        {
+          "key": "rack:00018",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "rack:00019",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "device:00036",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00037",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00038",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00039",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "link:00036",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00037",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00038",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00039",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "site:00010",
+          "handler": "site",
+          "level": 41
+        },
+        {
+          "key": "rack:00020",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "rack:00021",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "device:00040",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00041",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00042",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00043",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "link:00040",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00041",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00042",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00043",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "site:00011",
+          "handler": "site",
+          "level": 45
+        },
+        {
+          "key": "rack:00022",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "rack:00023",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "device:00044",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00046",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00047",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "link:00044",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00046",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00047",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "site:00012",
+          "handler": "site",
+          "level": 49
+        },
+        {
+          "key": "rack:00024",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "rack:00025",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "device:00048",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00049",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00050",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00051",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "link:00048",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00049",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00050",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00051",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "site:00013",
+          "handler": "site",
+          "level": 53
+        },
+        {
+          "key": "rack:00026",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "rack:00027",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "device:00052",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00053",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00054",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00055",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "link:00052",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00053",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00054",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00055",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "site:00014",
+          "handler": "site",
+          "level": 57
+        },
+        {
+          "key": "rack:00028",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "rack:00029",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "device:00056",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00057",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00058",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "link:00056",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00057",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00058",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "site:00015",
+          "handler": "site",
+          "level": 61
+        },
+        {
+          "key": "rack:00030",
+          "handler": "rack",
+          "level": 62
+        },
+        {
+          "key": "device:00060",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "device:00061",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "link:00060",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "link:00061",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "site:00016",
+          "handler": "site",
+          "level": 65
+        },
+        {
+          "key": "rack:00032",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "rack:00033",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "device:00064",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00065",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00066",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00067",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "link:00064",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00065",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00066",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00067",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "site:00017",
+          "handler": "site",
+          "level": 69
+        },
+        {
+          "key": "rack:00034",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "rack:00035",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "device:00068",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00069",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00070",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00071",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "link:00068",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00069",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00070",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00071",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "site:00018",
+          "handler": "site",
+          "level": 73
+        },
+        {
+          "key": "rack:00036",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "rack:00037",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "device:00072",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00074",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00075",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "link:00072",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00074",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00075",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "site:00019",
+          "handler": "site",
+          "level": 77
+        },
+        {
+          "key": "rack:00038",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "rack:00039",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "device:00076",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00077",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00078",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00079",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "link:00076",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00077",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00078",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00079",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "site:00020",
+          "handler": "site",
+          "level": 81
+        },
+        {
+          "key": "rack:00040",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "rack:00041",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "device:00080",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00081",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00082",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00083",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "link:00080",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00081",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00082",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00083",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "site:00021",
+          "handler": "site",
+          "level": 85
+        },
+        {
+          "key": "rack:00042",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "rack:00043",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "device:00084",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00085",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00086",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "link:00084",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00085",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00086",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "site:00022",
+          "handler": "site",
+          "level": 89
+        },
+        {
+          "key": "rack:00044",
+          "handler": "rack",
+          "level": 90
+        },
+        {
+          "key": "device:00088",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "device:00089",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "link:00088",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "link:00089",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "site:00023",
+          "handler": "site",
+          "level": 93
+        },
+        {
+          "key": "rack:00046",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "rack:00047",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "device:00092",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00093",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00094",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00095",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "link:00092",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00093",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00094",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00095",
+          "handler": "link",
+          "level": 96
+        }
+      ],
+      "visited": 230,
+      "max_depth": 96,
+      "metrics": {
+        "site_power": 1116,
+        "rack_load": 2166,
+        "device_risk": 3719,
+        "link_latency": 4029,
+        "high_risk_devices": 70
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "network_faults-threshold-25",
+      "walker": "FaultSurvey",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "site:00000",
+          "handler": "site",
+          "level": 1
+        },
+        {
+          "key": "rack:00000",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "rack:00001",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "device:00000",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00001",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00002",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "link:00000",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00001",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00002",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "site:00001",
+          "handler": "site",
+          "level": 5
+        },
+        {
+          "key": "rack:00002",
+          "handler": "rack",
+          "level": 6
+        },
+        {
+          "key": "device:00004",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "device:00005",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "link:00004",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "link:00005",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "site:00002",
+          "handler": "site",
+          "level": 9
+        },
+        {
+          "key": "rack:00004",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "rack:00005",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "device:00008",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00009",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00010",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00011",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "link:00008",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00009",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00010",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00011",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "site:00003",
+          "handler": "site",
+          "level": 13
+        },
+        {
+          "key": "rack:00006",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "rack:00007",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "device:00012",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00013",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00014",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00015",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "link:00012",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00013",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00014",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00015",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "site:00004",
+          "handler": "site",
+          "level": 17
+        },
+        {
+          "key": "rack:00008",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "rack:00009",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "device:00016",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00018",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00019",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "link:00016",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00018",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00019",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "site:00005",
+          "handler": "site",
+          "level": 21
+        },
+        {
+          "key": "rack:00010",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "rack:00011",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "device:00020",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00021",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00022",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00023",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "link:00020",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00021",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00022",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00023",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "site:00006",
+          "handler": "site",
+          "level": 25
+        },
+        {
+          "key": "rack:00012",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "rack:00013",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "device:00024",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00025",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00026",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00027",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "link:00024",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00025",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00026",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00027",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "site:00007",
+          "handler": "site",
+          "level": 29
+        },
+        {
+          "key": "rack:00014",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "rack:00015",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "device:00028",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00029",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00030",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "link:00028",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00029",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00030",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "site:00008",
+          "handler": "site",
+          "level": 33
+        },
+        {
+          "key": "rack:00016",
+          "handler": "rack",
+          "level": 34
+        },
+        {
+          "key": "device:00032",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "device:00033",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "link:00032",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "link:00033",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "site:00009",
+          "handler": "site",
+          "level": 37
+        },
+        {
+          "key": "rack:00018",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "rack:00019",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "device:00036",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00037",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00038",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00039",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "link:00036",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00037",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00038",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00039",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "site:00010",
+          "handler": "site",
+          "level": 41
+        },
+        {
+          "key": "rack:00020",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "rack:00021",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "device:00040",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00041",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00042",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00043",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "link:00040",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00041",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00042",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00043",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "site:00011",
+          "handler": "site",
+          "level": 45
+        },
+        {
+          "key": "rack:00022",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "rack:00023",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "device:00044",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00046",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00047",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "link:00044",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00046",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00047",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "site:00012",
+          "handler": "site",
+          "level": 49
+        },
+        {
+          "key": "rack:00024",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "rack:00025",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "device:00048",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00049",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00050",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00051",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "link:00048",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00049",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00050",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00051",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "site:00013",
+          "handler": "site",
+          "level": 53
+        },
+        {
+          "key": "rack:00026",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "rack:00027",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "device:00052",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00053",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00054",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00055",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "link:00052",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00053",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00054",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00055",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "site:00014",
+          "handler": "site",
+          "level": 57
+        },
+        {
+          "key": "rack:00028",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "rack:00029",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "device:00056",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00057",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00058",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "link:00056",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00057",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00058",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "site:00015",
+          "handler": "site",
+          "level": 61
+        },
+        {
+          "key": "rack:00030",
+          "handler": "rack",
+          "level": 62
+        },
+        {
+          "key": "device:00060",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "device:00061",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "link:00060",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "link:00061",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "site:00016",
+          "handler": "site",
+          "level": 65
+        },
+        {
+          "key": "rack:00032",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "rack:00033",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "device:00064",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00065",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00066",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00067",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "link:00064",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00065",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00066",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00067",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "site:00017",
+          "handler": "site",
+          "level": 69
+        },
+        {
+          "key": "rack:00034",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "rack:00035",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "device:00068",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00069",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00070",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00071",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "link:00068",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00069",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00070",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00071",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "site:00018",
+          "handler": "site",
+          "level": 73
+        },
+        {
+          "key": "rack:00036",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "rack:00037",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "device:00072",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00074",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00075",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "link:00072",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00074",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00075",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "site:00019",
+          "handler": "site",
+          "level": 77
+        },
+        {
+          "key": "rack:00038",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "rack:00039",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "device:00076",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00077",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00078",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00079",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "link:00076",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00077",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00078",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00079",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "site:00020",
+          "handler": "site",
+          "level": 81
+        },
+        {
+          "key": "rack:00040",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "rack:00041",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "device:00080",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00081",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00082",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00083",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "link:00080",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00081",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00082",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00083",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "site:00021",
+          "handler": "site",
+          "level": 85
+        },
+        {
+          "key": "rack:00042",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "rack:00043",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "device:00084",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00085",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00086",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "link:00084",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00085",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00086",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "site:00022",
+          "handler": "site",
+          "level": 89
+        },
+        {
+          "key": "rack:00044",
+          "handler": "rack",
+          "level": 90
+        },
+        {
+          "key": "device:00088",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "device:00089",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "link:00088",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "link:00089",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "site:00023",
+          "handler": "site",
+          "level": 93
+        },
+        {
+          "key": "rack:00046",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "rack:00047",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "device:00092",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00093",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00094",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00095",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "link:00092",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00093",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00094",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00095",
+          "handler": "link",
+          "level": 96
+        }
+      ],
+      "visited": 230,
+      "max_depth": 96,
+      "metrics": {
+        "site_power": 1116,
+        "rack_load": 2166,
+        "device_risk": 3719,
+        "link_latency": 4029,
+        "high_risk_devices": 58
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "network_faults-threshold-50",
+      "walker": "FaultSurvey",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "site:00000",
+          "handler": "site",
+          "level": 1
+        },
+        {
+          "key": "rack:00000",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "rack:00001",
+          "handler": "rack",
+          "level": 2
+        },
+        {
+          "key": "device:00000",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00001",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "device:00002",
+          "handler": "device",
+          "level": 3
+        },
+        {
+          "key": "link:00000",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00001",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "link:00002",
+          "handler": "link",
+          "level": 4
+        },
+        {
+          "key": "site:00001",
+          "handler": "site",
+          "level": 5
+        },
+        {
+          "key": "rack:00002",
+          "handler": "rack",
+          "level": 6
+        },
+        {
+          "key": "device:00004",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "device:00005",
+          "handler": "device",
+          "level": 7
+        },
+        {
+          "key": "link:00004",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "link:00005",
+          "handler": "link",
+          "level": 8
+        },
+        {
+          "key": "site:00002",
+          "handler": "site",
+          "level": 9
+        },
+        {
+          "key": "rack:00004",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "rack:00005",
+          "handler": "rack",
+          "level": 10
+        },
+        {
+          "key": "device:00008",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00009",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00010",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "device:00011",
+          "handler": "device",
+          "level": 11
+        },
+        {
+          "key": "link:00008",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00009",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00010",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "link:00011",
+          "handler": "link",
+          "level": 12
+        },
+        {
+          "key": "site:00003",
+          "handler": "site",
+          "level": 13
+        },
+        {
+          "key": "rack:00006",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "rack:00007",
+          "handler": "rack",
+          "level": 14
+        },
+        {
+          "key": "device:00012",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00013",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00014",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "device:00015",
+          "handler": "device",
+          "level": 15
+        },
+        {
+          "key": "link:00012",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00013",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00014",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "link:00015",
+          "handler": "link",
+          "level": 16
+        },
+        {
+          "key": "site:00004",
+          "handler": "site",
+          "level": 17
+        },
+        {
+          "key": "rack:00008",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "rack:00009",
+          "handler": "rack",
+          "level": 18
+        },
+        {
+          "key": "device:00016",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00018",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "device:00019",
+          "handler": "device",
+          "level": 19
+        },
+        {
+          "key": "link:00016",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00018",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "link:00019",
+          "handler": "link",
+          "level": 20
+        },
+        {
+          "key": "site:00005",
+          "handler": "site",
+          "level": 21
+        },
+        {
+          "key": "rack:00010",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "rack:00011",
+          "handler": "rack",
+          "level": 22
+        },
+        {
+          "key": "device:00020",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00021",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00022",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "device:00023",
+          "handler": "device",
+          "level": 23
+        },
+        {
+          "key": "link:00020",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00021",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00022",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "link:00023",
+          "handler": "link",
+          "level": 24
+        },
+        {
+          "key": "site:00006",
+          "handler": "site",
+          "level": 25
+        },
+        {
+          "key": "rack:00012",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "rack:00013",
+          "handler": "rack",
+          "level": 26
+        },
+        {
+          "key": "device:00024",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00025",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00026",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "device:00027",
+          "handler": "device",
+          "level": 27
+        },
+        {
+          "key": "link:00024",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00025",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00026",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "link:00027",
+          "handler": "link",
+          "level": 28
+        },
+        {
+          "key": "site:00007",
+          "handler": "site",
+          "level": 29
+        },
+        {
+          "key": "rack:00014",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "rack:00015",
+          "handler": "rack",
+          "level": 30
+        },
+        {
+          "key": "device:00028",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00029",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "device:00030",
+          "handler": "device",
+          "level": 31
+        },
+        {
+          "key": "link:00028",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00029",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "link:00030",
+          "handler": "link",
+          "level": 32
+        },
+        {
+          "key": "site:00008",
+          "handler": "site",
+          "level": 33
+        },
+        {
+          "key": "rack:00016",
+          "handler": "rack",
+          "level": 34
+        },
+        {
+          "key": "device:00032",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "device:00033",
+          "handler": "device",
+          "level": 35
+        },
+        {
+          "key": "link:00032",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "link:00033",
+          "handler": "link",
+          "level": 36
+        },
+        {
+          "key": "site:00009",
+          "handler": "site",
+          "level": 37
+        },
+        {
+          "key": "rack:00018",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "rack:00019",
+          "handler": "rack",
+          "level": 38
+        },
+        {
+          "key": "device:00036",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00037",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00038",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "device:00039",
+          "handler": "device",
+          "level": 39
+        },
+        {
+          "key": "link:00036",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00037",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00038",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "link:00039",
+          "handler": "link",
+          "level": 40
+        },
+        {
+          "key": "site:00010",
+          "handler": "site",
+          "level": 41
+        },
+        {
+          "key": "rack:00020",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "rack:00021",
+          "handler": "rack",
+          "level": 42
+        },
+        {
+          "key": "device:00040",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00041",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00042",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "device:00043",
+          "handler": "device",
+          "level": 43
+        },
+        {
+          "key": "link:00040",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00041",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00042",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "link:00043",
+          "handler": "link",
+          "level": 44
+        },
+        {
+          "key": "site:00011",
+          "handler": "site",
+          "level": 45
+        },
+        {
+          "key": "rack:00022",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "rack:00023",
+          "handler": "rack",
+          "level": 46
+        },
+        {
+          "key": "device:00044",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00046",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "device:00047",
+          "handler": "device",
+          "level": 47
+        },
+        {
+          "key": "link:00044",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00046",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "link:00047",
+          "handler": "link",
+          "level": 48
+        },
+        {
+          "key": "site:00012",
+          "handler": "site",
+          "level": 49
+        },
+        {
+          "key": "rack:00024",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "rack:00025",
+          "handler": "rack",
+          "level": 50
+        },
+        {
+          "key": "device:00048",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00049",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00050",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "device:00051",
+          "handler": "device",
+          "level": 51
+        },
+        {
+          "key": "link:00048",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00049",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00050",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "link:00051",
+          "handler": "link",
+          "level": 52
+        },
+        {
+          "key": "site:00013",
+          "handler": "site",
+          "level": 53
+        },
+        {
+          "key": "rack:00026",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "rack:00027",
+          "handler": "rack",
+          "level": 54
+        },
+        {
+          "key": "device:00052",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00053",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00054",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "device:00055",
+          "handler": "device",
+          "level": 55
+        },
+        {
+          "key": "link:00052",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00053",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00054",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "link:00055",
+          "handler": "link",
+          "level": 56
+        },
+        {
+          "key": "site:00014",
+          "handler": "site",
+          "level": 57
+        },
+        {
+          "key": "rack:00028",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "rack:00029",
+          "handler": "rack",
+          "level": 58
+        },
+        {
+          "key": "device:00056",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00057",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "device:00058",
+          "handler": "device",
+          "level": 59
+        },
+        {
+          "key": "link:00056",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00057",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "link:00058",
+          "handler": "link",
+          "level": 60
+        },
+        {
+          "key": "site:00015",
+          "handler": "site",
+          "level": 61
+        },
+        {
+          "key": "rack:00030",
+          "handler": "rack",
+          "level": 62
+        },
+        {
+          "key": "device:00060",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "device:00061",
+          "handler": "device",
+          "level": 63
+        },
+        {
+          "key": "link:00060",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "link:00061",
+          "handler": "link",
+          "level": 64
+        },
+        {
+          "key": "site:00016",
+          "handler": "site",
+          "level": 65
+        },
+        {
+          "key": "rack:00032",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "rack:00033",
+          "handler": "rack",
+          "level": 66
+        },
+        {
+          "key": "device:00064",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00065",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00066",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "device:00067",
+          "handler": "device",
+          "level": 67
+        },
+        {
+          "key": "link:00064",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00065",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00066",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "link:00067",
+          "handler": "link",
+          "level": 68
+        },
+        {
+          "key": "site:00017",
+          "handler": "site",
+          "level": 69
+        },
+        {
+          "key": "rack:00034",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "rack:00035",
+          "handler": "rack",
+          "level": 70
+        },
+        {
+          "key": "device:00068",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00069",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00070",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "device:00071",
+          "handler": "device",
+          "level": 71
+        },
+        {
+          "key": "link:00068",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00069",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00070",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "link:00071",
+          "handler": "link",
+          "level": 72
+        },
+        {
+          "key": "site:00018",
+          "handler": "site",
+          "level": 73
+        },
+        {
+          "key": "rack:00036",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "rack:00037",
+          "handler": "rack",
+          "level": 74
+        },
+        {
+          "key": "device:00072",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00074",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "device:00075",
+          "handler": "device",
+          "level": 75
+        },
+        {
+          "key": "link:00072",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00074",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "link:00075",
+          "handler": "link",
+          "level": 76
+        },
+        {
+          "key": "site:00019",
+          "handler": "site",
+          "level": 77
+        },
+        {
+          "key": "rack:00038",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "rack:00039",
+          "handler": "rack",
+          "level": 78
+        },
+        {
+          "key": "device:00076",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00077",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00078",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "device:00079",
+          "handler": "device",
+          "level": 79
+        },
+        {
+          "key": "link:00076",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00077",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00078",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "link:00079",
+          "handler": "link",
+          "level": 80
+        },
+        {
+          "key": "site:00020",
+          "handler": "site",
+          "level": 81
+        },
+        {
+          "key": "rack:00040",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "rack:00041",
+          "handler": "rack",
+          "level": 82
+        },
+        {
+          "key": "device:00080",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00081",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00082",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "device:00083",
+          "handler": "device",
+          "level": 83
+        },
+        {
+          "key": "link:00080",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00081",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00082",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "link:00083",
+          "handler": "link",
+          "level": 84
+        },
+        {
+          "key": "site:00021",
+          "handler": "site",
+          "level": 85
+        },
+        {
+          "key": "rack:00042",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "rack:00043",
+          "handler": "rack",
+          "level": 86
+        },
+        {
+          "key": "device:00084",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00085",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "device:00086",
+          "handler": "device",
+          "level": 87
+        },
+        {
+          "key": "link:00084",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00085",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "link:00086",
+          "handler": "link",
+          "level": 88
+        },
+        {
+          "key": "site:00022",
+          "handler": "site",
+          "level": 89
+        },
+        {
+          "key": "rack:00044",
+          "handler": "rack",
+          "level": 90
+        },
+        {
+          "key": "device:00088",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "device:00089",
+          "handler": "device",
+          "level": 91
+        },
+        {
+          "key": "link:00088",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "link:00089",
+          "handler": "link",
+          "level": 92
+        },
+        {
+          "key": "site:00023",
+          "handler": "site",
+          "level": 93
+        },
+        {
+          "key": "rack:00046",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "rack:00047",
+          "handler": "rack",
+          "level": 94
+        },
+        {
+          "key": "device:00092",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00093",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00094",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "device:00095",
+          "handler": "device",
+          "level": 95
+        },
+        {
+          "key": "link:00092",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00093",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00094",
+          "handler": "link",
+          "level": 96
+        },
+        {
+          "key": "link:00095",
+          "handler": "link",
+          "level": 96
+        }
+      ],
+      "visited": 230,
+      "max_depth": 96,
+      "metrics": {
+        "site_power": 1116,
+        "rack_load": 2166,
+        "device_risk": 3719,
+        "link_latency": 4029,
+        "high_risk_devices": 36
+      }
+    }
+  }
+]

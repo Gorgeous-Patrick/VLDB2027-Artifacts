@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "curriculum_modules-threshold-10",
+    "walker": "LearningPath",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "curriculum_modules-threshold-25",
+    "walker": "LearningPath",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "curriculum_modules-threshold-50",
+    "walker": "LearningPath",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

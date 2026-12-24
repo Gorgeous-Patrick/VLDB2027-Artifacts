@@ -1,0 +1,2483 @@
+[
+  {
+    "operation": {
+      "op_id": "incident_causality-threshold-10",
+      "walker": "IncidentImpact",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "incident:00000",
+          "handler": "incident",
+          "level": 1
+        },
+        {
+          "key": "task:00000",
+          "handler": "task",
+          "level": 2
+        },
+        {
+          "key": "task:00003",
+          "handler": "task",
+          "level": 3
+        },
+        {
+          "key": "checkpoint:00000",
+          "handler": "checkpoint",
+          "level": 3
+        },
+        {
+          "key": "event:00000",
+          "handler": "event",
+          "level": 3
+        },
+        {
+          "key": "task:00005",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "checkpoint:00001",
+          "handler": "checkpoint",
+          "level": 4
+        },
+        {
+          "key": "event:00003",
+          "handler": "event",
+          "level": 4
+        },
+        {
+          "key": "task:00001",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "task:00007",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "checkpoint:00002",
+          "handler": "checkpoint",
+          "level": 5
+        },
+        {
+          "key": "event:00005",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00004",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "event:00001",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00010",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "checkpoint:00003",
+          "handler": "checkpoint",
+          "level": 6
+        },
+        {
+          "key": "event:00007",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00006",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "event:00004",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00012",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "checkpoint:00004",
+          "handler": "checkpoint",
+          "level": 7
+        },
+        {
+          "key": "event:00010",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00008",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "event:00006",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00014",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "checkpoint:00005",
+          "handler": "checkpoint",
+          "level": 8
+        },
+        {
+          "key": "event:00012",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00011",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "event:00008",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00017",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "checkpoint:00006",
+          "handler": "checkpoint",
+          "level": 9
+        },
+        {
+          "key": "event:00014",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00013",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "event:00011",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00019",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "checkpoint:00007",
+          "handler": "checkpoint",
+          "level": 10
+        },
+        {
+          "key": "event:00017",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00015",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "event:00013",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00021",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "checkpoint:00008",
+          "handler": "checkpoint",
+          "level": 11
+        },
+        {
+          "key": "event:00019",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00018",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "event:00015",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00024",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "checkpoint:00009",
+          "handler": "checkpoint",
+          "level": 12
+        },
+        {
+          "key": "event:00021",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00020",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "event:00018",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00026",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "checkpoint:00010",
+          "handler": "checkpoint",
+          "level": 13
+        },
+        {
+          "key": "event:00024",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00022",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "event:00020",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00028",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "checkpoint:00011",
+          "handler": "checkpoint",
+          "level": 14
+        },
+        {
+          "key": "event:00026",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00025",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "event:00022",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00031",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "checkpoint:00012",
+          "handler": "checkpoint",
+          "level": 15
+        },
+        {
+          "key": "event:00028",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00027",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "event:00025",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00033",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "checkpoint:00013",
+          "handler": "checkpoint",
+          "level": 16
+        },
+        {
+          "key": "event:00031",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00029",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "event:00027",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00035",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "checkpoint:00014",
+          "handler": "checkpoint",
+          "level": 17
+        },
+        {
+          "key": "event:00033",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00032",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "event:00029",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00038",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "checkpoint:00015",
+          "handler": "checkpoint",
+          "level": 18
+        },
+        {
+          "key": "event:00035",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00034",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "event:00032",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00040",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "checkpoint:00016",
+          "handler": "checkpoint",
+          "level": 19
+        },
+        {
+          "key": "event:00038",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00036",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "event:00034",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00042",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "checkpoint:00017",
+          "handler": "checkpoint",
+          "level": 20
+        },
+        {
+          "key": "event:00040",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00039",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "event:00036",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00045",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "checkpoint:00018",
+          "handler": "checkpoint",
+          "level": 21
+        },
+        {
+          "key": "event:00042",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00041",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "event:00039",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00047",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "checkpoint:00019",
+          "handler": "checkpoint",
+          "level": 22
+        },
+        {
+          "key": "event:00045",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00043",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "event:00041",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00049",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "checkpoint:00020",
+          "handler": "checkpoint",
+          "level": 23
+        },
+        {
+          "key": "event:00047",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00046",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "event:00043",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00052",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "checkpoint:00021",
+          "handler": "checkpoint",
+          "level": 24
+        },
+        {
+          "key": "event:00049",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00048",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "event:00046",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00054",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "checkpoint:00022",
+          "handler": "checkpoint",
+          "level": 25
+        },
+        {
+          "key": "event:00052",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00050",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "event:00048",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00056",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "checkpoint:00023",
+          "handler": "checkpoint",
+          "level": 26
+        },
+        {
+          "key": "event:00054",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00053",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "event:00050",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00059",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "checkpoint:00024",
+          "handler": "checkpoint",
+          "level": 27
+        },
+        {
+          "key": "event:00056",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00055",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "event:00053",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00061",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "checkpoint:00025",
+          "handler": "checkpoint",
+          "level": 28
+        },
+        {
+          "key": "event:00059",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00057",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "event:00055",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00063",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "checkpoint:00026",
+          "handler": "checkpoint",
+          "level": 29
+        },
+        {
+          "key": "event:00061",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00060",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "event:00057",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00066",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "checkpoint:00027",
+          "handler": "checkpoint",
+          "level": 30
+        },
+        {
+          "key": "event:00063",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00062",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "event:00060",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00068",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "checkpoint:00028",
+          "handler": "checkpoint",
+          "level": 31
+        },
+        {
+          "key": "event:00066",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00064",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "event:00062",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00070",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "checkpoint:00029",
+          "handler": "checkpoint",
+          "level": 32
+        },
+        {
+          "key": "event:00068",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00067",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "event:00064",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00073",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00030",
+          "handler": "checkpoint",
+          "level": 33
+        },
+        {
+          "key": "event:00070",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "task:00069",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "event:00067",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00031",
+          "handler": "checkpoint",
+          "level": 34
+        },
+        {
+          "key": "event:00073",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00071",
+          "handler": "task",
+          "level": 34
+        },
+        {
+          "key": "event:00069",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00074",
+          "handler": "task",
+          "level": 35
+        },
+        {
+          "key": "event:00071",
+          "handler": "event",
+          "level": 35
+        },
+        {
+          "key": "event:00074",
+          "handler": "event",
+          "level": 36
+        }
+      ],
+      "visited": 161,
+      "max_depth": 36,
+      "metrics": {
+        "incident_severity": 30,
+        "task_effort": 2958,
+        "checkpoint_failures": 2333,
+        "event_minutes": 2882,
+        "expensive_tasks": 54
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "incident_causality-threshold-25",
+      "walker": "IncidentImpact",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "incident:00000",
+          "handler": "incident",
+          "level": 1
+        },
+        {
+          "key": "task:00000",
+          "handler": "task",
+          "level": 2
+        },
+        {
+          "key": "task:00003",
+          "handler": "task",
+          "level": 3
+        },
+        {
+          "key": "checkpoint:00000",
+          "handler": "checkpoint",
+          "level": 3
+        },
+        {
+          "key": "event:00000",
+          "handler": "event",
+          "level": 3
+        },
+        {
+          "key": "task:00005",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "checkpoint:00001",
+          "handler": "checkpoint",
+          "level": 4
+        },
+        {
+          "key": "event:00003",
+          "handler": "event",
+          "level": 4
+        },
+        {
+          "key": "task:00001",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "task:00007",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "checkpoint:00002",
+          "handler": "checkpoint",
+          "level": 5
+        },
+        {
+          "key": "event:00005",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00004",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "event:00001",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00010",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "checkpoint:00003",
+          "handler": "checkpoint",
+          "level": 6
+        },
+        {
+          "key": "event:00007",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00006",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "event:00004",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00012",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "checkpoint:00004",
+          "handler": "checkpoint",
+          "level": 7
+        },
+        {
+          "key": "event:00010",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00008",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "event:00006",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00014",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "checkpoint:00005",
+          "handler": "checkpoint",
+          "level": 8
+        },
+        {
+          "key": "event:00012",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00011",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "event:00008",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00017",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "checkpoint:00006",
+          "handler": "checkpoint",
+          "level": 9
+        },
+        {
+          "key": "event:00014",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00013",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "event:00011",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00019",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "checkpoint:00007",
+          "handler": "checkpoint",
+          "level": 10
+        },
+        {
+          "key": "event:00017",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00015",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "event:00013",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00021",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "checkpoint:00008",
+          "handler": "checkpoint",
+          "level": 11
+        },
+        {
+          "key": "event:00019",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00018",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "event:00015",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00024",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "checkpoint:00009",
+          "handler": "checkpoint",
+          "level": 12
+        },
+        {
+          "key": "event:00021",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00020",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "event:00018",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00026",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "checkpoint:00010",
+          "handler": "checkpoint",
+          "level": 13
+        },
+        {
+          "key": "event:00024",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00022",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "event:00020",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00028",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "checkpoint:00011",
+          "handler": "checkpoint",
+          "level": 14
+        },
+        {
+          "key": "event:00026",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00025",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "event:00022",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00031",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "checkpoint:00012",
+          "handler": "checkpoint",
+          "level": 15
+        },
+        {
+          "key": "event:00028",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00027",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "event:00025",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00033",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "checkpoint:00013",
+          "handler": "checkpoint",
+          "level": 16
+        },
+        {
+          "key": "event:00031",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00029",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "event:00027",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00035",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "checkpoint:00014",
+          "handler": "checkpoint",
+          "level": 17
+        },
+        {
+          "key": "event:00033",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00032",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "event:00029",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00038",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "checkpoint:00015",
+          "handler": "checkpoint",
+          "level": 18
+        },
+        {
+          "key": "event:00035",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00034",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "event:00032",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00040",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "checkpoint:00016",
+          "handler": "checkpoint",
+          "level": 19
+        },
+        {
+          "key": "event:00038",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00036",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "event:00034",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00042",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "checkpoint:00017",
+          "handler": "checkpoint",
+          "level": 20
+        },
+        {
+          "key": "event:00040",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00039",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "event:00036",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00045",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "checkpoint:00018",
+          "handler": "checkpoint",
+          "level": 21
+        },
+        {
+          "key": "event:00042",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00041",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "event:00039",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00047",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "checkpoint:00019",
+          "handler": "checkpoint",
+          "level": 22
+        },
+        {
+          "key": "event:00045",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00043",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "event:00041",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00049",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "checkpoint:00020",
+          "handler": "checkpoint",
+          "level": 23
+        },
+        {
+          "key": "event:00047",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00046",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "event:00043",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00052",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "checkpoint:00021",
+          "handler": "checkpoint",
+          "level": 24
+        },
+        {
+          "key": "event:00049",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00048",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "event:00046",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00054",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "checkpoint:00022",
+          "handler": "checkpoint",
+          "level": 25
+        },
+        {
+          "key": "event:00052",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00050",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "event:00048",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00056",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "checkpoint:00023",
+          "handler": "checkpoint",
+          "level": 26
+        },
+        {
+          "key": "event:00054",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00053",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "event:00050",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00059",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "checkpoint:00024",
+          "handler": "checkpoint",
+          "level": 27
+        },
+        {
+          "key": "event:00056",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00055",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "event:00053",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00061",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "checkpoint:00025",
+          "handler": "checkpoint",
+          "level": 28
+        },
+        {
+          "key": "event:00059",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00057",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "event:00055",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00063",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "checkpoint:00026",
+          "handler": "checkpoint",
+          "level": 29
+        },
+        {
+          "key": "event:00061",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00060",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "event:00057",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00066",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "checkpoint:00027",
+          "handler": "checkpoint",
+          "level": 30
+        },
+        {
+          "key": "event:00063",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00062",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "event:00060",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00068",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "checkpoint:00028",
+          "handler": "checkpoint",
+          "level": 31
+        },
+        {
+          "key": "event:00066",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00064",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "event:00062",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00070",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "checkpoint:00029",
+          "handler": "checkpoint",
+          "level": 32
+        },
+        {
+          "key": "event:00068",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00067",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "event:00064",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00073",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00030",
+          "handler": "checkpoint",
+          "level": 33
+        },
+        {
+          "key": "event:00070",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "task:00069",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "event:00067",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00031",
+          "handler": "checkpoint",
+          "level": 34
+        },
+        {
+          "key": "event:00073",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00071",
+          "handler": "task",
+          "level": 34
+        },
+        {
+          "key": "event:00069",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00074",
+          "handler": "task",
+          "level": 35
+        },
+        {
+          "key": "event:00071",
+          "handler": "event",
+          "level": 35
+        },
+        {
+          "key": "event:00074",
+          "handler": "event",
+          "level": 36
+        }
+      ],
+      "visited": 161,
+      "max_depth": 36,
+      "metrics": {
+        "incident_severity": 30,
+        "task_effort": 2958,
+        "checkpoint_failures": 2333,
+        "event_minutes": 2882,
+        "expensive_tasks": 46
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "incident_causality-threshold-50",
+      "walker": "IncidentImpact",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "incident:00000",
+          "handler": "incident",
+          "level": 1
+        },
+        {
+          "key": "task:00000",
+          "handler": "task",
+          "level": 2
+        },
+        {
+          "key": "task:00003",
+          "handler": "task",
+          "level": 3
+        },
+        {
+          "key": "checkpoint:00000",
+          "handler": "checkpoint",
+          "level": 3
+        },
+        {
+          "key": "event:00000",
+          "handler": "event",
+          "level": 3
+        },
+        {
+          "key": "task:00005",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "checkpoint:00001",
+          "handler": "checkpoint",
+          "level": 4
+        },
+        {
+          "key": "event:00003",
+          "handler": "event",
+          "level": 4
+        },
+        {
+          "key": "task:00001",
+          "handler": "task",
+          "level": 4
+        },
+        {
+          "key": "task:00007",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "checkpoint:00002",
+          "handler": "checkpoint",
+          "level": 5
+        },
+        {
+          "key": "event:00005",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00004",
+          "handler": "task",
+          "level": 5
+        },
+        {
+          "key": "event:00001",
+          "handler": "event",
+          "level": 5
+        },
+        {
+          "key": "task:00010",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "checkpoint:00003",
+          "handler": "checkpoint",
+          "level": 6
+        },
+        {
+          "key": "event:00007",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00006",
+          "handler": "task",
+          "level": 6
+        },
+        {
+          "key": "event:00004",
+          "handler": "event",
+          "level": 6
+        },
+        {
+          "key": "task:00012",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "checkpoint:00004",
+          "handler": "checkpoint",
+          "level": 7
+        },
+        {
+          "key": "event:00010",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00008",
+          "handler": "task",
+          "level": 7
+        },
+        {
+          "key": "event:00006",
+          "handler": "event",
+          "level": 7
+        },
+        {
+          "key": "task:00014",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "checkpoint:00005",
+          "handler": "checkpoint",
+          "level": 8
+        },
+        {
+          "key": "event:00012",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00011",
+          "handler": "task",
+          "level": 8
+        },
+        {
+          "key": "event:00008",
+          "handler": "event",
+          "level": 8
+        },
+        {
+          "key": "task:00017",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "checkpoint:00006",
+          "handler": "checkpoint",
+          "level": 9
+        },
+        {
+          "key": "event:00014",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00013",
+          "handler": "task",
+          "level": 9
+        },
+        {
+          "key": "event:00011",
+          "handler": "event",
+          "level": 9
+        },
+        {
+          "key": "task:00019",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "checkpoint:00007",
+          "handler": "checkpoint",
+          "level": 10
+        },
+        {
+          "key": "event:00017",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00015",
+          "handler": "task",
+          "level": 10
+        },
+        {
+          "key": "event:00013",
+          "handler": "event",
+          "level": 10
+        },
+        {
+          "key": "task:00021",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "checkpoint:00008",
+          "handler": "checkpoint",
+          "level": 11
+        },
+        {
+          "key": "event:00019",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00018",
+          "handler": "task",
+          "level": 11
+        },
+        {
+          "key": "event:00015",
+          "handler": "event",
+          "level": 11
+        },
+        {
+          "key": "task:00024",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "checkpoint:00009",
+          "handler": "checkpoint",
+          "level": 12
+        },
+        {
+          "key": "event:00021",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00020",
+          "handler": "task",
+          "level": 12
+        },
+        {
+          "key": "event:00018",
+          "handler": "event",
+          "level": 12
+        },
+        {
+          "key": "task:00026",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "checkpoint:00010",
+          "handler": "checkpoint",
+          "level": 13
+        },
+        {
+          "key": "event:00024",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00022",
+          "handler": "task",
+          "level": 13
+        },
+        {
+          "key": "event:00020",
+          "handler": "event",
+          "level": 13
+        },
+        {
+          "key": "task:00028",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "checkpoint:00011",
+          "handler": "checkpoint",
+          "level": 14
+        },
+        {
+          "key": "event:00026",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00025",
+          "handler": "task",
+          "level": 14
+        },
+        {
+          "key": "event:00022",
+          "handler": "event",
+          "level": 14
+        },
+        {
+          "key": "task:00031",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "checkpoint:00012",
+          "handler": "checkpoint",
+          "level": 15
+        },
+        {
+          "key": "event:00028",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00027",
+          "handler": "task",
+          "level": 15
+        },
+        {
+          "key": "event:00025",
+          "handler": "event",
+          "level": 15
+        },
+        {
+          "key": "task:00033",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "checkpoint:00013",
+          "handler": "checkpoint",
+          "level": 16
+        },
+        {
+          "key": "event:00031",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00029",
+          "handler": "task",
+          "level": 16
+        },
+        {
+          "key": "event:00027",
+          "handler": "event",
+          "level": 16
+        },
+        {
+          "key": "task:00035",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "checkpoint:00014",
+          "handler": "checkpoint",
+          "level": 17
+        },
+        {
+          "key": "event:00033",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00032",
+          "handler": "task",
+          "level": 17
+        },
+        {
+          "key": "event:00029",
+          "handler": "event",
+          "level": 17
+        },
+        {
+          "key": "task:00038",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "checkpoint:00015",
+          "handler": "checkpoint",
+          "level": 18
+        },
+        {
+          "key": "event:00035",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00034",
+          "handler": "task",
+          "level": 18
+        },
+        {
+          "key": "event:00032",
+          "handler": "event",
+          "level": 18
+        },
+        {
+          "key": "task:00040",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "checkpoint:00016",
+          "handler": "checkpoint",
+          "level": 19
+        },
+        {
+          "key": "event:00038",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00036",
+          "handler": "task",
+          "level": 19
+        },
+        {
+          "key": "event:00034",
+          "handler": "event",
+          "level": 19
+        },
+        {
+          "key": "task:00042",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "checkpoint:00017",
+          "handler": "checkpoint",
+          "level": 20
+        },
+        {
+          "key": "event:00040",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00039",
+          "handler": "task",
+          "level": 20
+        },
+        {
+          "key": "event:00036",
+          "handler": "event",
+          "level": 20
+        },
+        {
+          "key": "task:00045",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "checkpoint:00018",
+          "handler": "checkpoint",
+          "level": 21
+        },
+        {
+          "key": "event:00042",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00041",
+          "handler": "task",
+          "level": 21
+        },
+        {
+          "key": "event:00039",
+          "handler": "event",
+          "level": 21
+        },
+        {
+          "key": "task:00047",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "checkpoint:00019",
+          "handler": "checkpoint",
+          "level": 22
+        },
+        {
+          "key": "event:00045",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00043",
+          "handler": "task",
+          "level": 22
+        },
+        {
+          "key": "event:00041",
+          "handler": "event",
+          "level": 22
+        },
+        {
+          "key": "task:00049",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "checkpoint:00020",
+          "handler": "checkpoint",
+          "level": 23
+        },
+        {
+          "key": "event:00047",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00046",
+          "handler": "task",
+          "level": 23
+        },
+        {
+          "key": "event:00043",
+          "handler": "event",
+          "level": 23
+        },
+        {
+          "key": "task:00052",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "checkpoint:00021",
+          "handler": "checkpoint",
+          "level": 24
+        },
+        {
+          "key": "event:00049",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00048",
+          "handler": "task",
+          "level": 24
+        },
+        {
+          "key": "event:00046",
+          "handler": "event",
+          "level": 24
+        },
+        {
+          "key": "task:00054",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "checkpoint:00022",
+          "handler": "checkpoint",
+          "level": 25
+        },
+        {
+          "key": "event:00052",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00050",
+          "handler": "task",
+          "level": 25
+        },
+        {
+          "key": "event:00048",
+          "handler": "event",
+          "level": 25
+        },
+        {
+          "key": "task:00056",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "checkpoint:00023",
+          "handler": "checkpoint",
+          "level": 26
+        },
+        {
+          "key": "event:00054",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00053",
+          "handler": "task",
+          "level": 26
+        },
+        {
+          "key": "event:00050",
+          "handler": "event",
+          "level": 26
+        },
+        {
+          "key": "task:00059",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "checkpoint:00024",
+          "handler": "checkpoint",
+          "level": 27
+        },
+        {
+          "key": "event:00056",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00055",
+          "handler": "task",
+          "level": 27
+        },
+        {
+          "key": "event:00053",
+          "handler": "event",
+          "level": 27
+        },
+        {
+          "key": "task:00061",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "checkpoint:00025",
+          "handler": "checkpoint",
+          "level": 28
+        },
+        {
+          "key": "event:00059",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00057",
+          "handler": "task",
+          "level": 28
+        },
+        {
+          "key": "event:00055",
+          "handler": "event",
+          "level": 28
+        },
+        {
+          "key": "task:00063",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "checkpoint:00026",
+          "handler": "checkpoint",
+          "level": 29
+        },
+        {
+          "key": "event:00061",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00060",
+          "handler": "task",
+          "level": 29
+        },
+        {
+          "key": "event:00057",
+          "handler": "event",
+          "level": 29
+        },
+        {
+          "key": "task:00066",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "checkpoint:00027",
+          "handler": "checkpoint",
+          "level": 30
+        },
+        {
+          "key": "event:00063",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00062",
+          "handler": "task",
+          "level": 30
+        },
+        {
+          "key": "event:00060",
+          "handler": "event",
+          "level": 30
+        },
+        {
+          "key": "task:00068",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "checkpoint:00028",
+          "handler": "checkpoint",
+          "level": 31
+        },
+        {
+          "key": "event:00066",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00064",
+          "handler": "task",
+          "level": 31
+        },
+        {
+          "key": "event:00062",
+          "handler": "event",
+          "level": 31
+        },
+        {
+          "key": "task:00070",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "checkpoint:00029",
+          "handler": "checkpoint",
+          "level": 32
+        },
+        {
+          "key": "event:00068",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00067",
+          "handler": "task",
+          "level": 32
+        },
+        {
+          "key": "event:00064",
+          "handler": "event",
+          "level": 32
+        },
+        {
+          "key": "task:00073",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00030",
+          "handler": "checkpoint",
+          "level": 33
+        },
+        {
+          "key": "event:00070",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "task:00069",
+          "handler": "task",
+          "level": 33
+        },
+        {
+          "key": "event:00067",
+          "handler": "event",
+          "level": 33
+        },
+        {
+          "key": "checkpoint:00031",
+          "handler": "checkpoint",
+          "level": 34
+        },
+        {
+          "key": "event:00073",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00071",
+          "handler": "task",
+          "level": 34
+        },
+        {
+          "key": "event:00069",
+          "handler": "event",
+          "level": 34
+        },
+        {
+          "key": "task:00074",
+          "handler": "task",
+          "level": 35
+        },
+        {
+          "key": "event:00071",
+          "handler": "event",
+          "level": 35
+        },
+        {
+          "key": "event:00074",
+          "handler": "event",
+          "level": 36
+        }
+      ],
+      "visited": 161,
+      "max_depth": 36,
+      "metrics": {
+        "incident_severity": 30,
+        "task_effort": 2958,
+        "checkpoint_failures": 2333,
+        "event_minutes": 2882,
+        "expensive_tasks": 28
+      }
+    }
+  }
+]

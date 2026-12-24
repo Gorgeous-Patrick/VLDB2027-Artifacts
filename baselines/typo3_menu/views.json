@@ -1,0 +1,16 @@
+{
+  "views": {
+    "vw_menu_page": {
+      "category": "payload",
+      "definition": "SELECT p.id,p.root_id AS owner_id,(p.props->'archetype'->>'key')::TEXT AS key,(p.props->'archetype'->>'parent_id')::TEXT AS parent_id,(p.props->'archetype'->>'position')::INTEGER AS position,(p.props->'archetype'->>'caption')::TEXT AS caption,(p.props->'archetype'->>'enabled')::BOOLEAN AS enabled FROM anchors p WHERE p.kind='NodeAnchor' AND p.arch_type='MenuPage'"
+    },
+    "vw_menu_child": {
+      "category": "combined",
+      "definition": "SELECT e.id AS edge_id,e.src AS origin,p.* FROM anchors e JOIN vw_menu_page p ON p.id=e.dst WHERE e.kind='EdgeAnchor' AND e.arch_type='MenuChild' AND NOT e.undirected AND e.root_id=p.owner_id"
+    },
+    "vw_menu_parent": {
+      "category": "combined",
+      "definition": "SELECT e.id AS edge_id,e.dst AS origin,p.* FROM anchors e JOIN vw_menu_page p ON p.id=e.src WHERE e.kind='EdgeAnchor' AND e.arch_type='MenuChild' AND NOT e.undirected AND e.root_id=p.owner_id"
+    }
+  }
+}

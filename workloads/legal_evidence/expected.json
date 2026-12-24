@@ -1,0 +1,5258 @@
+[
+  {
+    "operation": {
+      "op_id": "legal_evidence-threshold-10",
+      "walker": "EvidenceReview",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "case:00000",
+          "handler": "case",
+          "level": 1
+        },
+        {
+          "key": "hearing:00000",
+          "handler": "hearing",
+          "level": 2
+        },
+        {
+          "key": "exhibit:00000",
+          "handler": "exhibit",
+          "level": 3
+        },
+        {
+          "key": "citation:00000",
+          "handler": "citation",
+          "level": 4
+        },
+        {
+          "key": "case:00001",
+          "handler": "case",
+          "level": 5
+        },
+        {
+          "key": "hearing:00001",
+          "handler": "hearing",
+          "level": 6
+        },
+        {
+          "key": "exhibit:00001",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "exhibit:00064",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "citation:00001",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "citation:00064",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "case:00002",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "case:00033",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "hearing:00002",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "hearing:00033",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "exhibit:00002",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00033",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00065",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00096",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "citation:00002",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00033",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00065",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00096",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "case:00003",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00018",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00034",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00049",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "hearing:00003",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00018",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00034",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00049",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "exhibit:00003",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00018",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00034",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00049",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00066",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00081",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00097",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00112",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "citation:00003",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00018",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00034",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00049",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00066",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00081",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00097",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00112",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "case:00004",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00011",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00019",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00026",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00035",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00042",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00050",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00057",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "hearing:00004",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00011",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00019",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00026",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00035",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00042",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00050",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00057",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "exhibit:00004",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00011",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00019",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00026",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00035",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00042",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00050",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00057",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00067",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00074",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00082",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00089",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00098",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00105",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00113",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00120",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "citation:00004",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00011",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00019",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00026",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00035",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00042",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00050",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00057",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00067",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00074",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00082",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00089",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00098",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00105",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00113",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00120",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "case:00005",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00008",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00012",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00015",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00020",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00023",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00027",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00030",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00036",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00039",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00043",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00046",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00051",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00054",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00058",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00061",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "hearing:00005",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00008",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00012",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00015",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00020",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00023",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00027",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00030",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00036",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00039",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00043",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00046",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00051",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00054",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00058",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00061",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "exhibit:00005",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00008",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00012",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00015",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00020",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00023",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00027",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00030",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00036",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00039",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00043",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00046",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00051",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00054",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00058",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00061",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00068",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00071",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00075",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00078",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00083",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00086",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00090",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00093",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00099",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00102",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00106",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00109",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00114",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00117",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00121",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00124",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "citation:00005",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00008",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00012",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00015",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00020",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00023",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00027",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00030",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00036",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00039",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00043",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00046",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00051",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00054",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00058",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00061",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00068",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00071",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00075",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00078",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00083",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00086",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00090",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00093",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00099",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00102",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00106",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00109",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00114",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00117",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00121",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00124",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "case:00006",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00007",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00009",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00013",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00014",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00016",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00021",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00022",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00024",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00025",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00028",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00029",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00031",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00032",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00037",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00040",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00041",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00044",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00047",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00048",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00052",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00053",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00055",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00056",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00059",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00060",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00062",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00063",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "hearing:00006",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00007",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00009",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00013",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00014",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00016",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00021",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00022",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00024",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00025",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00028",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00029",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00031",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00032",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00037",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00040",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00041",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00044",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00047",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00048",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00052",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00053",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00055",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00056",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00059",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00060",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00062",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00063",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "exhibit:00006",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00007",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00009",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00013",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00014",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00021",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00022",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00024",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00025",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00028",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00029",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00037",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00040",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00041",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00044",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00047",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00048",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00052",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00053",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00055",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00056",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00059",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00060",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00062",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00063",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00069",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00070",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00076",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00077",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00079",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00084",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00085",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00091",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00092",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00094",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00095",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00100",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00103",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00104",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00107",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00110",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00111",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00115",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00116",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00118",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00119",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00122",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00123",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00125",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00126",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "citation:00006",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00007",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00009",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00013",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00014",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00021",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00022",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00024",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00025",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00028",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00029",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00037",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00040",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00041",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00044",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00047",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00048",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00052",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00053",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00055",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00056",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00059",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00060",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00062",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00063",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00069",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00070",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00076",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00077",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00079",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00084",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00085",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00091",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00092",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00094",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00095",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00100",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00103",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00104",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00107",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00110",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00111",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00115",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00116",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00118",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00119",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00122",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00123",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00125",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00126",
+          "handler": "citation",
+          "level": 28
+        }
+      ],
+      "visited": 346,
+      "max_depth": 28,
+      "metrics": {
+        "disputed_amount": 2853,
+        "hearing_minutes": 3000,
+        "evidence_weight": 5587,
+        "citation_authority": 5568,
+        "strong_exhibits": 102
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "legal_evidence-threshold-25",
+      "walker": "EvidenceReview",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "case:00000",
+          "handler": "case",
+          "level": 1
+        },
+        {
+          "key": "hearing:00000",
+          "handler": "hearing",
+          "level": 2
+        },
+        {
+          "key": "exhibit:00000",
+          "handler": "exhibit",
+          "level": 3
+        },
+        {
+          "key": "citation:00000",
+          "handler": "citation",
+          "level": 4
+        },
+        {
+          "key": "case:00001",
+          "handler": "case",
+          "level": 5
+        },
+        {
+          "key": "hearing:00001",
+          "handler": "hearing",
+          "level": 6
+        },
+        {
+          "key": "exhibit:00001",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "exhibit:00064",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "citation:00001",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "citation:00064",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "case:00002",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "case:00033",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "hearing:00002",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "hearing:00033",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "exhibit:00002",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00033",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00065",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00096",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "citation:00002",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00033",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00065",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00096",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "case:00003",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00018",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00034",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00049",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "hearing:00003",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00018",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00034",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00049",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "exhibit:00003",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00018",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00034",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00049",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00066",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00081",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00097",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00112",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "citation:00003",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00018",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00034",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00049",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00066",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00081",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00097",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00112",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "case:00004",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00011",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00019",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00026",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00035",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00042",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00050",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00057",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "hearing:00004",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00011",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00019",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00026",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00035",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00042",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00050",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00057",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "exhibit:00004",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00011",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00019",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00026",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00035",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00042",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00050",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00057",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00067",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00074",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00082",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00089",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00098",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00105",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00113",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00120",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "citation:00004",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00011",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00019",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00026",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00035",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00042",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00050",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00057",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00067",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00074",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00082",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00089",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00098",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00105",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00113",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00120",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "case:00005",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00008",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00012",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00015",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00020",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00023",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00027",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00030",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00036",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00039",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00043",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00046",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00051",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00054",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00058",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00061",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "hearing:00005",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00008",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00012",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00015",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00020",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00023",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00027",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00030",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00036",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00039",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00043",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00046",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00051",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00054",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00058",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00061",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "exhibit:00005",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00008",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00012",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00015",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00020",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00023",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00027",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00030",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00036",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00039",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00043",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00046",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00051",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00054",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00058",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00061",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00068",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00071",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00075",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00078",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00083",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00086",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00090",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00093",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00099",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00102",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00106",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00109",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00114",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00117",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00121",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00124",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "citation:00005",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00008",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00012",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00015",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00020",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00023",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00027",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00030",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00036",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00039",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00043",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00046",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00051",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00054",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00058",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00061",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00068",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00071",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00075",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00078",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00083",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00086",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00090",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00093",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00099",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00102",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00106",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00109",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00114",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00117",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00121",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00124",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "case:00006",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00007",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00009",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00013",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00014",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00016",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00021",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00022",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00024",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00025",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00028",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00029",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00031",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00032",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00037",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00040",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00041",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00044",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00047",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00048",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00052",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00053",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00055",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00056",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00059",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00060",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00062",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00063",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "hearing:00006",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00007",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00009",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00013",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00014",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00016",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00021",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00022",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00024",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00025",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00028",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00029",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00031",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00032",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00037",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00040",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00041",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00044",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00047",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00048",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00052",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00053",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00055",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00056",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00059",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00060",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00062",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00063",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "exhibit:00006",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00007",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00009",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00013",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00014",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00021",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00022",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00024",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00025",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00028",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00029",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00037",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00040",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00041",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00044",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00047",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00048",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00052",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00053",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00055",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00056",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00059",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00060",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00062",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00063",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00069",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00070",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00076",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00077",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00079",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00084",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00085",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00091",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00092",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00094",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00095",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00100",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00103",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00104",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00107",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00110",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00111",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00115",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00116",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00118",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00119",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00122",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00123",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00125",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00126",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "citation:00006",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00007",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00009",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00013",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00014",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00021",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00022",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00024",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00025",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00028",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00029",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00037",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00040",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00041",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00044",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00047",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00048",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00052",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00053",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00055",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00056",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00059",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00060",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00062",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00063",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00069",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00070",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00076",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00077",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00079",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00084",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00085",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00091",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00092",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00094",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00095",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00100",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00103",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00104",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00107",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00110",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00111",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00115",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00116",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00118",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00119",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00122",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00123",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00125",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00126",
+          "handler": "citation",
+          "level": 28
+        }
+      ],
+      "visited": 346,
+      "max_depth": 28,
+      "metrics": {
+        "disputed_amount": 2853,
+        "hearing_minutes": 3000,
+        "evidence_weight": 5587,
+        "citation_authority": 5568,
+        "strong_exhibits": 85
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "legal_evidence-threshold-50",
+      "walker": "EvidenceReview",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "case:00000",
+          "handler": "case",
+          "level": 1
+        },
+        {
+          "key": "hearing:00000",
+          "handler": "hearing",
+          "level": 2
+        },
+        {
+          "key": "exhibit:00000",
+          "handler": "exhibit",
+          "level": 3
+        },
+        {
+          "key": "citation:00000",
+          "handler": "citation",
+          "level": 4
+        },
+        {
+          "key": "case:00001",
+          "handler": "case",
+          "level": 5
+        },
+        {
+          "key": "hearing:00001",
+          "handler": "hearing",
+          "level": 6
+        },
+        {
+          "key": "exhibit:00001",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "exhibit:00064",
+          "handler": "exhibit",
+          "level": 7
+        },
+        {
+          "key": "citation:00001",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "citation:00064",
+          "handler": "citation",
+          "level": 8
+        },
+        {
+          "key": "case:00002",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "case:00033",
+          "handler": "case",
+          "level": 9
+        },
+        {
+          "key": "hearing:00002",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "hearing:00033",
+          "handler": "hearing",
+          "level": 10
+        },
+        {
+          "key": "exhibit:00002",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00033",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00065",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "exhibit:00096",
+          "handler": "exhibit",
+          "level": 11
+        },
+        {
+          "key": "citation:00002",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00033",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00065",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "citation:00096",
+          "handler": "citation",
+          "level": 12
+        },
+        {
+          "key": "case:00003",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00018",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00034",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "case:00049",
+          "handler": "case",
+          "level": 13
+        },
+        {
+          "key": "hearing:00003",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00018",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00034",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "hearing:00049",
+          "handler": "hearing",
+          "level": 14
+        },
+        {
+          "key": "exhibit:00003",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00018",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00034",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00049",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00066",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00081",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00097",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "exhibit:00112",
+          "handler": "exhibit",
+          "level": 15
+        },
+        {
+          "key": "citation:00003",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00018",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00034",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00049",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00066",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00081",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00097",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "citation:00112",
+          "handler": "citation",
+          "level": 16
+        },
+        {
+          "key": "case:00004",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00011",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00019",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00026",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00035",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00042",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00050",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "case:00057",
+          "handler": "case",
+          "level": 17
+        },
+        {
+          "key": "hearing:00004",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00011",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00019",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00026",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00035",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00042",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00050",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "hearing:00057",
+          "handler": "hearing",
+          "level": 18
+        },
+        {
+          "key": "exhibit:00004",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00011",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00019",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00026",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00035",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00042",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00050",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00057",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00067",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00074",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00082",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00089",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00098",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00105",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00113",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "exhibit:00120",
+          "handler": "exhibit",
+          "level": 19
+        },
+        {
+          "key": "citation:00004",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00011",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00019",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00026",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00035",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00042",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00050",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00057",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00067",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00074",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00082",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00089",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00098",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00105",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00113",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "citation:00120",
+          "handler": "citation",
+          "level": 20
+        },
+        {
+          "key": "case:00005",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00008",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00012",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00015",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00020",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00023",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00027",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00030",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00036",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00039",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00043",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00046",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00051",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00054",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00058",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "case:00061",
+          "handler": "case",
+          "level": 21
+        },
+        {
+          "key": "hearing:00005",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00008",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00012",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00015",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00020",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00023",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00027",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00030",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00036",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00039",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00043",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00046",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00051",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00054",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00058",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "hearing:00061",
+          "handler": "hearing",
+          "level": 22
+        },
+        {
+          "key": "exhibit:00005",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00008",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00012",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00015",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00020",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00023",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00027",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00030",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00036",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00039",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00043",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00046",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00051",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00054",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00058",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00061",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00068",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00071",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00075",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00078",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00083",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00086",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00090",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00093",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00099",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00102",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00106",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00109",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00114",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00117",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00121",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "exhibit:00124",
+          "handler": "exhibit",
+          "level": 23
+        },
+        {
+          "key": "citation:00005",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00008",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00012",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00015",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00020",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00023",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00027",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00030",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00036",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00039",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00043",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00046",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00051",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00054",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00058",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00061",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00068",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00071",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00075",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00078",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00083",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00086",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00090",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00093",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00099",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00102",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00106",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00109",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00114",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00117",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00121",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "citation:00124",
+          "handler": "citation",
+          "level": 24
+        },
+        {
+          "key": "case:00006",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00007",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00009",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00013",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00014",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00016",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00021",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00022",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00024",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00025",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00028",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00029",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00031",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00032",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00037",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00040",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00041",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00044",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00047",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00048",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00052",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00053",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00055",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00056",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00059",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00060",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00062",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "case:00063",
+          "handler": "case",
+          "level": 25
+        },
+        {
+          "key": "hearing:00006",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00007",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00009",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00013",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00014",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00016",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00021",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00022",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00024",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00025",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00028",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00029",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00031",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00032",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00037",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00040",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00041",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00044",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00047",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00048",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00052",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00053",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00055",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00056",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00059",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00060",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00062",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "hearing:00063",
+          "handler": "hearing",
+          "level": 26
+        },
+        {
+          "key": "exhibit:00006",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00007",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00009",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00013",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00014",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00021",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00022",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00024",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00025",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00028",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00029",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00037",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00040",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00041",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00044",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00047",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00048",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00052",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00053",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00055",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00056",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00059",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00060",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00062",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00063",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00069",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00070",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00076",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00077",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00079",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00084",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00085",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00091",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00092",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00094",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00095",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00100",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00103",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00104",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00107",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00110",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00111",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00115",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00116",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00118",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00119",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00122",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00123",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00125",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "exhibit:00126",
+          "handler": "exhibit",
+          "level": 27
+        },
+        {
+          "key": "citation:00006",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00007",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00009",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00013",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00014",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00021",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00022",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00024",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00025",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00028",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00029",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00037",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00040",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00041",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00044",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00047",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00048",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00052",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00053",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00055",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00056",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00059",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00060",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00062",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00063",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00069",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00070",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00076",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00077",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00079",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00084",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00085",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00091",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00092",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00094",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00095",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00100",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00103",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00104",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00107",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00110",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00111",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00115",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00116",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00118",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00119",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00122",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00123",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00125",
+          "handler": "citation",
+          "level": 28
+        },
+        {
+          "key": "citation:00126",
+          "handler": "citation",
+          "level": 28
+        }
+      ],
+      "visited": 346,
+      "max_depth": 28,
+      "metrics": {
+        "disputed_amount": 2853,
+        "hearing_minutes": 3000,
+        "evidence_weight": 5587,
+        "citation_authority": 5568,
+        "strong_exhibits": 55
+      }
+    }
+  }
+]

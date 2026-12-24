@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "clinical_rounds-threshold-10",
+    "walker": "CareCensus",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "clinical_rounds-threshold-25",
+    "walker": "CareCensus",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "clinical_rounds-threshold-50",
+    "walker": "CareCensus",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

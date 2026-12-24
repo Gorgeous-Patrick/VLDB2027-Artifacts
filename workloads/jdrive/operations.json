@@ -1,0 +1,8 @@
+[
+  {
+    "op_id": "jdrive255/read",
+    "walker": "VisibleFolderTree",
+    "body": {},
+    "target_key": "folder:0"
+  }
+]

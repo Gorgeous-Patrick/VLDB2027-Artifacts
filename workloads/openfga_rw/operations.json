@@ -1,0 +1,14 @@
+[
+  {
+    "op_id": "grant-readwrite",
+    "walker": "GrantValidityWorkflow",
+    "target_key": "obj:0",
+    "body": {
+      "new_expires": 50,
+      "user": "bob",
+      "now": 100,
+      "max_depth": 32,
+      "target_id": "339734035d094de09b5d93c7f4397023"
+    }
+  }
+]

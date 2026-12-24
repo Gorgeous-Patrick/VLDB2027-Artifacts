@@ -1,0 +1,20 @@
+[
+  {
+    "op_id": "cyclic_root",
+    "walker": "AtlasLineageRead",
+    "target_key": "dataset:main:0",
+    "body": {}
+  },
+  {
+    "op_id": "alternate_scc",
+    "walker": "AtlasLineageRead",
+    "target_key": "dataset:alternate:0",
+    "body": {}
+  },
+  {
+    "op_id": "isolated",
+    "walker": "AtlasLineageRead",
+    "target_key": "dataset:isolated",
+    "body": {}
+  }
+]

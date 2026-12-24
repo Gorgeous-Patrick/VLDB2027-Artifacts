@@ -1,0 +1,3978 @@
+{
+  "app": "network_faults",
+  "scale": "larger",
+  "seed": 42,
+  "nodes": [
+    {
+      "id": "site:00000",
+      "type": "Site",
+      "fields": {
+        "key": "site:00000",
+        "level": 1,
+        "power": 30,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00000",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00000",
+        "level": 2,
+        "load": 47,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00000",
+      "type": "Device",
+      "fields": {
+        "key": "device:00000",
+        "level": 3,
+        "risk": 64,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00000",
+      "type": "Link",
+      "fields": {
+        "key": "link:00000",
+        "level": 4,
+        "latency": 81,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00001",
+      "type": "Device",
+      "fields": {
+        "key": "device:00001",
+        "level": 3,
+        "risk": 1,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00001",
+      "type": "Link",
+      "fields": {
+        "key": "link:00001",
+        "level": 4,
+        "latency": 18,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00001",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00001",
+        "level": 2,
+        "load": 35,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00002",
+      "type": "Device",
+      "fields": {
+        "key": "device:00002",
+        "level": 3,
+        "risk": 52,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00002",
+      "type": "Link",
+      "fields": {
+        "key": "link:00002",
+        "level": 4,
+        "latency": 69,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00003",
+      "type": "Device",
+      "fields": {
+        "key": "device:00003",
+        "level": 3,
+        "risk": 86,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00003",
+      "type": "Link",
+      "fields": {
+        "key": "link:00003",
+        "level": 4,
+        "latency": 6,
+        "up": false
+      }
+    },
+    {
+      "id": "site:00001",
+      "type": "Site",
+      "fields": {
+        "key": "site:00001",
+        "level": 5,
+        "power": 23,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00002",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00002",
+        "level": 6,
+        "load": 40,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00004",
+      "type": "Device",
+      "fields": {
+        "key": "device:00004",
+        "level": 7,
+        "risk": 57,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00004",
+      "type": "Link",
+      "fields": {
+        "key": "link:00004",
+        "level": 8,
+        "latency": 74,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00005",
+      "type": "Device",
+      "fields": {
+        "key": "device:00005",
+        "level": 7,
+        "risk": 91,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00005",
+      "type": "Link",
+      "fields": {
+        "key": "link:00005",
+        "level": 8,
+        "latency": 11,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00003",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00003",
+        "level": 6,
+        "load": 28,
+        "powered": false
+      }
+    },
+    {
+      "id": "device:00006",
+      "type": "Device",
+      "fields": {
+        "key": "device:00006",
+        "level": 7,
+        "risk": 45,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00006",
+      "type": "Link",
+      "fields": {
+        "key": "link:00006",
+        "level": 8,
+        "latency": 62,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00007",
+      "type": "Device",
+      "fields": {
+        "key": "device:00007",
+        "level": 7,
+        "risk": 79,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00007",
+      "type": "Link",
+      "fields": {
+        "key": "link:00007",
+        "level": 8,
+        "latency": 96,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00002",
+      "type": "Site",
+      "fields": {
+        "key": "site:00002",
+        "level": 9,
+        "power": 16,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00004",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00004",
+        "level": 10,
+        "load": 33,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00008",
+      "type": "Device",
+      "fields": {
+        "key": "device:00008",
+        "level": 11,
+        "risk": 50,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00008",
+      "type": "Link",
+      "fields": {
+        "key": "link:00008",
+        "level": 12,
+        "latency": 67,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00009",
+      "type": "Device",
+      "fields": {
+        "key": "device:00009",
+        "level": 11,
+        "risk": 84,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00009",
+      "type": "Link",
+      "fields": {
+        "key": "link:00009",
+        "level": 12,
+        "latency": 4,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00005",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00005",
+        "level": 10,
+        "load": 21,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00010",
+      "type": "Device",
+      "fields": {
+        "key": "device:00010",
+        "level": 11,
+        "risk": 38,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00010",
+      "type": "Link",
+      "fields": {
+        "key": "link:00010",
+        "level": 12,
+        "latency": 55,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00011",
+      "type": "Device",
+      "fields": {
+        "key": "device:00011",
+        "level": 11,
+        "risk": 72,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00011",
+      "type": "Link",
+      "fields": {
+        "key": "link:00011",
+        "level": 12,
+        "latency": 89,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00003",
+      "type": "Site",
+      "fields": {
+        "key": "site:00003",
+        "level": 13,
+        "power": 9,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00006",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00006",
+        "level": 14,
+        "load": 26,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00012",
+      "type": "Device",
+      "fields": {
+        "key": "device:00012",
+        "level": 15,
+        "risk": 43,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00012",
+      "type": "Link",
+      "fields": {
+        "key": "link:00012",
+        "level": 16,
+        "latency": 60,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00013",
+      "type": "Device",
+      "fields": {
+        "key": "device:00013",
+        "level": 15,
+        "risk": 77,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00013",
+      "type": "Link",
+      "fields": {
+        "key": "link:00013",
+        "level": 16,
+        "latency": 94,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00007",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00007",
+        "level": 14,
+        "load": 14,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00014",
+      "type": "Device",
+      "fields": {
+        "key": "device:00014",
+        "level": 15,
+        "risk": 31,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00014",
+      "type": "Link",
+      "fields": {
+        "key": "link:00014",
+        "level": 16,
+        "latency": 48,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00015",
+      "type": "Device",
+      "fields": {
+        "key": "device:00015",
+        "level": 15,
+        "risk": 65,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00015",
+      "type": "Link",
+      "fields": {
+        "key": "link:00015",
+        "level": 16,
+        "latency": 82,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00004",
+      "type": "Site",
+      "fields": {
+        "key": "site:00004",
+        "level": 17,
+        "power": 2,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00008",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00008",
+        "level": 18,
+        "load": 19,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00016",
+      "type": "Device",
+      "fields": {
+        "key": "device:00016",
+        "level": 19,
+        "risk": 36,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00016",
+      "type": "Link",
+      "fields": {
+        "key": "link:00016",
+        "level": 20,
+        "latency": 53,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00017",
+      "type": "Device",
+      "fields": {
+        "key": "device:00017",
+        "level": 19,
+        "risk": 70,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00017",
+      "type": "Link",
+      "fields": {
+        "key": "link:00017",
+        "level": 20,
+        "latency": 87,
+        "up": false
+      }
+    },
+    {
+      "id": "rack:00009",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00009",
+        "level": 18,
+        "load": 7,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00018",
+      "type": "Device",
+      "fields": {
+        "key": "device:00018",
+        "level": 19,
+        "risk": 24,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00018",
+      "type": "Link",
+      "fields": {
+        "key": "link:00018",
+        "level": 20,
+        "latency": 41,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00019",
+      "type": "Device",
+      "fields": {
+        "key": "device:00019",
+        "level": 19,
+        "risk": 58,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00019",
+      "type": "Link",
+      "fields": {
+        "key": "link:00019",
+        "level": 20,
+        "latency": 75,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00005",
+      "type": "Site",
+      "fields": {
+        "key": "site:00005",
+        "level": 21,
+        "power": 92,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00010",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00010",
+        "level": 22,
+        "load": 12,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00020",
+      "type": "Device",
+      "fields": {
+        "key": "device:00020",
+        "level": 23,
+        "risk": 29,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00020",
+      "type": "Link",
+      "fields": {
+        "key": "link:00020",
+        "level": 24,
+        "latency": 46,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00021",
+      "type": "Device",
+      "fields": {
+        "key": "device:00021",
+        "level": 23,
+        "risk": 63,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00021",
+      "type": "Link",
+      "fields": {
+        "key": "link:00021",
+        "level": 24,
+        "latency": 80,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00011",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00011",
+        "level": 22,
+        "load": 97,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00022",
+      "type": "Device",
+      "fields": {
+        "key": "device:00022",
+        "level": 23,
+        "risk": 17,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00022",
+      "type": "Link",
+      "fields": {
+        "key": "link:00022",
+        "level": 24,
+        "latency": 34,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00023",
+      "type": "Device",
+      "fields": {
+        "key": "device:00023",
+        "level": 23,
+        "risk": 51,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00023",
+      "type": "Link",
+      "fields": {
+        "key": "link:00023",
+        "level": 24,
+        "latency": 68,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00006",
+      "type": "Site",
+      "fields": {
+        "key": "site:00006",
+        "level": 25,
+        "power": 85,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00012",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00012",
+        "level": 26,
+        "load": 5,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00024",
+      "type": "Device",
+      "fields": {
+        "key": "device:00024",
+        "level": 27,
+        "risk": 22,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00024",
+      "type": "Link",
+      "fields": {
+        "key": "link:00024",
+        "level": 28,
+        "latency": 39,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00025",
+      "type": "Device",
+      "fields": {
+        "key": "device:00025",
+        "level": 27,
+        "risk": 56,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00025",
+      "type": "Link",
+      "fields": {
+        "key": "link:00025",
+        "level": 28,
+        "latency": 73,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00013",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00013",
+        "level": 26,
+        "load": 90,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00026",
+      "type": "Device",
+      "fields": {
+        "key": "device:00026",
+        "level": 27,
+        "risk": 10,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00026",
+      "type": "Link",
+      "fields": {
+        "key": "link:00026",
+        "level": 28,
+        "latency": 27,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00027",
+      "type": "Device",
+      "fields": {
+        "key": "device:00027",
+        "level": 27,
+        "risk": 44,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00027",
+      "type": "Link",
+      "fields": {
+        "key": "link:00027",
+        "level": 28,
+        "latency": 61,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00007",
+      "type": "Site",
+      "fields": {
+        "key": "site:00007",
+        "level": 29,
+        "power": 78,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00014",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00014",
+        "level": 30,
+        "load": 95,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00028",
+      "type": "Device",
+      "fields": {
+        "key": "device:00028",
+        "level": 31,
+        "risk": 15,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00028",
+      "type": "Link",
+      "fields": {
+        "key": "link:00028",
+        "level": 32,
+        "latency": 32,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00029",
+      "type": "Device",
+      "fields": {
+        "key": "device:00029",
+        "level": 31,
+        "risk": 49,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00029",
+      "type": "Link",
+      "fields": {
+        "key": "link:00029",
+        "level": 32,
+        "latency": 66,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00015",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00015",
+        "level": 30,
+        "load": 83,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00030",
+      "type": "Device",
+      "fields": {
+        "key": "device:00030",
+        "level": 31,
+        "risk": 3,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00030",
+      "type": "Link",
+      "fields": {
+        "key": "link:00030",
+        "level": 32,
+        "latency": 20,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00031",
+      "type": "Device",
+      "fields": {
+        "key": "device:00031",
+        "level": 31,
+        "risk": 37,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00031",
+      "type": "Link",
+      "fields": {
+        "key": "link:00031",
+        "level": 32,
+        "latency": 54,
+        "up": false
+      }
+    },
+    {
+      "id": "site:00008",
+      "type": "Site",
+      "fields": {
+        "key": "site:00008",
+        "level": 33,
+        "power": 71,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00016",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00016",
+        "level": 34,
+        "load": 88,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00032",
+      "type": "Device",
+      "fields": {
+        "key": "device:00032",
+        "level": 35,
+        "risk": 8,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00032",
+      "type": "Link",
+      "fields": {
+        "key": "link:00032",
+        "level": 36,
+        "latency": 25,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00033",
+      "type": "Device",
+      "fields": {
+        "key": "device:00033",
+        "level": 35,
+        "risk": 42,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00033",
+      "type": "Link",
+      "fields": {
+        "key": "link:00033",
+        "level": 36,
+        "latency": 59,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00017",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00017",
+        "level": 34,
+        "load": 76,
+        "powered": false
+      }
+    },
+    {
+      "id": "device:00034",
+      "type": "Device",
+      "fields": {
+        "key": "device:00034",
+        "level": 35,
+        "risk": 93,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00034",
+      "type": "Link",
+      "fields": {
+        "key": "link:00034",
+        "level": 36,
+        "latency": 13,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00035",
+      "type": "Device",
+      "fields": {
+        "key": "device:00035",
+        "level": 35,
+        "risk": 30,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00035",
+      "type": "Link",
+      "fields": {
+        "key": "link:00035",
+        "level": 36,
+        "latency": 47,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00009",
+      "type": "Site",
+      "fields": {
+        "key": "site:00009",
+        "level": 37,
+        "power": 64,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00018",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00018",
+        "level": 38,
+        "load": 81,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00036",
+      "type": "Device",
+      "fields": {
+        "key": "device:00036",
+        "level": 39,
+        "risk": 1,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00036",
+      "type": "Link",
+      "fields": {
+        "key": "link:00036",
+        "level": 40,
+        "latency": 18,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00037",
+      "type": "Device",
+      "fields": {
+        "key": "device:00037",
+        "level": 39,
+        "risk": 35,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00037",
+      "type": "Link",
+      "fields": {
+        "key": "link:00037",
+        "level": 40,
+        "latency": 52,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00019",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00019",
+        "level": 38,
+        "load": 69,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00038",
+      "type": "Device",
+      "fields": {
+        "key": "device:00038",
+        "level": 39,
+        "risk": 86,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00038",
+      "type": "Link",
+      "fields": {
+        "key": "link:00038",
+        "level": 40,
+        "latency": 6,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00039",
+      "type": "Device",
+      "fields": {
+        "key": "device:00039",
+        "level": 39,
+        "risk": 23,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00039",
+      "type": "Link",
+      "fields": {
+        "key": "link:00039",
+        "level": 40,
+        "latency": 40,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00010",
+      "type": "Site",
+      "fields": {
+        "key": "site:00010",
+        "level": 41,
+        "power": 57,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00020",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00020",
+        "level": 42,
+        "load": 74,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00040",
+      "type": "Device",
+      "fields": {
+        "key": "device:00040",
+        "level": 43,
+        "risk": 91,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00040",
+      "type": "Link",
+      "fields": {
+        "key": "link:00040",
+        "level": 44,
+        "latency": 11,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00041",
+      "type": "Device",
+      "fields": {
+        "key": "device:00041",
+        "level": 43,
+        "risk": 28,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00041",
+      "type": "Link",
+      "fields": {
+        "key": "link:00041",
+        "level": 44,
+        "latency": 45,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00021",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00021",
+        "level": 42,
+        "load": 62,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00042",
+      "type": "Device",
+      "fields": {
+        "key": "device:00042",
+        "level": 43,
+        "risk": 79,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00042",
+      "type": "Link",
+      "fields": {
+        "key": "link:00042",
+        "level": 44,
+        "latency": 96,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00043",
+      "type": "Device",
+      "fields": {
+        "key": "device:00043",
+        "level": 43,
+        "risk": 16,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00043",
+      "type": "Link",
+      "fields": {
+        "key": "link:00043",
+        "level": 44,
+        "latency": 33,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00011",
+      "type": "Site",
+      "fields": {
+        "key": "site:00011",
+        "level": 45,
+        "power": 50,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00022",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00022",
+        "level": 46,
+        "load": 67,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00044",
+      "type": "Device",
+      "fields": {
+        "key": "device:00044",
+        "level": 47,
+        "risk": 84,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00044",
+      "type": "Link",
+      "fields": {
+        "key": "link:00044",
+        "level": 48,
+        "latency": 4,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00045",
+      "type": "Device",
+      "fields": {
+        "key": "device:00045",
+        "level": 47,
+        "risk": 21,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00045",
+      "type": "Link",
+      "fields": {
+        "key": "link:00045",
+        "level": 48,
+        "latency": 38,
+        "up": false
+      }
+    },
+    {
+      "id": "rack:00023",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00023",
+        "level": 46,
+        "load": 55,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00046",
+      "type": "Device",
+      "fields": {
+        "key": "device:00046",
+        "level": 47,
+        "risk": 72,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00046",
+      "type": "Link",
+      "fields": {
+        "key": "link:00046",
+        "level": 48,
+        "latency": 89,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00047",
+      "type": "Device",
+      "fields": {
+        "key": "device:00047",
+        "level": 47,
+        "risk": 9,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00047",
+      "type": "Link",
+      "fields": {
+        "key": "link:00047",
+        "level": 48,
+        "latency": 26,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00012",
+      "type": "Site",
+      "fields": {
+        "key": "site:00012",
+        "level": 49,
+        "power": 43,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00024",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00024",
+        "level": 50,
+        "load": 60,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00048",
+      "type": "Device",
+      "fields": {
+        "key": "device:00048",
+        "level": 51,
+        "risk": 77,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00048",
+      "type": "Link",
+      "fields": {
+        "key": "link:00048",
+        "level": 52,
+        "latency": 94,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00049",
+      "type": "Device",
+      "fields": {
+        "key": "device:00049",
+        "level": 51,
+        "risk": 14,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00049",
+      "type": "Link",
+      "fields": {
+        "key": "link:00049",
+        "level": 52,
+        "latency": 31,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00025",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00025",
+        "level": 50,
+        "load": 48,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00050",
+      "type": "Device",
+      "fields": {
+        "key": "device:00050",
+        "level": 51,
+        "risk": 65,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00050",
+      "type": "Link",
+      "fields": {
+        "key": "link:00050",
+        "level": 52,
+        "latency": 82,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00051",
+      "type": "Device",
+      "fields": {
+        "key": "device:00051",
+        "level": 51,
+        "risk": 2,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00051",
+      "type": "Link",
+      "fields": {
+        "key": "link:00051",
+        "level": 52,
+        "latency": 19,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00013",
+      "type": "Site",
+      "fields": {
+        "key": "site:00013",
+        "level": 53,
+        "power": 36,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00026",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00026",
+        "level": 54,
+        "load": 53,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00052",
+      "type": "Device",
+      "fields": {
+        "key": "device:00052",
+        "level": 55,
+        "risk": 70,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00052",
+      "type": "Link",
+      "fields": {
+        "key": "link:00052",
+        "level": 56,
+        "latency": 87,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00053",
+      "type": "Device",
+      "fields": {
+        "key": "device:00053",
+        "level": 55,
+        "risk": 7,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00053",
+      "type": "Link",
+      "fields": {
+        "key": "link:00053",
+        "level": 56,
+        "latency": 24,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00027",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00027",
+        "level": 54,
+        "load": 41,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00054",
+      "type": "Device",
+      "fields": {
+        "key": "device:00054",
+        "level": 55,
+        "risk": 58,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00054",
+      "type": "Link",
+      "fields": {
+        "key": "link:00054",
+        "level": 56,
+        "latency": 75,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00055",
+      "type": "Device",
+      "fields": {
+        "key": "device:00055",
+        "level": 55,
+        "risk": 92,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00055",
+      "type": "Link",
+      "fields": {
+        "key": "link:00055",
+        "level": 56,
+        "latency": 12,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00014",
+      "type": "Site",
+      "fields": {
+        "key": "site:00014",
+        "level": 57,
+        "power": 29,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00028",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00028",
+        "level": 58,
+        "load": 46,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00056",
+      "type": "Device",
+      "fields": {
+        "key": "device:00056",
+        "level": 59,
+        "risk": 63,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00056",
+      "type": "Link",
+      "fields": {
+        "key": "link:00056",
+        "level": 60,
+        "latency": 80,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00057",
+      "type": "Device",
+      "fields": {
+        "key": "device:00057",
+        "level": 59,
+        "risk": 97,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00057",
+      "type": "Link",
+      "fields": {
+        "key": "link:00057",
+        "level": 60,
+        "latency": 17,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00029",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00029",
+        "level": 58,
+        "load": 34,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00058",
+      "type": "Device",
+      "fields": {
+        "key": "device:00058",
+        "level": 59,
+        "risk": 51,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00058",
+      "type": "Link",
+      "fields": {
+        "key": "link:00058",
+        "level": 60,
+        "latency": 68,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00059",
+      "type": "Device",
+      "fields": {
+        "key": "device:00059",
+        "level": 59,
+        "risk": 85,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00059",
+      "type": "Link",
+      "fields": {
+        "key": "link:00059",
+        "level": 60,
+        "latency": 5,
+        "up": false
+      }
+    },
+    {
+      "id": "site:00015",
+      "type": "Site",
+      "fields": {
+        "key": "site:00015",
+        "level": 61,
+        "power": 22,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00030",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00030",
+        "level": 62,
+        "load": 39,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00060",
+      "type": "Device",
+      "fields": {
+        "key": "device:00060",
+        "level": 63,
+        "risk": 56,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00060",
+      "type": "Link",
+      "fields": {
+        "key": "link:00060",
+        "level": 64,
+        "latency": 73,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00061",
+      "type": "Device",
+      "fields": {
+        "key": "device:00061",
+        "level": 63,
+        "risk": 90,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00061",
+      "type": "Link",
+      "fields": {
+        "key": "link:00061",
+        "level": 64,
+        "latency": 10,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00031",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00031",
+        "level": 62,
+        "load": 27,
+        "powered": false
+      }
+    },
+    {
+      "id": "device:00062",
+      "type": "Device",
+      "fields": {
+        "key": "device:00062",
+        "level": 63,
+        "risk": 44,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00062",
+      "type": "Link",
+      "fields": {
+        "key": "link:00062",
+        "level": 64,
+        "latency": 61,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00063",
+      "type": "Device",
+      "fields": {
+        "key": "device:00063",
+        "level": 63,
+        "risk": 78,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00063",
+      "type": "Link",
+      "fields": {
+        "key": "link:00063",
+        "level": 64,
+        "latency": 95,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00016",
+      "type": "Site",
+      "fields": {
+        "key": "site:00016",
+        "level": 65,
+        "power": 15,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00032",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00032",
+        "level": 66,
+        "load": 32,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00064",
+      "type": "Device",
+      "fields": {
+        "key": "device:00064",
+        "level": 67,
+        "risk": 49,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00064",
+      "type": "Link",
+      "fields": {
+        "key": "link:00064",
+        "level": 68,
+        "latency": 66,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00065",
+      "type": "Device",
+      "fields": {
+        "key": "device:00065",
+        "level": 67,
+        "risk": 83,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00065",
+      "type": "Link",
+      "fields": {
+        "key": "link:00065",
+        "level": 68,
+        "latency": 3,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00033",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00033",
+        "level": 66,
+        "load": 20,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00066",
+      "type": "Device",
+      "fields": {
+        "key": "device:00066",
+        "level": 67,
+        "risk": 37,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00066",
+      "type": "Link",
+      "fields": {
+        "key": "link:00066",
+        "level": 68,
+        "latency": 54,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00067",
+      "type": "Device",
+      "fields": {
+        "key": "device:00067",
+        "level": 67,
+        "risk": 71,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00067",
+      "type": "Link",
+      "fields": {
+        "key": "link:00067",
+        "level": 68,
+        "latency": 88,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00017",
+      "type": "Site",
+      "fields": {
+        "key": "site:00017",
+        "level": 69,
+        "power": 8,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00034",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00034",
+        "level": 70,
+        "load": 25,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00068",
+      "type": "Device",
+      "fields": {
+        "key": "device:00068",
+        "level": 71,
+        "risk": 42,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00068",
+      "type": "Link",
+      "fields": {
+        "key": "link:00068",
+        "level": 72,
+        "latency": 59,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00069",
+      "type": "Device",
+      "fields": {
+        "key": "device:00069",
+        "level": 71,
+        "risk": 76,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00069",
+      "type": "Link",
+      "fields": {
+        "key": "link:00069",
+        "level": 72,
+        "latency": 93,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00035",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00035",
+        "level": 70,
+        "load": 13,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00070",
+      "type": "Device",
+      "fields": {
+        "key": "device:00070",
+        "level": 71,
+        "risk": 30,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00070",
+      "type": "Link",
+      "fields": {
+        "key": "link:00070",
+        "level": 72,
+        "latency": 47,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00071",
+      "type": "Device",
+      "fields": {
+        "key": "device:00071",
+        "level": 71,
+        "risk": 64,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00071",
+      "type": "Link",
+      "fields": {
+        "key": "link:00071",
+        "level": 72,
+        "latency": 81,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00018",
+      "type": "Site",
+      "fields": {
+        "key": "site:00018",
+        "level": 73,
+        "power": 1,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00036",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00036",
+        "level": 74,
+        "load": 18,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00072",
+      "type": "Device",
+      "fields": {
+        "key": "device:00072",
+        "level": 75,
+        "risk": 35,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00072",
+      "type": "Link",
+      "fields": {
+        "key": "link:00072",
+        "level": 76,
+        "latency": 52,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00073",
+      "type": "Device",
+      "fields": {
+        "key": "device:00073",
+        "level": 75,
+        "risk": 69,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00073",
+      "type": "Link",
+      "fields": {
+        "key": "link:00073",
+        "level": 76,
+        "latency": 86,
+        "up": false
+      }
+    },
+    {
+      "id": "rack:00037",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00037",
+        "level": 74,
+        "load": 6,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00074",
+      "type": "Device",
+      "fields": {
+        "key": "device:00074",
+        "level": 75,
+        "risk": 23,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00074",
+      "type": "Link",
+      "fields": {
+        "key": "link:00074",
+        "level": 76,
+        "latency": 40,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00075",
+      "type": "Device",
+      "fields": {
+        "key": "device:00075",
+        "level": 75,
+        "risk": 57,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00075",
+      "type": "Link",
+      "fields": {
+        "key": "link:00075",
+        "level": 76,
+        "latency": 74,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00019",
+      "type": "Site",
+      "fields": {
+        "key": "site:00019",
+        "level": 77,
+        "power": 91,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00038",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00038",
+        "level": 78,
+        "load": 11,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00076",
+      "type": "Device",
+      "fields": {
+        "key": "device:00076",
+        "level": 79,
+        "risk": 28,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00076",
+      "type": "Link",
+      "fields": {
+        "key": "link:00076",
+        "level": 80,
+        "latency": 45,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00077",
+      "type": "Device",
+      "fields": {
+        "key": "device:00077",
+        "level": 79,
+        "risk": 62,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00077",
+      "type": "Link",
+      "fields": {
+        "key": "link:00077",
+        "level": 80,
+        "latency": 79,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00039",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00039",
+        "level": 78,
+        "load": 96,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00078",
+      "type": "Device",
+      "fields": {
+        "key": "device:00078",
+        "level": 79,
+        "risk": 16,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00078",
+      "type": "Link",
+      "fields": {
+        "key": "link:00078",
+        "level": 80,
+        "latency": 33,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00079",
+      "type": "Device",
+      "fields": {
+        "key": "device:00079",
+        "level": 79,
+        "risk": 50,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00079",
+      "type": "Link",
+      "fields": {
+        "key": "link:00079",
+        "level": 80,
+        "latency": 67,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00020",
+      "type": "Site",
+      "fields": {
+        "key": "site:00020",
+        "level": 81,
+        "power": 84,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00040",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00040",
+        "level": 82,
+        "load": 4,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00080",
+      "type": "Device",
+      "fields": {
+        "key": "device:00080",
+        "level": 83,
+        "risk": 21,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00080",
+      "type": "Link",
+      "fields": {
+        "key": "link:00080",
+        "level": 84,
+        "latency": 38,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00081",
+      "type": "Device",
+      "fields": {
+        "key": "device:00081",
+        "level": 83,
+        "risk": 55,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00081",
+      "type": "Link",
+      "fields": {
+        "key": "link:00081",
+        "level": 84,
+        "latency": 72,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00041",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00041",
+        "level": 82,
+        "load": 89,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00082",
+      "type": "Device",
+      "fields": {
+        "key": "device:00082",
+        "level": 83,
+        "risk": 9,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00082",
+      "type": "Link",
+      "fields": {
+        "key": "link:00082",
+        "level": 84,
+        "latency": 26,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00083",
+      "type": "Device",
+      "fields": {
+        "key": "device:00083",
+        "level": 83,
+        "risk": 43,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00083",
+      "type": "Link",
+      "fields": {
+        "key": "link:00083",
+        "level": 84,
+        "latency": 60,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00021",
+      "type": "Site",
+      "fields": {
+        "key": "site:00021",
+        "level": 85,
+        "power": 77,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00042",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00042",
+        "level": 86,
+        "load": 94,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00084",
+      "type": "Device",
+      "fields": {
+        "key": "device:00084",
+        "level": 87,
+        "risk": 14,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00084",
+      "type": "Link",
+      "fields": {
+        "key": "link:00084",
+        "level": 88,
+        "latency": 31,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00085",
+      "type": "Device",
+      "fields": {
+        "key": "device:00085",
+        "level": 87,
+        "risk": 48,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00085",
+      "type": "Link",
+      "fields": {
+        "key": "link:00085",
+        "level": 88,
+        "latency": 65,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00043",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00043",
+        "level": 86,
+        "load": 82,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00086",
+      "type": "Device",
+      "fields": {
+        "key": "device:00086",
+        "level": 87,
+        "risk": 2,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00086",
+      "type": "Link",
+      "fields": {
+        "key": "link:00086",
+        "level": 88,
+        "latency": 19,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00087",
+      "type": "Device",
+      "fields": {
+        "key": "device:00087",
+        "level": 87,
+        "risk": 36,
+        "online": false
+      }
+    },
+    {
+      "id": "link:00087",
+      "type": "Link",
+      "fields": {
+        "key": "link:00087",
+        "level": 88,
+        "latency": 53,
+        "up": false
+      }
+    },
+    {
+      "id": "site:00022",
+      "type": "Site",
+      "fields": {
+        "key": "site:00022",
+        "level": 89,
+        "power": 70,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00044",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00044",
+        "level": 90,
+        "load": 87,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00088",
+      "type": "Device",
+      "fields": {
+        "key": "device:00088",
+        "level": 91,
+        "risk": 7,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00088",
+      "type": "Link",
+      "fields": {
+        "key": "link:00088",
+        "level": 92,
+        "latency": 24,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00089",
+      "type": "Device",
+      "fields": {
+        "key": "device:00089",
+        "level": 91,
+        "risk": 41,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00089",
+      "type": "Link",
+      "fields": {
+        "key": "link:00089",
+        "level": 92,
+        "latency": 58,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00045",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00045",
+        "level": 90,
+        "load": 75,
+        "powered": false
+      }
+    },
+    {
+      "id": "device:00090",
+      "type": "Device",
+      "fields": {
+        "key": "device:00090",
+        "level": 91,
+        "risk": 92,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00090",
+      "type": "Link",
+      "fields": {
+        "key": "link:00090",
+        "level": 92,
+        "latency": 12,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00091",
+      "type": "Device",
+      "fields": {
+        "key": "device:00091",
+        "level": 91,
+        "risk": 29,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00091",
+      "type": "Link",
+      "fields": {
+        "key": "link:00091",
+        "level": 92,
+        "latency": 46,
+        "up": true
+      }
+    },
+    {
+      "id": "site:00023",
+      "type": "Site",
+      "fields": {
+        "key": "site:00023",
+        "level": 93,
+        "power": 63,
+        "online": true
+      }
+    },
+    {
+      "id": "rack:00046",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00046",
+        "level": 94,
+        "load": 80,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00092",
+      "type": "Device",
+      "fields": {
+        "key": "device:00092",
+        "level": 95,
+        "risk": 97,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00092",
+      "type": "Link",
+      "fields": {
+        "key": "link:00092",
+        "level": 96,
+        "latency": 17,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00093",
+      "type": "Device",
+      "fields": {
+        "key": "device:00093",
+        "level": 95,
+        "risk": 34,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00093",
+      "type": "Link",
+      "fields": {
+        "key": "link:00093",
+        "level": 96,
+        "latency": 51,
+        "up": true
+      }
+    },
+    {
+      "id": "rack:00047",
+      "type": "Rack",
+      "fields": {
+        "key": "rack:00047",
+        "level": 94,
+        "load": 68,
+        "powered": true
+      }
+    },
+    {
+      "id": "device:00094",
+      "type": "Device",
+      "fields": {
+        "key": "device:00094",
+        "level": 95,
+        "risk": 85,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00094",
+      "type": "Link",
+      "fields": {
+        "key": "link:00094",
+        "level": 96,
+        "latency": 5,
+        "up": true
+      }
+    },
+    {
+      "id": "device:00095",
+      "type": "Device",
+      "fields": {
+        "key": "device:00095",
+        "level": 95,
+        "risk": 22,
+        "online": true
+      }
+    },
+    {
+      "id": "link:00095",
+      "type": "Link",
+      "fields": {
+        "key": "link:00095",
+        "level": 96,
+        "latency": 39,
+        "up": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "site:00000",
+      "target": "rack:00000",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00000",
+      "target": "device:00000",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00000",
+      "target": "link:00000",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00000",
+      "target": "device:00001",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00001",
+      "target": "link:00001",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00000",
+      "target": "rack:00001",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00001",
+      "target": "device:00002",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00002",
+      "target": "link:00002",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00001",
+      "target": "device:00003",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00003",
+      "target": "link:00003",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00000",
+      "target": "site:00001",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00001",
+      "target": "rack:00002",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00002",
+      "target": "device:00004",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00004",
+      "target": "link:00004",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00002",
+      "target": "device:00005",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00005",
+      "target": "link:00005",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00001",
+      "target": "rack:00003",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00003",
+      "target": "device:00006",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00006",
+      "target": "link:00006",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00003",
+      "target": "device:00007",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00007",
+      "target": "link:00007",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00004",
+      "target": "site:00002",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00002",
+      "target": "rack:00004",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00004",
+      "target": "device:00008",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00008",
+      "target": "link:00008",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00004",
+      "target": "device:00009",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00009",
+      "target": "link:00009",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00002",
+      "target": "rack:00005",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00005",
+      "target": "device:00010",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00010",
+      "target": "link:00010",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00005",
+      "target": "device:00011",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00011",
+      "target": "link:00011",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00008",
+      "target": "site:00003",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00003",
+      "target": "rack:00006",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00006",
+      "target": "device:00012",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00012",
+      "target": "link:00012",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00006",
+      "target": "device:00013",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00013",
+      "target": "link:00013",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00003",
+      "target": "rack:00007",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00007",
+      "target": "device:00014",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00014",
+      "target": "link:00014",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00007",
+      "target": "device:00015",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00015",
+      "target": "link:00015",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00012",
+      "target": "site:00004",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00004",
+      "target": "rack:00008",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00008",
+      "target": "device:00016",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00016",
+      "target": "link:00016",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00008",
+      "target": "device:00017",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00017",
+      "target": "link:00017",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00004",
+      "target": "rack:00009",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00009",
+      "target": "device:00018",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00018",
+      "target": "link:00018",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00009",
+      "target": "device:00019",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00019",
+      "target": "link:00019",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00016",
+      "target": "site:00005",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00005",
+      "target": "rack:00010",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00010",
+      "target": "device:00020",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00020",
+      "target": "link:00020",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00010",
+      "target": "device:00021",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00021",
+      "target": "link:00021",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00005",
+      "target": "rack:00011",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00011",
+      "target": "device:00022",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00022",
+      "target": "link:00022",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00011",
+      "target": "device:00023",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00023",
+      "target": "link:00023",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00020",
+      "target": "site:00006",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00006",
+      "target": "rack:00012",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00012",
+      "target": "device:00024",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00024",
+      "target": "link:00024",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00012",
+      "target": "device:00025",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00025",
+      "target": "link:00025",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00006",
+      "target": "rack:00013",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00013",
+      "target": "device:00026",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00026",
+      "target": "link:00026",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00013",
+      "target": "device:00027",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00027",
+      "target": "link:00027",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00024",
+      "target": "site:00007",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00007",
+      "target": "rack:00014",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00014",
+      "target": "device:00028",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00028",
+      "target": "link:00028",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00014",
+      "target": "device:00029",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00029",
+      "target": "link:00029",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00007",
+      "target": "rack:00015",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00015",
+      "target": "device:00030",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00030",
+      "target": "link:00030",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00015",
+      "target": "device:00031",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00031",
+      "target": "link:00031",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00028",
+      "target": "site:00008",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00008",
+      "target": "rack:00016",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00016",
+      "target": "device:00032",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00032",
+      "target": "link:00032",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00016",
+      "target": "device:00033",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00033",
+      "target": "link:00033",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00008",
+      "target": "rack:00017",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00017",
+      "target": "device:00034",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00034",
+      "target": "link:00034",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00017",
+      "target": "device:00035",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00035",
+      "target": "link:00035",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00032",
+      "target": "site:00009",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00009",
+      "target": "rack:00018",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00018",
+      "target": "device:00036",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00036",
+      "target": "link:00036",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00018",
+      "target": "device:00037",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00037",
+      "target": "link:00037",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00009",
+      "target": "rack:00019",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00019",
+      "target": "device:00038",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00038",
+      "target": "link:00038",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00019",
+      "target": "device:00039",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00039",
+      "target": "link:00039",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00036",
+      "target": "site:00010",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00010",
+      "target": "rack:00020",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00020",
+      "target": "device:00040",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00040",
+      "target": "link:00040",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00020",
+      "target": "device:00041",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00041",
+      "target": "link:00041",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00010",
+      "target": "rack:00021",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00021",
+      "target": "device:00042",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00042",
+      "target": "link:00042",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00021",
+      "target": "device:00043",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00043",
+      "target": "link:00043",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00040",
+      "target": "site:00011",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00011",
+      "target": "rack:00022",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00022",
+      "target": "device:00044",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00044",
+      "target": "link:00044",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00022",
+      "target": "device:00045",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00045",
+      "target": "link:00045",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00011",
+      "target": "rack:00023",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00023",
+      "target": "device:00046",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00046",
+      "target": "link:00046",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00023",
+      "target": "device:00047",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00047",
+      "target": "link:00047",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00044",
+      "target": "site:00012",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00012",
+      "target": "rack:00024",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00024",
+      "target": "device:00048",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00048",
+      "target": "link:00048",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00024",
+      "target": "device:00049",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00049",
+      "target": "link:00049",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00012",
+      "target": "rack:00025",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00025",
+      "target": "device:00050",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00050",
+      "target": "link:00050",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00025",
+      "target": "device:00051",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00051",
+      "target": "link:00051",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00048",
+      "target": "site:00013",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00013",
+      "target": "rack:00026",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00026",
+      "target": "device:00052",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00052",
+      "target": "link:00052",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00026",
+      "target": "device:00053",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00053",
+      "target": "link:00053",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00013",
+      "target": "rack:00027",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00027",
+      "target": "device:00054",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00054",
+      "target": "link:00054",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00027",
+      "target": "device:00055",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00055",
+      "target": "link:00055",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00052",
+      "target": "site:00014",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00014",
+      "target": "rack:00028",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00028",
+      "target": "device:00056",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00056",
+      "target": "link:00056",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00028",
+      "target": "device:00057",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00057",
+      "target": "link:00057",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00014",
+      "target": "rack:00029",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00029",
+      "target": "device:00058",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00058",
+      "target": "link:00058",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00029",
+      "target": "device:00059",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00059",
+      "target": "link:00059",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00056",
+      "target": "site:00015",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00015",
+      "target": "rack:00030",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00030",
+      "target": "device:00060",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00060",
+      "target": "link:00060",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00030",
+      "target": "device:00061",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00061",
+      "target": "link:00061",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00015",
+      "target": "rack:00031",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00031",
+      "target": "device:00062",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00062",
+      "target": "link:00062",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00031",
+      "target": "device:00063",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00063",
+      "target": "link:00063",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00060",
+      "target": "site:00016",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00016",
+      "target": "rack:00032",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00032",
+      "target": "device:00064",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00064",
+      "target": "link:00064",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00032",
+      "target": "device:00065",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00065",
+      "target": "link:00065",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00016",
+      "target": "rack:00033",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00033",
+      "target": "device:00066",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00066",
+      "target": "link:00066",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00033",
+      "target": "device:00067",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00067",
+      "target": "link:00067",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00064",
+      "target": "site:00017",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00017",
+      "target": "rack:00034",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00034",
+      "target": "device:00068",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00068",
+      "target": "link:00068",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00034",
+      "target": "device:00069",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00069",
+      "target": "link:00069",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00017",
+      "target": "rack:00035",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00035",
+      "target": "device:00070",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00070",
+      "target": "link:00070",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00035",
+      "target": "device:00071",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00071",
+      "target": "link:00071",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00068",
+      "target": "site:00018",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00018",
+      "target": "rack:00036",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00036",
+      "target": "device:00072",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00072",
+      "target": "link:00072",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00036",
+      "target": "device:00073",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00073",
+      "target": "link:00073",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00018",
+      "target": "rack:00037",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00037",
+      "target": "device:00074",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00074",
+      "target": "link:00074",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00037",
+      "target": "device:00075",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00075",
+      "target": "link:00075",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00072",
+      "target": "site:00019",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00019",
+      "target": "rack:00038",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00038",
+      "target": "device:00076",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00076",
+      "target": "link:00076",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00038",
+      "target": "device:00077",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00077",
+      "target": "link:00077",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00019",
+      "target": "rack:00039",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00039",
+      "target": "device:00078",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00078",
+      "target": "link:00078",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00039",
+      "target": "device:00079",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00079",
+      "target": "link:00079",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00076",
+      "target": "site:00020",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00020",
+      "target": "rack:00040",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00040",
+      "target": "device:00080",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00080",
+      "target": "link:00080",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00040",
+      "target": "device:00081",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00081",
+      "target": "link:00081",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00020",
+      "target": "rack:00041",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00041",
+      "target": "device:00082",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00082",
+      "target": "link:00082",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00041",
+      "target": "device:00083",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00083",
+      "target": "link:00083",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00080",
+      "target": "site:00021",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00021",
+      "target": "rack:00042",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00042",
+      "target": "device:00084",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00084",
+      "target": "link:00084",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00042",
+      "target": "device:00085",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00085",
+      "target": "link:00085",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00021",
+      "target": "rack:00043",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00043",
+      "target": "device:00086",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00086",
+      "target": "link:00086",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00043",
+      "target": "device:00087",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00087",
+      "target": "link:00087",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00084",
+      "target": "site:00022",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00022",
+      "target": "rack:00044",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00044",
+      "target": "device:00088",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00088",
+      "target": "link:00088",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00044",
+      "target": "device:00089",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00089",
+      "target": "link:00089",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00022",
+      "target": "rack:00045",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00045",
+      "target": "device:00090",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00090",
+      "target": "link:00090",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00045",
+      "target": "device:00091",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00091",
+      "target": "link:00091",
+      "type": "Uplink"
+    },
+    {
+      "source": "link:00088",
+      "target": "site:00023",
+      "type": "Reaches"
+    },
+    {
+      "source": "site:00023",
+      "target": "rack:00046",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00046",
+      "target": "device:00092",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00092",
+      "target": "link:00092",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00046",
+      "target": "device:00093",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00093",
+      "target": "link:00093",
+      "type": "Uplink"
+    },
+    {
+      "source": "site:00023",
+      "target": "rack:00047",
+      "type": "HasRack"
+    },
+    {
+      "source": "rack:00047",
+      "target": "device:00094",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00094",
+      "target": "link:00094",
+      "type": "Uplink"
+    },
+    {
+      "source": "rack:00047",
+      "target": "device:00095",
+      "type": "HasDevice"
+    },
+    {
+      "source": "device:00095",
+      "target": "link:00095",
+      "type": "Uplink"
+    }
+  ],
+  "entry": "site:00000",
+  "metadata": {
+    "initial_nodes": 264,
+    "initial_edges": 263,
+    "parameter": 24,
+    "type_counts": {
+      "Site": 24,
+      "Rack": 48,
+      "Device": 96,
+      "Link": 96
+    },
+    "graph_kind": "directed ordered rooted tree; heterogeneous type recurrence is not an instance cycle",
+    "mutation": "Read-only business operations; fixture setup excluded"
+  }
+}

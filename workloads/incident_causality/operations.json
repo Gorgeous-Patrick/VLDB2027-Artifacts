@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "incident_causality-threshold-10",
+    "walker": "IncidentImpact",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "incident_causality-threshold-25",
+    "walker": "IncidentImpact",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "incident_causality-threshold-50",
+    "walker": "IncidentImpact",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

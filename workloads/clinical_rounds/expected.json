@@ -1,0 +1,4196 @@
+[
+  {
+    "operation": {
+      "op_id": "clinical_rounds-threshold-10",
+      "walker": "CareCensus",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "clinic:00000",
+          "handler": "clinic",
+          "level": 1
+        },
+        {
+          "key": "ward:00000",
+          "handler": "ward",
+          "level": 2
+        },
+        {
+          "key": "ward:00001",
+          "handler": "ward",
+          "level": 3
+        },
+        {
+          "key": "room:00000",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "room:00001",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "ward:00002",
+          "handler": "ward",
+          "level": 4
+        },
+        {
+          "key": "room:00002",
+          "handler": "room",
+          "level": 4
+        },
+        {
+          "key": "patient:00000",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00001",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00002",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00003",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00004",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00005",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "ward:00003",
+          "handler": "ward",
+          "level": 5
+        },
+        {
+          "key": "room:00004",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "room:00005",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "patient:00006",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00007",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00008",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "test:00000",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00001",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00002",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00004",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00005",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00006",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00007",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00008",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00009",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00010",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00011",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "ward:00004",
+          "handler": "ward",
+          "level": 6
+        },
+        {
+          "key": "room:00006",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "room:00007",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "patient:00012",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00013",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00014",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00015",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00016",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "test:00012",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00013",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00014",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00015",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00016",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "ward:00005",
+          "handler": "ward",
+          "level": 7
+        },
+        {
+          "key": "room:00008",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "room:00009",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "patient:00018",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00019",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00020",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00021",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00022",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00023",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "test:00024",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00025",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00026",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00027",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00028",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00029",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00030",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00032",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00033",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "ward:00006",
+          "handler": "ward",
+          "level": 8
+        },
+        {
+          "key": "room:00010",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "room:00011",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "patient:00024",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00025",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00026",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00027",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00028",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00029",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "test:00036",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00037",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00038",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00039",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00040",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00041",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00042",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00043",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00044",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00046",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00047",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "ward:00007",
+          "handler": "ward",
+          "level": 9
+        },
+        {
+          "key": "room:00012",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "room:00013",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "patient:00030",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00032",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00033",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00034",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00035",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "test:00048",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00049",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00050",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00051",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00052",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00053",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00054",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00055",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00056",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00057",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00058",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "ward:00008",
+          "handler": "ward",
+          "level": 10
+        },
+        {
+          "key": "room:00014",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "room:00015",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "patient:00036",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00037",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00039",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00040",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00041",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "test:00060",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00061",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00064",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00065",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00066",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00067",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00068",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00069",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00070",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00071",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "ward:00009",
+          "handler": "ward",
+          "level": 11
+        },
+        {
+          "key": "room:00016",
+          "handler": "room",
+          "level": 11
+        },
+        {
+          "key": "patient:00042",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00043",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00044",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00045",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00046",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00047",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "test:00072",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00074",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00075",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00078",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00079",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00080",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00081",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00082",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00083",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "ward:00010",
+          "handler": "ward",
+          "level": 12
+        },
+        {
+          "key": "room:00018",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "room:00019",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "patient:00048",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00049",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00050",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "test:00084",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00085",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00086",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00088",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00089",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00090",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00091",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00092",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00093",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00094",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00095",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "ward:00011",
+          "handler": "ward",
+          "level": 13
+        },
+        {
+          "key": "room:00020",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "room:00021",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "patient:00054",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00055",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00056",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00057",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00058",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "test:00096",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00097",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00098",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00099",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00100",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "ward:00012",
+          "handler": "ward",
+          "level": 14
+        },
+        {
+          "key": "room:00022",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "room:00023",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "patient:00060",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00061",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00062",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00063",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00064",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00065",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "test:00108",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00109",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00110",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00111",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00112",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00113",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00114",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00116",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00117",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "ward:00013",
+          "handler": "ward",
+          "level": 15
+        },
+        {
+          "key": "room:00024",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "room:00025",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "patient:00066",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00067",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00068",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00069",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00070",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00071",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "test:00120",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00121",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00122",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00123",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00124",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00125",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00126",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00127",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00128",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00130",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00131",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "ward:00014",
+          "handler": "ward",
+          "level": 16
+        },
+        {
+          "key": "room:00026",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "room:00027",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "patient:00072",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00074",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00075",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00076",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00077",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "test:00132",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00133",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00134",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00135",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00136",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00137",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00138",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00139",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00140",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00141",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00142",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "ward:00015",
+          "handler": "ward",
+          "level": 17
+        },
+        {
+          "key": "room:00028",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "room:00029",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "patient:00078",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00079",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00081",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00082",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00083",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "test:00144",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00145",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00148",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00149",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00150",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00151",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00152",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00153",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00154",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00155",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "room:00030",
+          "handler": "room",
+          "level": 18
+        },
+        {
+          "key": "patient:00084",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00085",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00086",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00087",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00088",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00089",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "test:00156",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00158",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00159",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00162",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00163",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00164",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00165",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00166",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00167",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "patient:00090",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00091",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00092",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "test:00168",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00169",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00170",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00172",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00173",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00174",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00175",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00176",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00177",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00178",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00179",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00180",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00181",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00182",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00183",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00184",
+          "handler": "test",
+          "level": 20
+        }
+      ],
+      "visited": 275,
+      "max_depth": 20,
+      "metrics": {
+        "clinic_capacity": 30,
+        "ward_beds": 815,
+        "room_capacity": 1347,
+        "patient_acuity": 3870,
+        "test_readings": 7401,
+        "high_tests": 132
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "clinical_rounds-threshold-25",
+      "walker": "CareCensus",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "clinic:00000",
+          "handler": "clinic",
+          "level": 1
+        },
+        {
+          "key": "ward:00000",
+          "handler": "ward",
+          "level": 2
+        },
+        {
+          "key": "ward:00001",
+          "handler": "ward",
+          "level": 3
+        },
+        {
+          "key": "room:00000",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "room:00001",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "ward:00002",
+          "handler": "ward",
+          "level": 4
+        },
+        {
+          "key": "room:00002",
+          "handler": "room",
+          "level": 4
+        },
+        {
+          "key": "patient:00000",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00001",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00002",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00003",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00004",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00005",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "ward:00003",
+          "handler": "ward",
+          "level": 5
+        },
+        {
+          "key": "room:00004",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "room:00005",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "patient:00006",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00007",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00008",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "test:00000",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00001",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00002",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00004",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00005",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00006",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00007",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00008",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00009",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00010",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00011",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "ward:00004",
+          "handler": "ward",
+          "level": 6
+        },
+        {
+          "key": "room:00006",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "room:00007",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "patient:00012",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00013",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00014",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00015",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00016",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "test:00012",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00013",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00014",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00015",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00016",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "ward:00005",
+          "handler": "ward",
+          "level": 7
+        },
+        {
+          "key": "room:00008",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "room:00009",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "patient:00018",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00019",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00020",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00021",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00022",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00023",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "test:00024",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00025",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00026",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00027",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00028",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00029",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00030",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00032",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00033",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "ward:00006",
+          "handler": "ward",
+          "level": 8
+        },
+        {
+          "key": "room:00010",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "room:00011",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "patient:00024",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00025",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00026",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00027",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00028",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00029",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "test:00036",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00037",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00038",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00039",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00040",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00041",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00042",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00043",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00044",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00046",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00047",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "ward:00007",
+          "handler": "ward",
+          "level": 9
+        },
+        {
+          "key": "room:00012",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "room:00013",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "patient:00030",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00032",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00033",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00034",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00035",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "test:00048",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00049",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00050",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00051",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00052",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00053",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00054",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00055",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00056",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00057",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00058",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "ward:00008",
+          "handler": "ward",
+          "level": 10
+        },
+        {
+          "key": "room:00014",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "room:00015",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "patient:00036",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00037",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00039",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00040",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00041",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "test:00060",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00061",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00064",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00065",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00066",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00067",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00068",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00069",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00070",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00071",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "ward:00009",
+          "handler": "ward",
+          "level": 11
+        },
+        {
+          "key": "room:00016",
+          "handler": "room",
+          "level": 11
+        },
+        {
+          "key": "patient:00042",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00043",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00044",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00045",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00046",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00047",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "test:00072",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00074",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00075",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00078",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00079",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00080",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00081",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00082",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00083",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "ward:00010",
+          "handler": "ward",
+          "level": 12
+        },
+        {
+          "key": "room:00018",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "room:00019",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "patient:00048",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00049",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00050",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "test:00084",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00085",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00086",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00088",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00089",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00090",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00091",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00092",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00093",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00094",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00095",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "ward:00011",
+          "handler": "ward",
+          "level": 13
+        },
+        {
+          "key": "room:00020",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "room:00021",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "patient:00054",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00055",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00056",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00057",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00058",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "test:00096",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00097",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00098",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00099",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00100",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "ward:00012",
+          "handler": "ward",
+          "level": 14
+        },
+        {
+          "key": "room:00022",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "room:00023",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "patient:00060",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00061",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00062",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00063",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00064",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00065",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "test:00108",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00109",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00110",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00111",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00112",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00113",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00114",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00116",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00117",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "ward:00013",
+          "handler": "ward",
+          "level": 15
+        },
+        {
+          "key": "room:00024",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "room:00025",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "patient:00066",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00067",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00068",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00069",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00070",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00071",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "test:00120",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00121",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00122",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00123",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00124",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00125",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00126",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00127",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00128",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00130",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00131",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "ward:00014",
+          "handler": "ward",
+          "level": 16
+        },
+        {
+          "key": "room:00026",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "room:00027",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "patient:00072",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00074",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00075",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00076",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00077",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "test:00132",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00133",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00134",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00135",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00136",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00137",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00138",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00139",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00140",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00141",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00142",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "ward:00015",
+          "handler": "ward",
+          "level": 17
+        },
+        {
+          "key": "room:00028",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "room:00029",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "patient:00078",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00079",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00081",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00082",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00083",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "test:00144",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00145",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00148",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00149",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00150",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00151",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00152",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00153",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00154",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00155",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "room:00030",
+          "handler": "room",
+          "level": 18
+        },
+        {
+          "key": "patient:00084",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00085",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00086",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00087",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00088",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00089",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "test:00156",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00158",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00159",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00162",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00163",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00164",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00165",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00166",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00167",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "patient:00090",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00091",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00092",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "test:00168",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00169",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00170",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00172",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00173",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00174",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00175",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00176",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00177",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00178",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00179",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00180",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00181",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00182",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00183",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00184",
+          "handler": "test",
+          "level": 20
+        }
+      ],
+      "visited": 275,
+      "max_depth": 20,
+      "metrics": {
+        "clinic_capacity": 30,
+        "ward_beds": 815,
+        "room_capacity": 1347,
+        "patient_acuity": 3870,
+        "test_readings": 7401,
+        "high_tests": 112
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "clinical_rounds-threshold-50",
+      "walker": "CareCensus",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "clinic:00000",
+          "handler": "clinic",
+          "level": 1
+        },
+        {
+          "key": "ward:00000",
+          "handler": "ward",
+          "level": 2
+        },
+        {
+          "key": "ward:00001",
+          "handler": "ward",
+          "level": 3
+        },
+        {
+          "key": "room:00000",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "room:00001",
+          "handler": "room",
+          "level": 3
+        },
+        {
+          "key": "ward:00002",
+          "handler": "ward",
+          "level": 4
+        },
+        {
+          "key": "room:00002",
+          "handler": "room",
+          "level": 4
+        },
+        {
+          "key": "patient:00000",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00001",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00002",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00003",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00004",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "patient:00005",
+          "handler": "patient",
+          "level": 4
+        },
+        {
+          "key": "ward:00003",
+          "handler": "ward",
+          "level": 5
+        },
+        {
+          "key": "room:00004",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "room:00005",
+          "handler": "room",
+          "level": 5
+        },
+        {
+          "key": "patient:00006",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00007",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "patient:00008",
+          "handler": "patient",
+          "level": 5
+        },
+        {
+          "key": "test:00000",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00001",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00002",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00004",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00005",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00006",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00007",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00008",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00009",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00010",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "test:00011",
+          "handler": "test",
+          "level": 5
+        },
+        {
+          "key": "ward:00004",
+          "handler": "ward",
+          "level": 6
+        },
+        {
+          "key": "room:00006",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "room:00007",
+          "handler": "room",
+          "level": 6
+        },
+        {
+          "key": "patient:00012",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00013",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00014",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00015",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "patient:00016",
+          "handler": "patient",
+          "level": 6
+        },
+        {
+          "key": "test:00012",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00013",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00014",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00015",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "test:00016",
+          "handler": "test",
+          "level": 6
+        },
+        {
+          "key": "ward:00005",
+          "handler": "ward",
+          "level": 7
+        },
+        {
+          "key": "room:00008",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "room:00009",
+          "handler": "room",
+          "level": 7
+        },
+        {
+          "key": "patient:00018",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00019",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00020",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00021",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00022",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "patient:00023",
+          "handler": "patient",
+          "level": 7
+        },
+        {
+          "key": "test:00024",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00025",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00026",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00027",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00028",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00029",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00030",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00032",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "test:00033",
+          "handler": "test",
+          "level": 7
+        },
+        {
+          "key": "ward:00006",
+          "handler": "ward",
+          "level": 8
+        },
+        {
+          "key": "room:00010",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "room:00011",
+          "handler": "room",
+          "level": 8
+        },
+        {
+          "key": "patient:00024",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00025",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00026",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00027",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00028",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "patient:00029",
+          "handler": "patient",
+          "level": 8
+        },
+        {
+          "key": "test:00036",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00037",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00038",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00039",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00040",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00041",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00042",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00043",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00044",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00046",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "test:00047",
+          "handler": "test",
+          "level": 8
+        },
+        {
+          "key": "ward:00007",
+          "handler": "ward",
+          "level": 9
+        },
+        {
+          "key": "room:00012",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "room:00013",
+          "handler": "room",
+          "level": 9
+        },
+        {
+          "key": "patient:00030",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00032",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00033",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00034",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "patient:00035",
+          "handler": "patient",
+          "level": 9
+        },
+        {
+          "key": "test:00048",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00049",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00050",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00051",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00052",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00053",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00054",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00055",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00056",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00057",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "test:00058",
+          "handler": "test",
+          "level": 9
+        },
+        {
+          "key": "ward:00008",
+          "handler": "ward",
+          "level": 10
+        },
+        {
+          "key": "room:00014",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "room:00015",
+          "handler": "room",
+          "level": 10
+        },
+        {
+          "key": "patient:00036",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00037",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00039",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00040",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "patient:00041",
+          "handler": "patient",
+          "level": 10
+        },
+        {
+          "key": "test:00060",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00061",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00064",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00065",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00066",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00067",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00068",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00069",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00070",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "test:00071",
+          "handler": "test",
+          "level": 10
+        },
+        {
+          "key": "ward:00009",
+          "handler": "ward",
+          "level": 11
+        },
+        {
+          "key": "room:00016",
+          "handler": "room",
+          "level": 11
+        },
+        {
+          "key": "patient:00042",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00043",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00044",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00045",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00046",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "patient:00047",
+          "handler": "patient",
+          "level": 11
+        },
+        {
+          "key": "test:00072",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00074",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00075",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00078",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00079",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00080",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00081",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00082",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "test:00083",
+          "handler": "test",
+          "level": 11
+        },
+        {
+          "key": "ward:00010",
+          "handler": "ward",
+          "level": 12
+        },
+        {
+          "key": "room:00018",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "room:00019",
+          "handler": "room",
+          "level": 12
+        },
+        {
+          "key": "patient:00048",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00049",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "patient:00050",
+          "handler": "patient",
+          "level": 12
+        },
+        {
+          "key": "test:00084",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00085",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00086",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00088",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00089",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00090",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00091",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00092",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00093",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00094",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "test:00095",
+          "handler": "test",
+          "level": 12
+        },
+        {
+          "key": "ward:00011",
+          "handler": "ward",
+          "level": 13
+        },
+        {
+          "key": "room:00020",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "room:00021",
+          "handler": "room",
+          "level": 13
+        },
+        {
+          "key": "patient:00054",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00055",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00056",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00057",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "patient:00058",
+          "handler": "patient",
+          "level": 13
+        },
+        {
+          "key": "test:00096",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00097",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00098",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00099",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "test:00100",
+          "handler": "test",
+          "level": 13
+        },
+        {
+          "key": "ward:00012",
+          "handler": "ward",
+          "level": 14
+        },
+        {
+          "key": "room:00022",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "room:00023",
+          "handler": "room",
+          "level": 14
+        },
+        {
+          "key": "patient:00060",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00061",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00062",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00063",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00064",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "patient:00065",
+          "handler": "patient",
+          "level": 14
+        },
+        {
+          "key": "test:00108",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00109",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00110",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00111",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00112",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00113",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00114",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00116",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "test:00117",
+          "handler": "test",
+          "level": 14
+        },
+        {
+          "key": "ward:00013",
+          "handler": "ward",
+          "level": 15
+        },
+        {
+          "key": "room:00024",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "room:00025",
+          "handler": "room",
+          "level": 15
+        },
+        {
+          "key": "patient:00066",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00067",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00068",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00069",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00070",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "patient:00071",
+          "handler": "patient",
+          "level": 15
+        },
+        {
+          "key": "test:00120",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00121",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00122",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00123",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00124",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00125",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00126",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00127",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00128",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00130",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "test:00131",
+          "handler": "test",
+          "level": 15
+        },
+        {
+          "key": "ward:00014",
+          "handler": "ward",
+          "level": 16
+        },
+        {
+          "key": "room:00026",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "room:00027",
+          "handler": "room",
+          "level": 16
+        },
+        {
+          "key": "patient:00072",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00074",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00075",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00076",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "patient:00077",
+          "handler": "patient",
+          "level": 16
+        },
+        {
+          "key": "test:00132",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00133",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00134",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00135",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00136",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00137",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00138",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00139",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00140",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00141",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "test:00142",
+          "handler": "test",
+          "level": 16
+        },
+        {
+          "key": "ward:00015",
+          "handler": "ward",
+          "level": 17
+        },
+        {
+          "key": "room:00028",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "room:00029",
+          "handler": "room",
+          "level": 17
+        },
+        {
+          "key": "patient:00078",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00079",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00081",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00082",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "patient:00083",
+          "handler": "patient",
+          "level": 17
+        },
+        {
+          "key": "test:00144",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00145",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00148",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00149",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00150",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00151",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00152",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00153",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00154",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "test:00155",
+          "handler": "test",
+          "level": 17
+        },
+        {
+          "key": "room:00030",
+          "handler": "room",
+          "level": 18
+        },
+        {
+          "key": "patient:00084",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00085",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00086",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00087",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00088",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "patient:00089",
+          "handler": "patient",
+          "level": 18
+        },
+        {
+          "key": "test:00156",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00158",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00159",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00162",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00163",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00164",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00165",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00166",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "test:00167",
+          "handler": "test",
+          "level": 18
+        },
+        {
+          "key": "patient:00090",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00091",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "patient:00092",
+          "handler": "patient",
+          "level": 19
+        },
+        {
+          "key": "test:00168",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00169",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00170",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00172",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00173",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00174",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00175",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00176",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00177",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00178",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00179",
+          "handler": "test",
+          "level": 19
+        },
+        {
+          "key": "test:00180",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00181",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00182",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00183",
+          "handler": "test",
+          "level": 20
+        },
+        {
+          "key": "test:00184",
+          "handler": "test",
+          "level": 20
+        }
+      ],
+      "visited": 275,
+      "max_depth": 20,
+      "metrics": {
+        "clinic_capacity": 30,
+        "ward_beds": 815,
+        "room_capacity": 1347,
+        "patient_acuity": 3870,
+        "test_readings": 7401,
+        "high_tests": 76
+      }
+    }
+  }
+]

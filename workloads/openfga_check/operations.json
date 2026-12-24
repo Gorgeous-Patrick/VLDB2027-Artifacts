@@ -1,0 +1,42 @@
+[
+  {
+    "op_id": "direct",
+    "walker": "PermissionCheck",
+    "target_key": "obj:0",
+    "body": {
+      "user": "alice",
+      "now": 100,
+      "max_depth": 32
+    }
+  },
+  {
+    "op_id": "deep",
+    "walker": "PermissionCheck",
+    "target_key": "obj:0",
+    "body": {
+      "user": "bob",
+      "now": 100,
+      "max_depth": 32
+    }
+  },
+  {
+    "op_id": "deny",
+    "walker": "PermissionCheck",
+    "target_key": "obj:0",
+    "body": {
+      "user": "nobody",
+      "now": 100,
+      "max_depth": 32
+    }
+  },
+  {
+    "op_id": "expired",
+    "walker": "PermissionCheck",
+    "target_key": "obj:0",
+    "body": {
+      "user": "expired",
+      "now": 100,
+      "max_depth": 32
+    }
+  }
+]

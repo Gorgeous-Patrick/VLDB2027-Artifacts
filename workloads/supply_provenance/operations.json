@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "supply_provenance-threshold-10",
+    "walker": "RecallTrace",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "supply_provenance-threshold-25",
+    "walker": "RecallTrace",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "supply_provenance-threshold-50",
+    "walker": "RecallTrace",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

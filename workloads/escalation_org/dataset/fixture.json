@@ -1,0 +1,3376 @@
+{
+  "app": "escalation_org",
+  "scale": "larger",
+  "seed": 42,
+  "nodes": [
+    {
+      "id": "team:00000",
+      "type": "Team",
+      "fields": {
+        "key": "team:00000",
+        "level": 1,
+        "allocation": 30,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00000",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00000",
+        "level": 2,
+        "salary": 47,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00001",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00001",
+        "level": 2,
+        "salary": 64,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00002",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00002",
+        "level": 2,
+        "salary": 81,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00001",
+      "type": "Team",
+      "fields": {
+        "key": "team:00001",
+        "level": 2,
+        "allocation": 1,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00003",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00003",
+        "level": 3,
+        "salary": 18,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00002",
+      "type": "Team",
+      "fields": {
+        "key": "team:00002",
+        "level": 2,
+        "allocation": 35,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00004",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00004",
+        "level": 3,
+        "salary": 52,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00005",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00005",
+        "level": 3,
+        "salary": 69,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00006",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00006",
+        "level": 3,
+        "salary": 86,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00003",
+      "type": "Team",
+      "fields": {
+        "key": "team:00003",
+        "level": 3,
+        "allocation": 6,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00007",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00007",
+        "level": 4,
+        "salary": 23,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00008",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00008",
+        "level": 4,
+        "salary": 40,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00009",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00009",
+        "level": 4,
+        "salary": 57,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00004",
+      "type": "Team",
+      "fields": {
+        "key": "team:00004",
+        "level": 4,
+        "allocation": 74,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00010",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00010",
+        "level": 5,
+        "salary": 91,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00011",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00011",
+        "level": 5,
+        "salary": 11,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00012",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00012",
+        "level": 5,
+        "salary": 28,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00005",
+      "type": "Team",
+      "fields": {
+        "key": "team:00005",
+        "level": 5,
+        "allocation": 45,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00013",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00013",
+        "level": 6,
+        "salary": 62,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00006",
+      "type": "Team",
+      "fields": {
+        "key": "team:00006",
+        "level": 5,
+        "allocation": 79,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00014",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00014",
+        "level": 6,
+        "salary": 96,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00015",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00015",
+        "level": 6,
+        "salary": 16,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00016",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00016",
+        "level": 6,
+        "salary": 33,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00007",
+      "type": "Team",
+      "fields": {
+        "key": "team:00007",
+        "level": 6,
+        "allocation": 50,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00017",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00017",
+        "level": 7,
+        "salary": 67,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00018",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00018",
+        "level": 7,
+        "salary": 84,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00019",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00019",
+        "level": 7,
+        "salary": 4,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00008",
+      "type": "Team",
+      "fields": {
+        "key": "team:00008",
+        "level": 7,
+        "allocation": 21,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00020",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00020",
+        "level": 8,
+        "salary": 38,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00021",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00021",
+        "level": 8,
+        "salary": 55,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00022",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00022",
+        "level": 8,
+        "salary": 72,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00009",
+      "type": "Team",
+      "fields": {
+        "key": "team:00009",
+        "level": 8,
+        "allocation": 89,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00023",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00023",
+        "level": 9,
+        "salary": 9,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00010",
+      "type": "Team",
+      "fields": {
+        "key": "team:00010",
+        "level": 8,
+        "allocation": 26,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00024",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00024",
+        "level": 9,
+        "salary": 43,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00025",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00025",
+        "level": 9,
+        "salary": 60,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00026",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00026",
+        "level": 9,
+        "salary": 77,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00011",
+      "type": "Team",
+      "fields": {
+        "key": "team:00011",
+        "level": 9,
+        "allocation": 94,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00027",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00027",
+        "level": 10,
+        "salary": 14,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00028",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00028",
+        "level": 10,
+        "salary": 31,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00029",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00029",
+        "level": 10,
+        "salary": 48,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00012",
+      "type": "Team",
+      "fields": {
+        "key": "team:00012",
+        "level": 10,
+        "allocation": 65,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00030",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00030",
+        "level": 11,
+        "salary": 82,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00031",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00031",
+        "level": 11,
+        "salary": 2,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00032",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00032",
+        "level": 11,
+        "salary": 19,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00013",
+      "type": "Team",
+      "fields": {
+        "key": "team:00013",
+        "level": 11,
+        "allocation": 36,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00033",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00033",
+        "level": 12,
+        "salary": 53,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00014",
+      "type": "Team",
+      "fields": {
+        "key": "team:00014",
+        "level": 11,
+        "allocation": 70,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00034",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00034",
+        "level": 12,
+        "salary": 87,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00035",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00035",
+        "level": 12,
+        "salary": 7,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00036",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00036",
+        "level": 12,
+        "salary": 24,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00015",
+      "type": "Team",
+      "fields": {
+        "key": "team:00015",
+        "level": 12,
+        "allocation": 41,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00037",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00037",
+        "level": 13,
+        "salary": 58,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00038",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00038",
+        "level": 13,
+        "salary": 75,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00039",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00039",
+        "level": 13,
+        "salary": 92,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00016",
+      "type": "Team",
+      "fields": {
+        "key": "team:00016",
+        "level": 13,
+        "allocation": 12,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00040",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00040",
+        "level": 14,
+        "salary": 29,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00041",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00041",
+        "level": 14,
+        "salary": 46,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00042",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00042",
+        "level": 14,
+        "salary": 63,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00017",
+      "type": "Team",
+      "fields": {
+        "key": "team:00017",
+        "level": 14,
+        "allocation": 80,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00043",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00043",
+        "level": 15,
+        "salary": 97,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00018",
+      "type": "Team",
+      "fields": {
+        "key": "team:00018",
+        "level": 14,
+        "allocation": 17,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00044",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00044",
+        "level": 15,
+        "salary": 34,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00045",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00045",
+        "level": 15,
+        "salary": 51,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00046",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00046",
+        "level": 15,
+        "salary": 68,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00019",
+      "type": "Team",
+      "fields": {
+        "key": "team:00019",
+        "level": 15,
+        "allocation": 85,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00047",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00047",
+        "level": 16,
+        "salary": 5,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00048",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00048",
+        "level": 16,
+        "salary": 22,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00049",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00049",
+        "level": 16,
+        "salary": 39,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00020",
+      "type": "Team",
+      "fields": {
+        "key": "team:00020",
+        "level": 16,
+        "allocation": 56,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00050",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00050",
+        "level": 17,
+        "salary": 73,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00051",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00051",
+        "level": 17,
+        "salary": 90,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00052",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00052",
+        "level": 17,
+        "salary": 10,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00021",
+      "type": "Team",
+      "fields": {
+        "key": "team:00021",
+        "level": 17,
+        "allocation": 27,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00053",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00053",
+        "level": 18,
+        "salary": 44,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00022",
+      "type": "Team",
+      "fields": {
+        "key": "team:00022",
+        "level": 17,
+        "allocation": 61,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00054",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00054",
+        "level": 18,
+        "salary": 78,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00055",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00055",
+        "level": 18,
+        "salary": 95,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00056",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00056",
+        "level": 18,
+        "salary": 15,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00023",
+      "type": "Team",
+      "fields": {
+        "key": "team:00023",
+        "level": 18,
+        "allocation": 32,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00057",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00057",
+        "level": 19,
+        "salary": 49,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00058",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00058",
+        "level": 19,
+        "salary": 66,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00059",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00059",
+        "level": 19,
+        "salary": 83,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00024",
+      "type": "Team",
+      "fields": {
+        "key": "team:00024",
+        "level": 19,
+        "allocation": 3,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00060",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00060",
+        "level": 20,
+        "salary": 20,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00061",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00061",
+        "level": 20,
+        "salary": 37,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00062",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00062",
+        "level": 20,
+        "salary": 54,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00025",
+      "type": "Team",
+      "fields": {
+        "key": "team:00025",
+        "level": 20,
+        "allocation": 71,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00063",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00063",
+        "level": 21,
+        "salary": 88,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00026",
+      "type": "Team",
+      "fields": {
+        "key": "team:00026",
+        "level": 20,
+        "allocation": 8,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00064",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00064",
+        "level": 21,
+        "salary": 25,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00065",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00065",
+        "level": 21,
+        "salary": 42,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00066",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00066",
+        "level": 21,
+        "salary": 59,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00027",
+      "type": "Team",
+      "fields": {
+        "key": "team:00027",
+        "level": 21,
+        "allocation": 76,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00067",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00067",
+        "level": 22,
+        "salary": 93,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00068",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00068",
+        "level": 22,
+        "salary": 13,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00069",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00069",
+        "level": 22,
+        "salary": 30,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00028",
+      "type": "Team",
+      "fields": {
+        "key": "team:00028",
+        "level": 22,
+        "allocation": 47,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00070",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00070",
+        "level": 23,
+        "salary": 64,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00071",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00071",
+        "level": 23,
+        "salary": 81,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00072",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00072",
+        "level": 23,
+        "salary": 1,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00029",
+      "type": "Team",
+      "fields": {
+        "key": "team:00029",
+        "level": 23,
+        "allocation": 18,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00073",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00073",
+        "level": 24,
+        "salary": 35,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00030",
+      "type": "Team",
+      "fields": {
+        "key": "team:00030",
+        "level": 23,
+        "allocation": 52,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00074",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00074",
+        "level": 24,
+        "salary": 69,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00075",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00075",
+        "level": 24,
+        "salary": 86,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00076",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00076",
+        "level": 24,
+        "salary": 6,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00031",
+      "type": "Team",
+      "fields": {
+        "key": "team:00031",
+        "level": 24,
+        "allocation": 23,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00077",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00077",
+        "level": 25,
+        "salary": 40,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00078",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00078",
+        "level": 25,
+        "salary": 57,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00079",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00079",
+        "level": 25,
+        "salary": 74,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00032",
+      "type": "Team",
+      "fields": {
+        "key": "team:00032",
+        "level": 25,
+        "allocation": 91,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00080",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00080",
+        "level": 26,
+        "salary": 11,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00081",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00081",
+        "level": 26,
+        "salary": 28,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00082",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00082",
+        "level": 26,
+        "salary": 45,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00033",
+      "type": "Team",
+      "fields": {
+        "key": "team:00033",
+        "level": 26,
+        "allocation": 62,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00083",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00083",
+        "level": 27,
+        "salary": 79,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00034",
+      "type": "Team",
+      "fields": {
+        "key": "team:00034",
+        "level": 26,
+        "allocation": 96,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00084",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00084",
+        "level": 27,
+        "salary": 16,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00085",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00085",
+        "level": 27,
+        "salary": 33,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00086",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00086",
+        "level": 27,
+        "salary": 50,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00035",
+      "type": "Team",
+      "fields": {
+        "key": "team:00035",
+        "level": 27,
+        "allocation": 67,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00087",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00087",
+        "level": 28,
+        "salary": 84,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00088",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00088",
+        "level": 28,
+        "salary": 4,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00089",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00089",
+        "level": 28,
+        "salary": 21,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00036",
+      "type": "Team",
+      "fields": {
+        "key": "team:00036",
+        "level": 28,
+        "allocation": 38,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00090",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00090",
+        "level": 29,
+        "salary": 55,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00091",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00091",
+        "level": 29,
+        "salary": 72,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00092",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00092",
+        "level": 29,
+        "salary": 89,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00037",
+      "type": "Team",
+      "fields": {
+        "key": "team:00037",
+        "level": 29,
+        "allocation": 9,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00093",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00093",
+        "level": 30,
+        "salary": 26,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00038",
+      "type": "Team",
+      "fields": {
+        "key": "team:00038",
+        "level": 29,
+        "allocation": 43,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00094",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00094",
+        "level": 30,
+        "salary": 60,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00095",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00095",
+        "level": 30,
+        "salary": 77,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00096",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00096",
+        "level": 30,
+        "salary": 94,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00039",
+      "type": "Team",
+      "fields": {
+        "key": "team:00039",
+        "level": 30,
+        "allocation": 14,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00097",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00097",
+        "level": 31,
+        "salary": 31,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00098",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00098",
+        "level": 31,
+        "salary": 48,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00099",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00099",
+        "level": 31,
+        "salary": 65,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00040",
+      "type": "Team",
+      "fields": {
+        "key": "team:00040",
+        "level": 31,
+        "allocation": 82,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00100",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00100",
+        "level": 32,
+        "salary": 2,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00101",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00101",
+        "level": 32,
+        "salary": 19,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00102",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00102",
+        "level": 32,
+        "salary": 36,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00041",
+      "type": "Team",
+      "fields": {
+        "key": "team:00041",
+        "level": 32,
+        "allocation": 53,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00103",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00103",
+        "level": 33,
+        "salary": 70,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00042",
+      "type": "Team",
+      "fields": {
+        "key": "team:00042",
+        "level": 32,
+        "allocation": 87,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00104",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00104",
+        "level": 33,
+        "salary": 7,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00105",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00105",
+        "level": 33,
+        "salary": 24,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00106",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00106",
+        "level": 33,
+        "salary": 41,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00043",
+      "type": "Team",
+      "fields": {
+        "key": "team:00043",
+        "level": 33,
+        "allocation": 58,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00107",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00107",
+        "level": 34,
+        "salary": 75,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00108",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00108",
+        "level": 34,
+        "salary": 92,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00109",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00109",
+        "level": 34,
+        "salary": 12,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00044",
+      "type": "Team",
+      "fields": {
+        "key": "team:00044",
+        "level": 34,
+        "allocation": 29,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00110",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00110",
+        "level": 35,
+        "salary": 46,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00111",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00111",
+        "level": 35,
+        "salary": 63,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00112",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00112",
+        "level": 35,
+        "salary": 80,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00045",
+      "type": "Team",
+      "fields": {
+        "key": "team:00045",
+        "level": 35,
+        "allocation": 97,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00113",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00113",
+        "level": 36,
+        "salary": 17,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00046",
+      "type": "Team",
+      "fields": {
+        "key": "team:00046",
+        "level": 35,
+        "allocation": 34,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00114",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00114",
+        "level": 36,
+        "salary": 51,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00115",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00115",
+        "level": 36,
+        "salary": 68,
+        "employed": false
+      }
+    },
+    {
+      "id": "staff:00116",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00116",
+        "level": 36,
+        "salary": 85,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00047",
+      "type": "Team",
+      "fields": {
+        "key": "team:00047",
+        "level": 36,
+        "allocation": 5,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00117",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00117",
+        "level": 37,
+        "salary": 22,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00118",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00118",
+        "level": 37,
+        "salary": 39,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00119",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00119",
+        "level": 37,
+        "salary": 56,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00048",
+      "type": "Team",
+      "fields": {
+        "key": "team:00048",
+        "level": 37,
+        "allocation": 73,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00120",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00120",
+        "level": 38,
+        "salary": 90,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00121",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00121",
+        "level": 38,
+        "salary": 10,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00122",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00122",
+        "level": 38,
+        "salary": 27,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00049",
+      "type": "Team",
+      "fields": {
+        "key": "team:00049",
+        "level": 38,
+        "allocation": 44,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00123",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00123",
+        "level": 39,
+        "salary": 61,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00050",
+      "type": "Team",
+      "fields": {
+        "key": "team:00050",
+        "level": 38,
+        "allocation": 78,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00124",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00124",
+        "level": 39,
+        "salary": 95,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00125",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00125",
+        "level": 39,
+        "salary": 15,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00126",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00126",
+        "level": 39,
+        "salary": 32,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00051",
+      "type": "Team",
+      "fields": {
+        "key": "team:00051",
+        "level": 39,
+        "allocation": 49,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00127",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00127",
+        "level": 40,
+        "salary": 66,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00128",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00128",
+        "level": 40,
+        "salary": 83,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00129",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00129",
+        "level": 40,
+        "salary": 3,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00052",
+      "type": "Team",
+      "fields": {
+        "key": "team:00052",
+        "level": 40,
+        "allocation": 20,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00130",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00130",
+        "level": 41,
+        "salary": 37,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00131",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00131",
+        "level": 41,
+        "salary": 54,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00132",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00132",
+        "level": 41,
+        "salary": 71,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00053",
+      "type": "Team",
+      "fields": {
+        "key": "team:00053",
+        "level": 41,
+        "allocation": 88,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00133",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00133",
+        "level": 42,
+        "salary": 8,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00054",
+      "type": "Team",
+      "fields": {
+        "key": "team:00054",
+        "level": 41,
+        "allocation": 25,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00134",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00134",
+        "level": 42,
+        "salary": 42,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00135",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00135",
+        "level": 42,
+        "salary": 59,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00136",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00136",
+        "level": 42,
+        "salary": 76,
+        "employed": false
+      }
+    },
+    {
+      "id": "team:00055",
+      "type": "Team",
+      "fields": {
+        "key": "team:00055",
+        "level": 42,
+        "allocation": 93,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00137",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00137",
+        "level": 43,
+        "salary": 13,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00138",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00138",
+        "level": 43,
+        "salary": 30,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00139",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00139",
+        "level": 43,
+        "salary": 47,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00056",
+      "type": "Team",
+      "fields": {
+        "key": "team:00056",
+        "level": 43,
+        "allocation": 64,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00140",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00140",
+        "level": 44,
+        "salary": 81,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00141",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00141",
+        "level": 44,
+        "salary": 1,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00142",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00142",
+        "level": 44,
+        "salary": 18,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00057",
+      "type": "Team",
+      "fields": {
+        "key": "team:00057",
+        "level": 44,
+        "allocation": 35,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00143",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00143",
+        "level": 45,
+        "salary": 52,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00058",
+      "type": "Team",
+      "fields": {
+        "key": "team:00058",
+        "level": 44,
+        "allocation": 69,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00144",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00144",
+        "level": 45,
+        "salary": 86,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00145",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00145",
+        "level": 45,
+        "salary": 6,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00146",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00146",
+        "level": 45,
+        "salary": 23,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00059",
+      "type": "Team",
+      "fields": {
+        "key": "team:00059",
+        "level": 45,
+        "allocation": 40,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00147",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00147",
+        "level": 46,
+        "salary": 57,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00148",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00148",
+        "level": 46,
+        "salary": 74,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00149",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00149",
+        "level": 46,
+        "salary": 91,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00060",
+      "type": "Team",
+      "fields": {
+        "key": "team:00060",
+        "level": 46,
+        "allocation": 11,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00150",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00150",
+        "level": 47,
+        "salary": 28,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00151",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00151",
+        "level": 47,
+        "salary": 45,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00152",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00152",
+        "level": 47,
+        "salary": 62,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00061",
+      "type": "Team",
+      "fields": {
+        "key": "team:00061",
+        "level": 47,
+        "allocation": 79,
+        "approved": false
+      }
+    },
+    {
+      "id": "staff:00153",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00153",
+        "level": 48,
+        "salary": 96,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00062",
+      "type": "Team",
+      "fields": {
+        "key": "team:00062",
+        "level": 47,
+        "allocation": 16,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00154",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00154",
+        "level": 48,
+        "salary": 33,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00155",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00155",
+        "level": 48,
+        "salary": 50,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00156",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00156",
+        "level": 48,
+        "salary": 67,
+        "employed": true
+      }
+    },
+    {
+      "id": "team:00063",
+      "type": "Team",
+      "fields": {
+        "key": "team:00063",
+        "level": 48,
+        "allocation": 84,
+        "approved": true
+      }
+    },
+    {
+      "id": "staff:00157",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00157",
+        "level": 49,
+        "salary": 4,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00158",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00158",
+        "level": 49,
+        "salary": 21,
+        "employed": true
+      }
+    },
+    {
+      "id": "staff:00159",
+      "type": "Staff",
+      "fields": {
+        "key": "staff:00159",
+        "level": 49,
+        "salary": 38,
+        "employed": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "team:00000",
+      "target": "staff:00000",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00000",
+      "target": "staff:00001",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00000",
+      "target": "staff:00002",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00000",
+      "target": "team:00001",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00001",
+      "target": "staff:00003",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00000",
+      "target": "team:00002",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00002",
+      "target": "staff:00004",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00002",
+      "target": "staff:00005",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00002",
+      "target": "staff:00006",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00002",
+      "target": "team:00003",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00003",
+      "target": "staff:00007",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00003",
+      "target": "staff:00008",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00003",
+      "target": "staff:00009",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00003",
+      "target": "team:00004",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00004",
+      "target": "staff:00010",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00004",
+      "target": "staff:00011",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00004",
+      "target": "staff:00012",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00004",
+      "target": "team:00005",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00005",
+      "target": "staff:00013",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00004",
+      "target": "team:00006",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00006",
+      "target": "staff:00014",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00006",
+      "target": "staff:00015",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00006",
+      "target": "staff:00016",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00006",
+      "target": "team:00007",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00007",
+      "target": "staff:00017",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00007",
+      "target": "staff:00018",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00007",
+      "target": "staff:00019",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00007",
+      "target": "team:00008",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00008",
+      "target": "staff:00020",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00008",
+      "target": "staff:00021",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00008",
+      "target": "staff:00022",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00008",
+      "target": "team:00009",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00009",
+      "target": "staff:00023",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00008",
+      "target": "team:00010",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00010",
+      "target": "staff:00024",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00010",
+      "target": "staff:00025",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00010",
+      "target": "staff:00026",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00010",
+      "target": "team:00011",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00011",
+      "target": "staff:00027",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00011",
+      "target": "staff:00028",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00011",
+      "target": "staff:00029",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00011",
+      "target": "team:00012",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00012",
+      "target": "staff:00030",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00012",
+      "target": "staff:00031",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00012",
+      "target": "staff:00032",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00012",
+      "target": "team:00013",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00013",
+      "target": "staff:00033",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00012",
+      "target": "team:00014",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00014",
+      "target": "staff:00034",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00014",
+      "target": "staff:00035",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00014",
+      "target": "staff:00036",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00014",
+      "target": "team:00015",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00015",
+      "target": "staff:00037",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00015",
+      "target": "staff:00038",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00015",
+      "target": "staff:00039",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00015",
+      "target": "team:00016",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00016",
+      "target": "staff:00040",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00016",
+      "target": "staff:00041",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00016",
+      "target": "staff:00042",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00016",
+      "target": "team:00017",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00017",
+      "target": "staff:00043",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00016",
+      "target": "team:00018",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00018",
+      "target": "staff:00044",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00018",
+      "target": "staff:00045",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00018",
+      "target": "staff:00046",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00018",
+      "target": "team:00019",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00019",
+      "target": "staff:00047",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00019",
+      "target": "staff:00048",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00019",
+      "target": "staff:00049",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00019",
+      "target": "team:00020",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00020",
+      "target": "staff:00050",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00020",
+      "target": "staff:00051",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00020",
+      "target": "staff:00052",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00020",
+      "target": "team:00021",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00021",
+      "target": "staff:00053",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00020",
+      "target": "team:00022",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00022",
+      "target": "staff:00054",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00022",
+      "target": "staff:00055",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00022",
+      "target": "staff:00056",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00022",
+      "target": "team:00023",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00023",
+      "target": "staff:00057",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00023",
+      "target": "staff:00058",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00023",
+      "target": "staff:00059",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00023",
+      "target": "team:00024",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00024",
+      "target": "staff:00060",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00024",
+      "target": "staff:00061",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00024",
+      "target": "staff:00062",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00024",
+      "target": "team:00025",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00025",
+      "target": "staff:00063",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00024",
+      "target": "team:00026",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00026",
+      "target": "staff:00064",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00026",
+      "target": "staff:00065",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00026",
+      "target": "staff:00066",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00026",
+      "target": "team:00027",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00027",
+      "target": "staff:00067",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00027",
+      "target": "staff:00068",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00027",
+      "target": "staff:00069",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00027",
+      "target": "team:00028",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00028",
+      "target": "staff:00070",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00028",
+      "target": "staff:00071",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00028",
+      "target": "staff:00072",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00028",
+      "target": "team:00029",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00029",
+      "target": "staff:00073",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00028",
+      "target": "team:00030",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00030",
+      "target": "staff:00074",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00030",
+      "target": "staff:00075",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00030",
+      "target": "staff:00076",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00030",
+      "target": "team:00031",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00031",
+      "target": "staff:00077",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00031",
+      "target": "staff:00078",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00031",
+      "target": "staff:00079",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00031",
+      "target": "team:00032",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00032",
+      "target": "staff:00080",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00032",
+      "target": "staff:00081",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00032",
+      "target": "staff:00082",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00032",
+      "target": "team:00033",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00033",
+      "target": "staff:00083",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00032",
+      "target": "team:00034",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00034",
+      "target": "staff:00084",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00034",
+      "target": "staff:00085",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00034",
+      "target": "staff:00086",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00034",
+      "target": "team:00035",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00035",
+      "target": "staff:00087",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00035",
+      "target": "staff:00088",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00035",
+      "target": "staff:00089",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00035",
+      "target": "team:00036",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00036",
+      "target": "staff:00090",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00036",
+      "target": "staff:00091",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00036",
+      "target": "staff:00092",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00036",
+      "target": "team:00037",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00037",
+      "target": "staff:00093",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00036",
+      "target": "team:00038",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00038",
+      "target": "staff:00094",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00038",
+      "target": "staff:00095",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00038",
+      "target": "staff:00096",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00038",
+      "target": "team:00039",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00039",
+      "target": "staff:00097",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00039",
+      "target": "staff:00098",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00039",
+      "target": "staff:00099",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00039",
+      "target": "team:00040",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00040",
+      "target": "staff:00100",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00040",
+      "target": "staff:00101",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00040",
+      "target": "staff:00102",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00040",
+      "target": "team:00041",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00041",
+      "target": "staff:00103",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00040",
+      "target": "team:00042",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00042",
+      "target": "staff:00104",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00042",
+      "target": "staff:00105",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00042",
+      "target": "staff:00106",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00042",
+      "target": "team:00043",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00043",
+      "target": "staff:00107",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00043",
+      "target": "staff:00108",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00043",
+      "target": "staff:00109",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00043",
+      "target": "team:00044",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00044",
+      "target": "staff:00110",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00044",
+      "target": "staff:00111",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00044",
+      "target": "staff:00112",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00044",
+      "target": "team:00045",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00045",
+      "target": "staff:00113",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00044",
+      "target": "team:00046",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00046",
+      "target": "staff:00114",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00046",
+      "target": "staff:00115",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00046",
+      "target": "staff:00116",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00046",
+      "target": "team:00047",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00047",
+      "target": "staff:00117",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00047",
+      "target": "staff:00118",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00047",
+      "target": "staff:00119",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00047",
+      "target": "team:00048",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00048",
+      "target": "staff:00120",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00048",
+      "target": "staff:00121",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00048",
+      "target": "staff:00122",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00048",
+      "target": "team:00049",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00049",
+      "target": "staff:00123",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00048",
+      "target": "team:00050",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00050",
+      "target": "staff:00124",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00050",
+      "target": "staff:00125",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00050",
+      "target": "staff:00126",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00050",
+      "target": "team:00051",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00051",
+      "target": "staff:00127",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00051",
+      "target": "staff:00128",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00051",
+      "target": "staff:00129",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00051",
+      "target": "team:00052",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00052",
+      "target": "staff:00130",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00052",
+      "target": "staff:00131",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00052",
+      "target": "staff:00132",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00052",
+      "target": "team:00053",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00053",
+      "target": "staff:00133",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00052",
+      "target": "team:00054",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00054",
+      "target": "staff:00134",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00054",
+      "target": "staff:00135",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00054",
+      "target": "staff:00136",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00054",
+      "target": "team:00055",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00055",
+      "target": "staff:00137",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00055",
+      "target": "staff:00138",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00055",
+      "target": "staff:00139",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00055",
+      "target": "team:00056",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00056",
+      "target": "staff:00140",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00056",
+      "target": "staff:00141",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00056",
+      "target": "staff:00142",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00056",
+      "target": "team:00057",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00057",
+      "target": "staff:00143",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00056",
+      "target": "team:00058",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00058",
+      "target": "staff:00144",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00058",
+      "target": "staff:00145",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00058",
+      "target": "staff:00146",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00058",
+      "target": "team:00059",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00059",
+      "target": "staff:00147",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00059",
+      "target": "staff:00148",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00059",
+      "target": "staff:00149",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00059",
+      "target": "team:00060",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00060",
+      "target": "staff:00150",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00060",
+      "target": "staff:00151",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00060",
+      "target": "staff:00152",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00060",
+      "target": "team:00061",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00061",
+      "target": "staff:00153",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00060",
+      "target": "team:00062",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00062",
+      "target": "staff:00154",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00062",
+      "target": "staff:00155",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00062",
+      "target": "staff:00156",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00062",
+      "target": "team:00063",
+      "type": "Delegates"
+    },
+    {
+      "source": "team:00063",
+      "target": "staff:00157",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00063",
+      "target": "staff:00158",
+      "type": "Employs"
+    },
+    {
+      "source": "team:00063",
+      "target": "staff:00159",
+      "type": "Employs"
+    }
+  ],
+  "entry": "team:00000",
+  "metadata": {
+    "initial_nodes": 224,
+    "initial_edges": 223,
+    "parameter": 48,
+    "type_counts": {
+      "Team": 64,
+      "Staff": 160
+    },
+    "graph_kind": "directed ordered rooted tree; heterogeneous type recurrence is not an instance cycle",
+    "mutation": "Read-only business operations; fixture setup excluded"
+  }
+}

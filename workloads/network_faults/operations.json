@@ -1,0 +1,23 @@
+[
+  {
+    "op_id": "network_faults-threshold-10",
+    "walker": "FaultSurvey",
+    "body": {
+      "threshold": 10
+    }
+  },
+  {
+    "op_id": "network_faults-threshold-25",
+    "walker": "FaultSurvey",
+    "body": {
+      "threshold": 25
+    }
+  },
+  {
+    "op_id": "network_faults-threshold-50",
+    "walker": "FaultSurvey",
+    "body": {
+      "threshold": 50
+    }
+  }
+]

@@ -1,0 +1,2762 @@
+[
+  {
+    "operation": {
+      "op_id": "escalation_org-threshold-10",
+      "walker": "BudgetReview",
+      "body": {
+        "threshold": 10
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "team:00000",
+          "handler": "team",
+          "level": 1
+        },
+        {
+          "key": "team:00002",
+          "handler": "team",
+          "level": 2
+        },
+        {
+          "key": "staff:00000",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00001",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00002",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "team:00003",
+          "handler": "team",
+          "level": 3
+        },
+        {
+          "key": "staff:00004",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00005",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00006",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "team:00004",
+          "handler": "team",
+          "level": 4
+        },
+        {
+          "key": "staff:00007",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00008",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00009",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "team:00006",
+          "handler": "team",
+          "level": 5
+        },
+        {
+          "key": "staff:00010",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00011",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00012",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "team:00007",
+          "handler": "team",
+          "level": 6
+        },
+        {
+          "key": "staff:00014",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00015",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00016",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "team:00008",
+          "handler": "team",
+          "level": 7
+        },
+        {
+          "key": "staff:00017",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00018",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00019",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "team:00010",
+          "handler": "team",
+          "level": 8
+        },
+        {
+          "key": "staff:00020",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00021",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00022",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "team:00011",
+          "handler": "team",
+          "level": 9
+        },
+        {
+          "key": "staff:00024",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00025",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00026",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "team:00012",
+          "handler": "team",
+          "level": 10
+        },
+        {
+          "key": "staff:00027",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00028",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00029",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "team:00014",
+          "handler": "team",
+          "level": 11
+        },
+        {
+          "key": "staff:00030",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "staff:00032",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "team:00015",
+          "handler": "team",
+          "level": 12
+        },
+        {
+          "key": "staff:00034",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00035",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00036",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "team:00016",
+          "handler": "team",
+          "level": 13
+        },
+        {
+          "key": "staff:00037",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "staff:00039",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "team:00018",
+          "handler": "team",
+          "level": 14
+        },
+        {
+          "key": "staff:00040",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00041",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00042",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "team:00019",
+          "handler": "team",
+          "level": 15
+        },
+        {
+          "key": "staff:00044",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "staff:00046",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "team:00020",
+          "handler": "team",
+          "level": 16
+        },
+        {
+          "key": "staff:00047",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00048",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00049",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "team:00022",
+          "handler": "team",
+          "level": 17
+        },
+        {
+          "key": "staff:00050",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "staff:00051",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "team:00023",
+          "handler": "team",
+          "level": 18
+        },
+        {
+          "key": "staff:00054",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00055",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00056",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "team:00024",
+          "handler": "team",
+          "level": 19
+        },
+        {
+          "key": "staff:00057",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "staff:00058",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "team:00026",
+          "handler": "team",
+          "level": 20
+        },
+        {
+          "key": "staff:00060",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00061",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00062",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "team:00027",
+          "handler": "team",
+          "level": 21
+        },
+        {
+          "key": "staff:00064",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "staff:00065",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "team:00028",
+          "handler": "team",
+          "level": 22
+        },
+        {
+          "key": "staff:00067",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00068",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00069",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "team:00030",
+          "handler": "team",
+          "level": 23
+        },
+        {
+          "key": "staff:00070",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00071",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00072",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "team:00031",
+          "handler": "team",
+          "level": 24
+        },
+        {
+          "key": "staff:00074",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00075",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00076",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "team:00032",
+          "handler": "team",
+          "level": 25
+        },
+        {
+          "key": "staff:00077",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00078",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00079",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "team:00034",
+          "handler": "team",
+          "level": 26
+        },
+        {
+          "key": "staff:00080",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00081",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00082",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "team:00035",
+          "handler": "team",
+          "level": 27
+        },
+        {
+          "key": "staff:00084",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00085",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00086",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "team:00036",
+          "handler": "team",
+          "level": 28
+        },
+        {
+          "key": "staff:00087",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00088",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00089",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "team:00038",
+          "handler": "team",
+          "level": 29
+        },
+        {
+          "key": "staff:00090",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00091",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00092",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "team:00039",
+          "handler": "team",
+          "level": 30
+        },
+        {
+          "key": "staff:00094",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00095",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00096",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "team:00040",
+          "handler": "team",
+          "level": 31
+        },
+        {
+          "key": "staff:00097",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00098",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00099",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "team:00042",
+          "handler": "team",
+          "level": 32
+        },
+        {
+          "key": "staff:00100",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "staff:00102",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "team:00043",
+          "handler": "team",
+          "level": 33
+        },
+        {
+          "key": "staff:00104",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00105",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00106",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "team:00044",
+          "handler": "team",
+          "level": 34
+        },
+        {
+          "key": "staff:00107",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "staff:00109",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "team:00046",
+          "handler": "team",
+          "level": 35
+        },
+        {
+          "key": "staff:00110",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00111",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00112",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "team:00047",
+          "handler": "team",
+          "level": 36
+        },
+        {
+          "key": "staff:00114",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "staff:00116",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "team:00048",
+          "handler": "team",
+          "level": 37
+        },
+        {
+          "key": "staff:00117",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00118",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00119",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "team:00050",
+          "handler": "team",
+          "level": 38
+        },
+        {
+          "key": "staff:00120",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "staff:00121",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "team:00051",
+          "handler": "team",
+          "level": 39
+        },
+        {
+          "key": "staff:00124",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00125",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00126",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "team:00052",
+          "handler": "team",
+          "level": 40
+        },
+        {
+          "key": "staff:00127",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "staff:00128",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "team:00054",
+          "handler": "team",
+          "level": 41
+        },
+        {
+          "key": "staff:00130",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00131",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00132",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "team:00055",
+          "handler": "team",
+          "level": 42
+        },
+        {
+          "key": "staff:00134",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "staff:00135",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "team:00056",
+          "handler": "team",
+          "level": 43
+        },
+        {
+          "key": "staff:00137",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00138",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00139",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "team:00058",
+          "handler": "team",
+          "level": 44
+        },
+        {
+          "key": "staff:00140",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00141",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00142",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "team:00059",
+          "handler": "team",
+          "level": 45
+        },
+        {
+          "key": "staff:00144",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00145",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00146",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "team:00060",
+          "handler": "team",
+          "level": 46
+        },
+        {
+          "key": "staff:00147",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00148",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00149",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "team:00062",
+          "handler": "team",
+          "level": 47
+        },
+        {
+          "key": "staff:00150",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00151",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00152",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "team:00063",
+          "handler": "team",
+          "level": 48
+        },
+        {
+          "key": "staff:00154",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00155",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00156",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00157",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00158",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00159",
+          "handler": "staff",
+          "level": 49
+        }
+      ],
+      "visited": 180,
+      "max_depth": 49,
+      "metrics": {
+        "approved_budget": 2329,
+        "payroll": 6371,
+        "high_salary_count": 120
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "escalation_org-threshold-25",
+      "walker": "BudgetReview",
+      "body": {
+        "threshold": 25
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "team:00000",
+          "handler": "team",
+          "level": 1
+        },
+        {
+          "key": "team:00002",
+          "handler": "team",
+          "level": 2
+        },
+        {
+          "key": "staff:00000",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00001",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00002",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "team:00003",
+          "handler": "team",
+          "level": 3
+        },
+        {
+          "key": "staff:00004",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00005",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00006",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "team:00004",
+          "handler": "team",
+          "level": 4
+        },
+        {
+          "key": "staff:00007",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00008",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00009",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "team:00006",
+          "handler": "team",
+          "level": 5
+        },
+        {
+          "key": "staff:00010",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00011",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00012",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "team:00007",
+          "handler": "team",
+          "level": 6
+        },
+        {
+          "key": "staff:00014",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00015",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00016",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "team:00008",
+          "handler": "team",
+          "level": 7
+        },
+        {
+          "key": "staff:00017",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00018",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00019",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "team:00010",
+          "handler": "team",
+          "level": 8
+        },
+        {
+          "key": "staff:00020",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00021",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00022",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "team:00011",
+          "handler": "team",
+          "level": 9
+        },
+        {
+          "key": "staff:00024",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00025",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00026",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "team:00012",
+          "handler": "team",
+          "level": 10
+        },
+        {
+          "key": "staff:00027",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00028",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00029",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "team:00014",
+          "handler": "team",
+          "level": 11
+        },
+        {
+          "key": "staff:00030",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "staff:00032",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "team:00015",
+          "handler": "team",
+          "level": 12
+        },
+        {
+          "key": "staff:00034",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00035",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00036",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "team:00016",
+          "handler": "team",
+          "level": 13
+        },
+        {
+          "key": "staff:00037",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "staff:00039",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "team:00018",
+          "handler": "team",
+          "level": 14
+        },
+        {
+          "key": "staff:00040",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00041",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00042",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "team:00019",
+          "handler": "team",
+          "level": 15
+        },
+        {
+          "key": "staff:00044",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "staff:00046",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "team:00020",
+          "handler": "team",
+          "level": 16
+        },
+        {
+          "key": "staff:00047",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00048",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00049",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "team:00022",
+          "handler": "team",
+          "level": 17
+        },
+        {
+          "key": "staff:00050",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "staff:00051",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "team:00023",
+          "handler": "team",
+          "level": 18
+        },
+        {
+          "key": "staff:00054",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00055",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00056",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "team:00024",
+          "handler": "team",
+          "level": 19
+        },
+        {
+          "key": "staff:00057",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "staff:00058",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "team:00026",
+          "handler": "team",
+          "level": 20
+        },
+        {
+          "key": "staff:00060",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00061",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00062",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "team:00027",
+          "handler": "team",
+          "level": 21
+        },
+        {
+          "key": "staff:00064",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "staff:00065",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "team:00028",
+          "handler": "team",
+          "level": 22
+        },
+        {
+          "key": "staff:00067",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00068",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00069",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "team:00030",
+          "handler": "team",
+          "level": 23
+        },
+        {
+          "key": "staff:00070",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00071",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00072",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "team:00031",
+          "handler": "team",
+          "level": 24
+        },
+        {
+          "key": "staff:00074",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00075",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00076",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "team:00032",
+          "handler": "team",
+          "level": 25
+        },
+        {
+          "key": "staff:00077",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00078",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00079",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "team:00034",
+          "handler": "team",
+          "level": 26
+        },
+        {
+          "key": "staff:00080",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00081",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00082",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "team:00035",
+          "handler": "team",
+          "level": 27
+        },
+        {
+          "key": "staff:00084",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00085",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00086",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "team:00036",
+          "handler": "team",
+          "level": 28
+        },
+        {
+          "key": "staff:00087",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00088",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00089",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "team:00038",
+          "handler": "team",
+          "level": 29
+        },
+        {
+          "key": "staff:00090",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00091",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00092",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "team:00039",
+          "handler": "team",
+          "level": 30
+        },
+        {
+          "key": "staff:00094",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00095",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00096",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "team:00040",
+          "handler": "team",
+          "level": 31
+        },
+        {
+          "key": "staff:00097",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00098",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00099",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "team:00042",
+          "handler": "team",
+          "level": 32
+        },
+        {
+          "key": "staff:00100",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "staff:00102",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "team:00043",
+          "handler": "team",
+          "level": 33
+        },
+        {
+          "key": "staff:00104",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00105",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00106",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "team:00044",
+          "handler": "team",
+          "level": 34
+        },
+        {
+          "key": "staff:00107",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "staff:00109",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "team:00046",
+          "handler": "team",
+          "level": 35
+        },
+        {
+          "key": "staff:00110",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00111",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00112",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "team:00047",
+          "handler": "team",
+          "level": 36
+        },
+        {
+          "key": "staff:00114",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "staff:00116",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "team:00048",
+          "handler": "team",
+          "level": 37
+        },
+        {
+          "key": "staff:00117",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00118",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00119",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "team:00050",
+          "handler": "team",
+          "level": 38
+        },
+        {
+          "key": "staff:00120",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "staff:00121",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "team:00051",
+          "handler": "team",
+          "level": 39
+        },
+        {
+          "key": "staff:00124",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00125",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00126",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "team:00052",
+          "handler": "team",
+          "level": 40
+        },
+        {
+          "key": "staff:00127",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "staff:00128",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "team:00054",
+          "handler": "team",
+          "level": 41
+        },
+        {
+          "key": "staff:00130",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00131",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00132",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "team:00055",
+          "handler": "team",
+          "level": 42
+        },
+        {
+          "key": "staff:00134",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "staff:00135",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "team:00056",
+          "handler": "team",
+          "level": 43
+        },
+        {
+          "key": "staff:00137",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00138",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00139",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "team:00058",
+          "handler": "team",
+          "level": 44
+        },
+        {
+          "key": "staff:00140",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00141",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00142",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "team:00059",
+          "handler": "team",
+          "level": 45
+        },
+        {
+          "key": "staff:00144",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00145",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00146",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "team:00060",
+          "handler": "team",
+          "level": 46
+        },
+        {
+          "key": "staff:00147",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00148",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00149",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "team:00062",
+          "handler": "team",
+          "level": 47
+        },
+        {
+          "key": "staff:00150",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00151",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00152",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "team:00063",
+          "handler": "team",
+          "level": 48
+        },
+        {
+          "key": "staff:00154",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00155",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00156",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00157",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00158",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00159",
+          "handler": "staff",
+          "level": 49
+        }
+      ],
+      "visited": 180,
+      "max_depth": 49,
+      "metrics": {
+        "approved_budget": 2329,
+        "payroll": 6371,
+        "high_salary_count": 98
+      }
+    }
+  },
+  {
+    "operation": {
+      "op_id": "escalation_org-threshold-50",
+      "walker": "BudgetReview",
+      "body": {
+        "threshold": 50
+      }
+    },
+    "report": {
+      "trace": [
+        {
+          "key": "team:00000",
+          "handler": "team",
+          "level": 1
+        },
+        {
+          "key": "team:00002",
+          "handler": "team",
+          "level": 2
+        },
+        {
+          "key": "staff:00000",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00001",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "staff:00002",
+          "handler": "staff",
+          "level": 2
+        },
+        {
+          "key": "team:00003",
+          "handler": "team",
+          "level": 3
+        },
+        {
+          "key": "staff:00004",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00005",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "staff:00006",
+          "handler": "staff",
+          "level": 3
+        },
+        {
+          "key": "team:00004",
+          "handler": "team",
+          "level": 4
+        },
+        {
+          "key": "staff:00007",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00008",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "staff:00009",
+          "handler": "staff",
+          "level": 4
+        },
+        {
+          "key": "team:00006",
+          "handler": "team",
+          "level": 5
+        },
+        {
+          "key": "staff:00010",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00011",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "staff:00012",
+          "handler": "staff",
+          "level": 5
+        },
+        {
+          "key": "team:00007",
+          "handler": "team",
+          "level": 6
+        },
+        {
+          "key": "staff:00014",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00015",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "staff:00016",
+          "handler": "staff",
+          "level": 6
+        },
+        {
+          "key": "team:00008",
+          "handler": "team",
+          "level": 7
+        },
+        {
+          "key": "staff:00017",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00018",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "staff:00019",
+          "handler": "staff",
+          "level": 7
+        },
+        {
+          "key": "team:00010",
+          "handler": "team",
+          "level": 8
+        },
+        {
+          "key": "staff:00020",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00021",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "staff:00022",
+          "handler": "staff",
+          "level": 8
+        },
+        {
+          "key": "team:00011",
+          "handler": "team",
+          "level": 9
+        },
+        {
+          "key": "staff:00024",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00025",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "staff:00026",
+          "handler": "staff",
+          "level": 9
+        },
+        {
+          "key": "team:00012",
+          "handler": "team",
+          "level": 10
+        },
+        {
+          "key": "staff:00027",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00028",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "staff:00029",
+          "handler": "staff",
+          "level": 10
+        },
+        {
+          "key": "team:00014",
+          "handler": "team",
+          "level": 11
+        },
+        {
+          "key": "staff:00030",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "staff:00032",
+          "handler": "staff",
+          "level": 11
+        },
+        {
+          "key": "team:00015",
+          "handler": "team",
+          "level": 12
+        },
+        {
+          "key": "staff:00034",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00035",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "staff:00036",
+          "handler": "staff",
+          "level": 12
+        },
+        {
+          "key": "team:00016",
+          "handler": "team",
+          "level": 13
+        },
+        {
+          "key": "staff:00037",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "staff:00039",
+          "handler": "staff",
+          "level": 13
+        },
+        {
+          "key": "team:00018",
+          "handler": "team",
+          "level": 14
+        },
+        {
+          "key": "staff:00040",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00041",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "staff:00042",
+          "handler": "staff",
+          "level": 14
+        },
+        {
+          "key": "team:00019",
+          "handler": "team",
+          "level": 15
+        },
+        {
+          "key": "staff:00044",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "staff:00046",
+          "handler": "staff",
+          "level": 15
+        },
+        {
+          "key": "team:00020",
+          "handler": "team",
+          "level": 16
+        },
+        {
+          "key": "staff:00047",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00048",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "staff:00049",
+          "handler": "staff",
+          "level": 16
+        },
+        {
+          "key": "team:00022",
+          "handler": "team",
+          "level": 17
+        },
+        {
+          "key": "staff:00050",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "staff:00051",
+          "handler": "staff",
+          "level": 17
+        },
+        {
+          "key": "team:00023",
+          "handler": "team",
+          "level": 18
+        },
+        {
+          "key": "staff:00054",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00055",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "staff:00056",
+          "handler": "staff",
+          "level": 18
+        },
+        {
+          "key": "team:00024",
+          "handler": "team",
+          "level": 19
+        },
+        {
+          "key": "staff:00057",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "staff:00058",
+          "handler": "staff",
+          "level": 19
+        },
+        {
+          "key": "team:00026",
+          "handler": "team",
+          "level": 20
+        },
+        {
+          "key": "staff:00060",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00061",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "staff:00062",
+          "handler": "staff",
+          "level": 20
+        },
+        {
+          "key": "team:00027",
+          "handler": "team",
+          "level": 21
+        },
+        {
+          "key": "staff:00064",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "staff:00065",
+          "handler": "staff",
+          "level": 21
+        },
+        {
+          "key": "team:00028",
+          "handler": "team",
+          "level": 22
+        },
+        {
+          "key": "staff:00067",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00068",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "staff:00069",
+          "handler": "staff",
+          "level": 22
+        },
+        {
+          "key": "team:00030",
+          "handler": "team",
+          "level": 23
+        },
+        {
+          "key": "staff:00070",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00071",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "staff:00072",
+          "handler": "staff",
+          "level": 23
+        },
+        {
+          "key": "team:00031",
+          "handler": "team",
+          "level": 24
+        },
+        {
+          "key": "staff:00074",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00075",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "staff:00076",
+          "handler": "staff",
+          "level": 24
+        },
+        {
+          "key": "team:00032",
+          "handler": "team",
+          "level": 25
+        },
+        {
+          "key": "staff:00077",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00078",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "staff:00079",
+          "handler": "staff",
+          "level": 25
+        },
+        {
+          "key": "team:00034",
+          "handler": "team",
+          "level": 26
+        },
+        {
+          "key": "staff:00080",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00081",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "staff:00082",
+          "handler": "staff",
+          "level": 26
+        },
+        {
+          "key": "team:00035",
+          "handler": "team",
+          "level": 27
+        },
+        {
+          "key": "staff:00084",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00085",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "staff:00086",
+          "handler": "staff",
+          "level": 27
+        },
+        {
+          "key": "team:00036",
+          "handler": "team",
+          "level": 28
+        },
+        {
+          "key": "staff:00087",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00088",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "staff:00089",
+          "handler": "staff",
+          "level": 28
+        },
+        {
+          "key": "team:00038",
+          "handler": "team",
+          "level": 29
+        },
+        {
+          "key": "staff:00090",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00091",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "staff:00092",
+          "handler": "staff",
+          "level": 29
+        },
+        {
+          "key": "team:00039",
+          "handler": "team",
+          "level": 30
+        },
+        {
+          "key": "staff:00094",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00095",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "staff:00096",
+          "handler": "staff",
+          "level": 30
+        },
+        {
+          "key": "team:00040",
+          "handler": "team",
+          "level": 31
+        },
+        {
+          "key": "staff:00097",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00098",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "staff:00099",
+          "handler": "staff",
+          "level": 31
+        },
+        {
+          "key": "team:00042",
+          "handler": "team",
+          "level": 32
+        },
+        {
+          "key": "staff:00100",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "staff:00102",
+          "handler": "staff",
+          "level": 32
+        },
+        {
+          "key": "team:00043",
+          "handler": "team",
+          "level": 33
+        },
+        {
+          "key": "staff:00104",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00105",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "staff:00106",
+          "handler": "staff",
+          "level": 33
+        },
+        {
+          "key": "team:00044",
+          "handler": "team",
+          "level": 34
+        },
+        {
+          "key": "staff:00107",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "staff:00109",
+          "handler": "staff",
+          "level": 34
+        },
+        {
+          "key": "team:00046",
+          "handler": "team",
+          "level": 35
+        },
+        {
+          "key": "staff:00110",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00111",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "staff:00112",
+          "handler": "staff",
+          "level": 35
+        },
+        {
+          "key": "team:00047",
+          "handler": "team",
+          "level": 36
+        },
+        {
+          "key": "staff:00114",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "staff:00116",
+          "handler": "staff",
+          "level": 36
+        },
+        {
+          "key": "team:00048",
+          "handler": "team",
+          "level": 37
+        },
+        {
+          "key": "staff:00117",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00118",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "staff:00119",
+          "handler": "staff",
+          "level": 37
+        },
+        {
+          "key": "team:00050",
+          "handler": "team",
+          "level": 38
+        },
+        {
+          "key": "staff:00120",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "staff:00121",
+          "handler": "staff",
+          "level": 38
+        },
+        {
+          "key": "team:00051",
+          "handler": "team",
+          "level": 39
+        },
+        {
+          "key": "staff:00124",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00125",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "staff:00126",
+          "handler": "staff",
+          "level": 39
+        },
+        {
+          "key": "team:00052",
+          "handler": "team",
+          "level": 40
+        },
+        {
+          "key": "staff:00127",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "staff:00128",
+          "handler": "staff",
+          "level": 40
+        },
+        {
+          "key": "team:00054",
+          "handler": "team",
+          "level": 41
+        },
+        {
+          "key": "staff:00130",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00131",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "staff:00132",
+          "handler": "staff",
+          "level": 41
+        },
+        {
+          "key": "team:00055",
+          "handler": "team",
+          "level": 42
+        },
+        {
+          "key": "staff:00134",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "staff:00135",
+          "handler": "staff",
+          "level": 42
+        },
+        {
+          "key": "team:00056",
+          "handler": "team",
+          "level": 43
+        },
+        {
+          "key": "staff:00137",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00138",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "staff:00139",
+          "handler": "staff",
+          "level": 43
+        },
+        {
+          "key": "team:00058",
+          "handler": "team",
+          "level": 44
+        },
+        {
+          "key": "staff:00140",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00141",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "staff:00142",
+          "handler": "staff",
+          "level": 44
+        },
+        {
+          "key": "team:00059",
+          "handler": "team",
+          "level": 45
+        },
+        {
+          "key": "staff:00144",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00145",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "staff:00146",
+          "handler": "staff",
+          "level": 45
+        },
+        {
+          "key": "team:00060",
+          "handler": "team",
+          "level": 46
+        },
+        {
+          "key": "staff:00147",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00148",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "staff:00149",
+          "handler": "staff",
+          "level": 46
+        },
+        {
+          "key": "team:00062",
+          "handler": "team",
+          "level": 47
+        },
+        {
+          "key": "staff:00150",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00151",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "staff:00152",
+          "handler": "staff",
+          "level": 47
+        },
+        {
+          "key": "team:00063",
+          "handler": "team",
+          "level": 48
+        },
+        {
+          "key": "staff:00154",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00155",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00156",
+          "handler": "staff",
+          "level": 48
+        },
+        {
+          "key": "staff:00157",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00158",
+          "handler": "staff",
+          "level": 49
+        },
+        {
+          "key": "staff:00159",
+          "handler": "staff",
+          "level": 49
+        }
+      ],
+      "visited": 180,
+      "max_depth": 49,
+      "metrics": {
+        "approved_budget": 2329,
+        "payroll": 6371,
+        "high_salary_count": 61
+      }
+    }
+  }
+]

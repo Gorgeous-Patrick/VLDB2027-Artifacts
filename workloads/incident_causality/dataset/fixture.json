@@ -1,0 +1,2763 @@
+{
+  "app": "incident_causality",
+  "scale": "larger",
+  "seed": 42,
+  "nodes": [
+    {
+      "id": "incident:00000",
+      "type": "Incident",
+      "fields": {
+        "key": "incident:00000",
+        "level": 1,
+        "severity": 30,
+        "active": true
+      }
+    },
+    {
+      "id": "task:00000",
+      "type": "Task",
+      "fields": {
+        "key": "task:00000",
+        "level": 2,
+        "effort": 47,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00000",
+      "type": "Event",
+      "fields": {
+        "key": "event:00000",
+        "level": 3,
+        "minutes": 64,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00000",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00000",
+        "level": 3,
+        "failures": 81,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00001",
+      "type": "Task",
+      "fields": {
+        "key": "task:00001",
+        "level": 4,
+        "effort": 1,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00001",
+      "type": "Event",
+      "fields": {
+        "key": "event:00001",
+        "level": 5,
+        "minutes": 18,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00002",
+      "type": "Task",
+      "fields": {
+        "key": "task:00002",
+        "level": 3,
+        "effort": 35,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00002",
+      "type": "Event",
+      "fields": {
+        "key": "event:00002",
+        "level": 4,
+        "minutes": 52,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00003",
+      "type": "Task",
+      "fields": {
+        "key": "task:00003",
+        "level": 3,
+        "effort": 69,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00003",
+      "type": "Event",
+      "fields": {
+        "key": "event:00003",
+        "level": 4,
+        "minutes": 86,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00001",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00001",
+        "level": 4,
+        "failures": 6,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00004",
+      "type": "Task",
+      "fields": {
+        "key": "task:00004",
+        "level": 5,
+        "effort": 23,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00004",
+      "type": "Event",
+      "fields": {
+        "key": "event:00004",
+        "level": 6,
+        "minutes": 40,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00005",
+      "type": "Task",
+      "fields": {
+        "key": "task:00005",
+        "level": 4,
+        "effort": 57,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00005",
+      "type": "Event",
+      "fields": {
+        "key": "event:00005",
+        "level": 5,
+        "minutes": 74,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00002",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00002",
+        "level": 5,
+        "failures": 91,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00006",
+      "type": "Task",
+      "fields": {
+        "key": "task:00006",
+        "level": 6,
+        "effort": 11,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00006",
+      "type": "Event",
+      "fields": {
+        "key": "event:00006",
+        "level": 7,
+        "minutes": 28,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00007",
+      "type": "Task",
+      "fields": {
+        "key": "task:00007",
+        "level": 5,
+        "effort": 45,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00007",
+      "type": "Event",
+      "fields": {
+        "key": "event:00007",
+        "level": 6,
+        "minutes": 62,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00003",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00003",
+        "level": 6,
+        "failures": 79,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00008",
+      "type": "Task",
+      "fields": {
+        "key": "task:00008",
+        "level": 7,
+        "effort": 96,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00008",
+      "type": "Event",
+      "fields": {
+        "key": "event:00008",
+        "level": 8,
+        "minutes": 16,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00009",
+      "type": "Task",
+      "fields": {
+        "key": "task:00009",
+        "level": 6,
+        "effort": 33,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00009",
+      "type": "Event",
+      "fields": {
+        "key": "event:00009",
+        "level": 7,
+        "minutes": 50,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00010",
+      "type": "Task",
+      "fields": {
+        "key": "task:00010",
+        "level": 6,
+        "effort": 67,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00010",
+      "type": "Event",
+      "fields": {
+        "key": "event:00010",
+        "level": 7,
+        "minutes": 84,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00004",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00004",
+        "level": 7,
+        "failures": 4,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00011",
+      "type": "Task",
+      "fields": {
+        "key": "task:00011",
+        "level": 8,
+        "effort": 21,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00011",
+      "type": "Event",
+      "fields": {
+        "key": "event:00011",
+        "level": 9,
+        "minutes": 38,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00012",
+      "type": "Task",
+      "fields": {
+        "key": "task:00012",
+        "level": 7,
+        "effort": 55,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00012",
+      "type": "Event",
+      "fields": {
+        "key": "event:00012",
+        "level": 8,
+        "minutes": 72,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00005",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00005",
+        "level": 8,
+        "failures": 89,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00013",
+      "type": "Task",
+      "fields": {
+        "key": "task:00013",
+        "level": 9,
+        "effort": 9,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00013",
+      "type": "Event",
+      "fields": {
+        "key": "event:00013",
+        "level": 10,
+        "minutes": 26,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00014",
+      "type": "Task",
+      "fields": {
+        "key": "task:00014",
+        "level": 8,
+        "effort": 43,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00014",
+      "type": "Event",
+      "fields": {
+        "key": "event:00014",
+        "level": 9,
+        "minutes": 60,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00006",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00006",
+        "level": 9,
+        "failures": 77,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00015",
+      "type": "Task",
+      "fields": {
+        "key": "task:00015",
+        "level": 10,
+        "effort": 94,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00015",
+      "type": "Event",
+      "fields": {
+        "key": "event:00015",
+        "level": 11,
+        "minutes": 14,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00016",
+      "type": "Task",
+      "fields": {
+        "key": "task:00016",
+        "level": 9,
+        "effort": 31,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00016",
+      "type": "Event",
+      "fields": {
+        "key": "event:00016",
+        "level": 10,
+        "minutes": 48,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00017",
+      "type": "Task",
+      "fields": {
+        "key": "task:00017",
+        "level": 9,
+        "effort": 65,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00017",
+      "type": "Event",
+      "fields": {
+        "key": "event:00017",
+        "level": 10,
+        "minutes": 82,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00007",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00007",
+        "level": 10,
+        "failures": 2,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00018",
+      "type": "Task",
+      "fields": {
+        "key": "task:00018",
+        "level": 11,
+        "effort": 19,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00018",
+      "type": "Event",
+      "fields": {
+        "key": "event:00018",
+        "level": 12,
+        "minutes": 36,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00019",
+      "type": "Task",
+      "fields": {
+        "key": "task:00019",
+        "level": 10,
+        "effort": 53,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00019",
+      "type": "Event",
+      "fields": {
+        "key": "event:00019",
+        "level": 11,
+        "minutes": 70,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00008",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00008",
+        "level": 11,
+        "failures": 87,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00020",
+      "type": "Task",
+      "fields": {
+        "key": "task:00020",
+        "level": 12,
+        "effort": 7,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00020",
+      "type": "Event",
+      "fields": {
+        "key": "event:00020",
+        "level": 13,
+        "minutes": 24,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00021",
+      "type": "Task",
+      "fields": {
+        "key": "task:00021",
+        "level": 11,
+        "effort": 41,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00021",
+      "type": "Event",
+      "fields": {
+        "key": "event:00021",
+        "level": 12,
+        "minutes": 58,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00009",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00009",
+        "level": 12,
+        "failures": 75,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00022",
+      "type": "Task",
+      "fields": {
+        "key": "task:00022",
+        "level": 13,
+        "effort": 92,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00022",
+      "type": "Event",
+      "fields": {
+        "key": "event:00022",
+        "level": 14,
+        "minutes": 12,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00023",
+      "type": "Task",
+      "fields": {
+        "key": "task:00023",
+        "level": 12,
+        "effort": 29,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00023",
+      "type": "Event",
+      "fields": {
+        "key": "event:00023",
+        "level": 13,
+        "minutes": 46,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00024",
+      "type": "Task",
+      "fields": {
+        "key": "task:00024",
+        "level": 12,
+        "effort": 63,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00024",
+      "type": "Event",
+      "fields": {
+        "key": "event:00024",
+        "level": 13,
+        "minutes": 80,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00010",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00010",
+        "level": 13,
+        "failures": 97,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00025",
+      "type": "Task",
+      "fields": {
+        "key": "task:00025",
+        "level": 14,
+        "effort": 17,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00025",
+      "type": "Event",
+      "fields": {
+        "key": "event:00025",
+        "level": 15,
+        "minutes": 34,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00026",
+      "type": "Task",
+      "fields": {
+        "key": "task:00026",
+        "level": 13,
+        "effort": 51,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00026",
+      "type": "Event",
+      "fields": {
+        "key": "event:00026",
+        "level": 14,
+        "minutes": 68,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00011",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00011",
+        "level": 14,
+        "failures": 85,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00027",
+      "type": "Task",
+      "fields": {
+        "key": "task:00027",
+        "level": 15,
+        "effort": 5,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00027",
+      "type": "Event",
+      "fields": {
+        "key": "event:00027",
+        "level": 16,
+        "minutes": 22,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00028",
+      "type": "Task",
+      "fields": {
+        "key": "task:00028",
+        "level": 14,
+        "effort": 39,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00028",
+      "type": "Event",
+      "fields": {
+        "key": "event:00028",
+        "level": 15,
+        "minutes": 56,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00012",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00012",
+        "level": 15,
+        "failures": 73,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00029",
+      "type": "Task",
+      "fields": {
+        "key": "task:00029",
+        "level": 16,
+        "effort": 90,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00029",
+      "type": "Event",
+      "fields": {
+        "key": "event:00029",
+        "level": 17,
+        "minutes": 10,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00030",
+      "type": "Task",
+      "fields": {
+        "key": "task:00030",
+        "level": 15,
+        "effort": 27,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00030",
+      "type": "Event",
+      "fields": {
+        "key": "event:00030",
+        "level": 16,
+        "minutes": 44,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00031",
+      "type": "Task",
+      "fields": {
+        "key": "task:00031",
+        "level": 15,
+        "effort": 61,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00031",
+      "type": "Event",
+      "fields": {
+        "key": "event:00031",
+        "level": 16,
+        "minutes": 78,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00013",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00013",
+        "level": 16,
+        "failures": 95,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00032",
+      "type": "Task",
+      "fields": {
+        "key": "task:00032",
+        "level": 17,
+        "effort": 15,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00032",
+      "type": "Event",
+      "fields": {
+        "key": "event:00032",
+        "level": 18,
+        "minutes": 32,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00033",
+      "type": "Task",
+      "fields": {
+        "key": "task:00033",
+        "level": 16,
+        "effort": 49,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00033",
+      "type": "Event",
+      "fields": {
+        "key": "event:00033",
+        "level": 17,
+        "minutes": 66,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00014",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00014",
+        "level": 17,
+        "failures": 83,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00034",
+      "type": "Task",
+      "fields": {
+        "key": "task:00034",
+        "level": 18,
+        "effort": 3,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00034",
+      "type": "Event",
+      "fields": {
+        "key": "event:00034",
+        "level": 19,
+        "minutes": 20,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00035",
+      "type": "Task",
+      "fields": {
+        "key": "task:00035",
+        "level": 17,
+        "effort": 37,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00035",
+      "type": "Event",
+      "fields": {
+        "key": "event:00035",
+        "level": 18,
+        "minutes": 54,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00015",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00015",
+        "level": 18,
+        "failures": 71,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00036",
+      "type": "Task",
+      "fields": {
+        "key": "task:00036",
+        "level": 19,
+        "effort": 88,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00036",
+      "type": "Event",
+      "fields": {
+        "key": "event:00036",
+        "level": 20,
+        "minutes": 8,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00037",
+      "type": "Task",
+      "fields": {
+        "key": "task:00037",
+        "level": 18,
+        "effort": 25,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00037",
+      "type": "Event",
+      "fields": {
+        "key": "event:00037",
+        "level": 19,
+        "minutes": 42,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00038",
+      "type": "Task",
+      "fields": {
+        "key": "task:00038",
+        "level": 18,
+        "effort": 59,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00038",
+      "type": "Event",
+      "fields": {
+        "key": "event:00038",
+        "level": 19,
+        "minutes": 76,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00016",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00016",
+        "level": 19,
+        "failures": 93,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00039",
+      "type": "Task",
+      "fields": {
+        "key": "task:00039",
+        "level": 20,
+        "effort": 13,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00039",
+      "type": "Event",
+      "fields": {
+        "key": "event:00039",
+        "level": 21,
+        "minutes": 30,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00040",
+      "type": "Task",
+      "fields": {
+        "key": "task:00040",
+        "level": 19,
+        "effort": 47,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00040",
+      "type": "Event",
+      "fields": {
+        "key": "event:00040",
+        "level": 20,
+        "minutes": 64,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00017",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00017",
+        "level": 20,
+        "failures": 81,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00041",
+      "type": "Task",
+      "fields": {
+        "key": "task:00041",
+        "level": 21,
+        "effort": 1,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00041",
+      "type": "Event",
+      "fields": {
+        "key": "event:00041",
+        "level": 22,
+        "minutes": 18,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00042",
+      "type": "Task",
+      "fields": {
+        "key": "task:00042",
+        "level": 20,
+        "effort": 35,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00042",
+      "type": "Event",
+      "fields": {
+        "key": "event:00042",
+        "level": 21,
+        "minutes": 52,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00018",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00018",
+        "level": 21,
+        "failures": 69,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00043",
+      "type": "Task",
+      "fields": {
+        "key": "task:00043",
+        "level": 22,
+        "effort": 86,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00043",
+      "type": "Event",
+      "fields": {
+        "key": "event:00043",
+        "level": 23,
+        "minutes": 6,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00044",
+      "type": "Task",
+      "fields": {
+        "key": "task:00044",
+        "level": 21,
+        "effort": 23,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00044",
+      "type": "Event",
+      "fields": {
+        "key": "event:00044",
+        "level": 22,
+        "minutes": 40,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00045",
+      "type": "Task",
+      "fields": {
+        "key": "task:00045",
+        "level": 21,
+        "effort": 57,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00045",
+      "type": "Event",
+      "fields": {
+        "key": "event:00045",
+        "level": 22,
+        "minutes": 74,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00019",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00019",
+        "level": 22,
+        "failures": 91,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00046",
+      "type": "Task",
+      "fields": {
+        "key": "task:00046",
+        "level": 23,
+        "effort": 11,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00046",
+      "type": "Event",
+      "fields": {
+        "key": "event:00046",
+        "level": 24,
+        "minutes": 28,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00047",
+      "type": "Task",
+      "fields": {
+        "key": "task:00047",
+        "level": 22,
+        "effort": 45,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00047",
+      "type": "Event",
+      "fields": {
+        "key": "event:00047",
+        "level": 23,
+        "minutes": 62,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00020",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00020",
+        "level": 23,
+        "failures": 79,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00048",
+      "type": "Task",
+      "fields": {
+        "key": "task:00048",
+        "level": 24,
+        "effort": 96,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00048",
+      "type": "Event",
+      "fields": {
+        "key": "event:00048",
+        "level": 25,
+        "minutes": 16,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00049",
+      "type": "Task",
+      "fields": {
+        "key": "task:00049",
+        "level": 23,
+        "effort": 33,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00049",
+      "type": "Event",
+      "fields": {
+        "key": "event:00049",
+        "level": 24,
+        "minutes": 50,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00021",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00021",
+        "level": 24,
+        "failures": 67,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00050",
+      "type": "Task",
+      "fields": {
+        "key": "task:00050",
+        "level": 25,
+        "effort": 84,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00050",
+      "type": "Event",
+      "fields": {
+        "key": "event:00050",
+        "level": 26,
+        "minutes": 4,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00051",
+      "type": "Task",
+      "fields": {
+        "key": "task:00051",
+        "level": 24,
+        "effort": 21,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00051",
+      "type": "Event",
+      "fields": {
+        "key": "event:00051",
+        "level": 25,
+        "minutes": 38,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00052",
+      "type": "Task",
+      "fields": {
+        "key": "task:00052",
+        "level": 24,
+        "effort": 55,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00052",
+      "type": "Event",
+      "fields": {
+        "key": "event:00052",
+        "level": 25,
+        "minutes": 72,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00022",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00022",
+        "level": 25,
+        "failures": 89,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00053",
+      "type": "Task",
+      "fields": {
+        "key": "task:00053",
+        "level": 26,
+        "effort": 9,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00053",
+      "type": "Event",
+      "fields": {
+        "key": "event:00053",
+        "level": 27,
+        "minutes": 26,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00054",
+      "type": "Task",
+      "fields": {
+        "key": "task:00054",
+        "level": 25,
+        "effort": 43,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00054",
+      "type": "Event",
+      "fields": {
+        "key": "event:00054",
+        "level": 26,
+        "minutes": 60,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00023",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00023",
+        "level": 26,
+        "failures": 77,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00055",
+      "type": "Task",
+      "fields": {
+        "key": "task:00055",
+        "level": 27,
+        "effort": 94,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00055",
+      "type": "Event",
+      "fields": {
+        "key": "event:00055",
+        "level": 28,
+        "minutes": 14,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00056",
+      "type": "Task",
+      "fields": {
+        "key": "task:00056",
+        "level": 26,
+        "effort": 31,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00056",
+      "type": "Event",
+      "fields": {
+        "key": "event:00056",
+        "level": 27,
+        "minutes": 48,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00024",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00024",
+        "level": 27,
+        "failures": 65,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00057",
+      "type": "Task",
+      "fields": {
+        "key": "task:00057",
+        "level": 28,
+        "effort": 82,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00057",
+      "type": "Event",
+      "fields": {
+        "key": "event:00057",
+        "level": 29,
+        "minutes": 2,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00058",
+      "type": "Task",
+      "fields": {
+        "key": "task:00058",
+        "level": 27,
+        "effort": 19,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00058",
+      "type": "Event",
+      "fields": {
+        "key": "event:00058",
+        "level": 28,
+        "minutes": 36,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00059",
+      "type": "Task",
+      "fields": {
+        "key": "task:00059",
+        "level": 27,
+        "effort": 53,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00059",
+      "type": "Event",
+      "fields": {
+        "key": "event:00059",
+        "level": 28,
+        "minutes": 70,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00025",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00025",
+        "level": 28,
+        "failures": 87,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00060",
+      "type": "Task",
+      "fields": {
+        "key": "task:00060",
+        "level": 29,
+        "effort": 7,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00060",
+      "type": "Event",
+      "fields": {
+        "key": "event:00060",
+        "level": 30,
+        "minutes": 24,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00061",
+      "type": "Task",
+      "fields": {
+        "key": "task:00061",
+        "level": 28,
+        "effort": 41,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00061",
+      "type": "Event",
+      "fields": {
+        "key": "event:00061",
+        "level": 29,
+        "minutes": 58,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00026",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00026",
+        "level": 29,
+        "failures": 75,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00062",
+      "type": "Task",
+      "fields": {
+        "key": "task:00062",
+        "level": 30,
+        "effort": 92,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00062",
+      "type": "Event",
+      "fields": {
+        "key": "event:00062",
+        "level": 31,
+        "minutes": 12,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00063",
+      "type": "Task",
+      "fields": {
+        "key": "task:00063",
+        "level": 29,
+        "effort": 29,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00063",
+      "type": "Event",
+      "fields": {
+        "key": "event:00063",
+        "level": 30,
+        "minutes": 46,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00027",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00027",
+        "level": 30,
+        "failures": 63,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00064",
+      "type": "Task",
+      "fields": {
+        "key": "task:00064",
+        "level": 31,
+        "effort": 80,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00064",
+      "type": "Event",
+      "fields": {
+        "key": "event:00064",
+        "level": 32,
+        "minutes": 97,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00065",
+      "type": "Task",
+      "fields": {
+        "key": "task:00065",
+        "level": 30,
+        "effort": 17,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00065",
+      "type": "Event",
+      "fields": {
+        "key": "event:00065",
+        "level": 31,
+        "minutes": 34,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00066",
+      "type": "Task",
+      "fields": {
+        "key": "task:00066",
+        "level": 30,
+        "effort": 51,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00066",
+      "type": "Event",
+      "fields": {
+        "key": "event:00066",
+        "level": 31,
+        "minutes": 68,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00028",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00028",
+        "level": 31,
+        "failures": 85,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00067",
+      "type": "Task",
+      "fields": {
+        "key": "task:00067",
+        "level": 32,
+        "effort": 5,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00067",
+      "type": "Event",
+      "fields": {
+        "key": "event:00067",
+        "level": 33,
+        "minutes": 22,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00068",
+      "type": "Task",
+      "fields": {
+        "key": "task:00068",
+        "level": 31,
+        "effort": 39,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00068",
+      "type": "Event",
+      "fields": {
+        "key": "event:00068",
+        "level": 32,
+        "minutes": 56,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00029",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00029",
+        "level": 32,
+        "failures": 73,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00069",
+      "type": "Task",
+      "fields": {
+        "key": "task:00069",
+        "level": 33,
+        "effort": 90,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00069",
+      "type": "Event",
+      "fields": {
+        "key": "event:00069",
+        "level": 34,
+        "minutes": 10,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00070",
+      "type": "Task",
+      "fields": {
+        "key": "task:00070",
+        "level": 32,
+        "effort": 27,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00070",
+      "type": "Event",
+      "fields": {
+        "key": "event:00070",
+        "level": 33,
+        "minutes": 44,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00030",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00030",
+        "level": 33,
+        "failures": 61,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00071",
+      "type": "Task",
+      "fields": {
+        "key": "task:00071",
+        "level": 34,
+        "effort": 78,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00071",
+      "type": "Event",
+      "fields": {
+        "key": "event:00071",
+        "level": 35,
+        "minutes": 95,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00072",
+      "type": "Task",
+      "fields": {
+        "key": "task:00072",
+        "level": 33,
+        "effort": 15,
+        "required": false
+      }
+    },
+    {
+      "id": "event:00072",
+      "type": "Event",
+      "fields": {
+        "key": "event:00072",
+        "level": 34,
+        "minutes": 32,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "task:00073",
+      "type": "Task",
+      "fields": {
+        "key": "task:00073",
+        "level": 33,
+        "effort": 49,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00073",
+      "type": "Event",
+      "fields": {
+        "key": "event:00073",
+        "level": 34,
+        "minutes": 66,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "checkpoint:00031",
+      "type": "Checkpoint",
+      "fields": {
+        "key": "checkpoint:00031",
+        "level": 34,
+        "failures": 83,
+        "applicable": true
+      }
+    },
+    {
+      "id": "task:00074",
+      "type": "Task",
+      "fields": {
+        "key": "task:00074",
+        "level": 35,
+        "effort": 3,
+        "required": true
+      }
+    },
+    {
+      "id": "event:00074",
+      "type": "Event",
+      "fields": {
+        "key": "event:00074",
+        "level": 36,
+        "minutes": 20,
+        "confirmed": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "incident:00000",
+      "target": "task:00000",
+      "type": "Requires"
+    },
+    {
+      "source": "task:00000",
+      "target": "event:00000",
+      "type": "Records"
+    },
+    {
+      "source": "task:00000",
+      "target": "checkpoint:00000",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00000",
+      "target": "task:00001",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00001",
+      "target": "event:00001",
+      "type": "Records"
+    },
+    {
+      "source": "task:00000",
+      "target": "task:00002",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00002",
+      "target": "event:00002",
+      "type": "Records"
+    },
+    {
+      "source": "task:00000",
+      "target": "task:00003",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00003",
+      "target": "event:00003",
+      "type": "Records"
+    },
+    {
+      "source": "task:00003",
+      "target": "checkpoint:00001",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00001",
+      "target": "task:00004",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00004",
+      "target": "event:00004",
+      "type": "Records"
+    },
+    {
+      "source": "task:00003",
+      "target": "task:00005",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00005",
+      "target": "event:00005",
+      "type": "Records"
+    },
+    {
+      "source": "task:00005",
+      "target": "checkpoint:00002",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00002",
+      "target": "task:00006",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00006",
+      "target": "event:00006",
+      "type": "Records"
+    },
+    {
+      "source": "task:00005",
+      "target": "task:00007",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00007",
+      "target": "event:00007",
+      "type": "Records"
+    },
+    {
+      "source": "task:00007",
+      "target": "checkpoint:00003",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00003",
+      "target": "task:00008",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00008",
+      "target": "event:00008",
+      "type": "Records"
+    },
+    {
+      "source": "task:00007",
+      "target": "task:00009",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00009",
+      "target": "event:00009",
+      "type": "Records"
+    },
+    {
+      "source": "task:00007",
+      "target": "task:00010",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00010",
+      "target": "event:00010",
+      "type": "Records"
+    },
+    {
+      "source": "task:00010",
+      "target": "checkpoint:00004",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00004",
+      "target": "task:00011",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00011",
+      "target": "event:00011",
+      "type": "Records"
+    },
+    {
+      "source": "task:00010",
+      "target": "task:00012",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00012",
+      "target": "event:00012",
+      "type": "Records"
+    },
+    {
+      "source": "task:00012",
+      "target": "checkpoint:00005",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00005",
+      "target": "task:00013",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00013",
+      "target": "event:00013",
+      "type": "Records"
+    },
+    {
+      "source": "task:00012",
+      "target": "task:00014",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00014",
+      "target": "event:00014",
+      "type": "Records"
+    },
+    {
+      "source": "task:00014",
+      "target": "checkpoint:00006",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00006",
+      "target": "task:00015",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00015",
+      "target": "event:00015",
+      "type": "Records"
+    },
+    {
+      "source": "task:00014",
+      "target": "task:00016",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00016",
+      "target": "event:00016",
+      "type": "Records"
+    },
+    {
+      "source": "task:00014",
+      "target": "task:00017",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00017",
+      "target": "event:00017",
+      "type": "Records"
+    },
+    {
+      "source": "task:00017",
+      "target": "checkpoint:00007",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00007",
+      "target": "task:00018",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00018",
+      "target": "event:00018",
+      "type": "Records"
+    },
+    {
+      "source": "task:00017",
+      "target": "task:00019",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00019",
+      "target": "event:00019",
+      "type": "Records"
+    },
+    {
+      "source": "task:00019",
+      "target": "checkpoint:00008",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00008",
+      "target": "task:00020",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00020",
+      "target": "event:00020",
+      "type": "Records"
+    },
+    {
+      "source": "task:00019",
+      "target": "task:00021",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00021",
+      "target": "event:00021",
+      "type": "Records"
+    },
+    {
+      "source": "task:00021",
+      "target": "checkpoint:00009",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00009",
+      "target": "task:00022",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00022",
+      "target": "event:00022",
+      "type": "Records"
+    },
+    {
+      "source": "task:00021",
+      "target": "task:00023",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00023",
+      "target": "event:00023",
+      "type": "Records"
+    },
+    {
+      "source": "task:00021",
+      "target": "task:00024",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00024",
+      "target": "event:00024",
+      "type": "Records"
+    },
+    {
+      "source": "task:00024",
+      "target": "checkpoint:00010",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00010",
+      "target": "task:00025",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00025",
+      "target": "event:00025",
+      "type": "Records"
+    },
+    {
+      "source": "task:00024",
+      "target": "task:00026",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00026",
+      "target": "event:00026",
+      "type": "Records"
+    },
+    {
+      "source": "task:00026",
+      "target": "checkpoint:00011",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00011",
+      "target": "task:00027",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00027",
+      "target": "event:00027",
+      "type": "Records"
+    },
+    {
+      "source": "task:00026",
+      "target": "task:00028",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00028",
+      "target": "event:00028",
+      "type": "Records"
+    },
+    {
+      "source": "task:00028",
+      "target": "checkpoint:00012",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00012",
+      "target": "task:00029",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00029",
+      "target": "event:00029",
+      "type": "Records"
+    },
+    {
+      "source": "task:00028",
+      "target": "task:00030",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00030",
+      "target": "event:00030",
+      "type": "Records"
+    },
+    {
+      "source": "task:00028",
+      "target": "task:00031",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00031",
+      "target": "event:00031",
+      "type": "Records"
+    },
+    {
+      "source": "task:00031",
+      "target": "checkpoint:00013",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00013",
+      "target": "task:00032",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00032",
+      "target": "event:00032",
+      "type": "Records"
+    },
+    {
+      "source": "task:00031",
+      "target": "task:00033",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00033",
+      "target": "event:00033",
+      "type": "Records"
+    },
+    {
+      "source": "task:00033",
+      "target": "checkpoint:00014",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00014",
+      "target": "task:00034",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00034",
+      "target": "event:00034",
+      "type": "Records"
+    },
+    {
+      "source": "task:00033",
+      "target": "task:00035",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00035",
+      "target": "event:00035",
+      "type": "Records"
+    },
+    {
+      "source": "task:00035",
+      "target": "checkpoint:00015",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00015",
+      "target": "task:00036",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00036",
+      "target": "event:00036",
+      "type": "Records"
+    },
+    {
+      "source": "task:00035",
+      "target": "task:00037",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00037",
+      "target": "event:00037",
+      "type": "Records"
+    },
+    {
+      "source": "task:00035",
+      "target": "task:00038",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00038",
+      "target": "event:00038",
+      "type": "Records"
+    },
+    {
+      "source": "task:00038",
+      "target": "checkpoint:00016",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00016",
+      "target": "task:00039",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00039",
+      "target": "event:00039",
+      "type": "Records"
+    },
+    {
+      "source": "task:00038",
+      "target": "task:00040",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00040",
+      "target": "event:00040",
+      "type": "Records"
+    },
+    {
+      "source": "task:00040",
+      "target": "checkpoint:00017",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00017",
+      "target": "task:00041",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00041",
+      "target": "event:00041",
+      "type": "Records"
+    },
+    {
+      "source": "task:00040",
+      "target": "task:00042",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00042",
+      "target": "event:00042",
+      "type": "Records"
+    },
+    {
+      "source": "task:00042",
+      "target": "checkpoint:00018",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00018",
+      "target": "task:00043",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00043",
+      "target": "event:00043",
+      "type": "Records"
+    },
+    {
+      "source": "task:00042",
+      "target": "task:00044",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00044",
+      "target": "event:00044",
+      "type": "Records"
+    },
+    {
+      "source": "task:00042",
+      "target": "task:00045",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00045",
+      "target": "event:00045",
+      "type": "Records"
+    },
+    {
+      "source": "task:00045",
+      "target": "checkpoint:00019",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00019",
+      "target": "task:00046",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00046",
+      "target": "event:00046",
+      "type": "Records"
+    },
+    {
+      "source": "task:00045",
+      "target": "task:00047",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00047",
+      "target": "event:00047",
+      "type": "Records"
+    },
+    {
+      "source": "task:00047",
+      "target": "checkpoint:00020",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00020",
+      "target": "task:00048",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00048",
+      "target": "event:00048",
+      "type": "Records"
+    },
+    {
+      "source": "task:00047",
+      "target": "task:00049",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00049",
+      "target": "event:00049",
+      "type": "Records"
+    },
+    {
+      "source": "task:00049",
+      "target": "checkpoint:00021",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00021",
+      "target": "task:00050",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00050",
+      "target": "event:00050",
+      "type": "Records"
+    },
+    {
+      "source": "task:00049",
+      "target": "task:00051",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00051",
+      "target": "event:00051",
+      "type": "Records"
+    },
+    {
+      "source": "task:00049",
+      "target": "task:00052",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00052",
+      "target": "event:00052",
+      "type": "Records"
+    },
+    {
+      "source": "task:00052",
+      "target": "checkpoint:00022",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00022",
+      "target": "task:00053",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00053",
+      "target": "event:00053",
+      "type": "Records"
+    },
+    {
+      "source": "task:00052",
+      "target": "task:00054",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00054",
+      "target": "event:00054",
+      "type": "Records"
+    },
+    {
+      "source": "task:00054",
+      "target": "checkpoint:00023",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00023",
+      "target": "task:00055",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00055",
+      "target": "event:00055",
+      "type": "Records"
+    },
+    {
+      "source": "task:00054",
+      "target": "task:00056",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00056",
+      "target": "event:00056",
+      "type": "Records"
+    },
+    {
+      "source": "task:00056",
+      "target": "checkpoint:00024",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00024",
+      "target": "task:00057",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00057",
+      "target": "event:00057",
+      "type": "Records"
+    },
+    {
+      "source": "task:00056",
+      "target": "task:00058",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00058",
+      "target": "event:00058",
+      "type": "Records"
+    },
+    {
+      "source": "task:00056",
+      "target": "task:00059",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00059",
+      "target": "event:00059",
+      "type": "Records"
+    },
+    {
+      "source": "task:00059",
+      "target": "checkpoint:00025",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00025",
+      "target": "task:00060",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00060",
+      "target": "event:00060",
+      "type": "Records"
+    },
+    {
+      "source": "task:00059",
+      "target": "task:00061",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00061",
+      "target": "event:00061",
+      "type": "Records"
+    },
+    {
+      "source": "task:00061",
+      "target": "checkpoint:00026",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00026",
+      "target": "task:00062",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00062",
+      "target": "event:00062",
+      "type": "Records"
+    },
+    {
+      "source": "task:00061",
+      "target": "task:00063",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00063",
+      "target": "event:00063",
+      "type": "Records"
+    },
+    {
+      "source": "task:00063",
+      "target": "checkpoint:00027",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00027",
+      "target": "task:00064",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00064",
+      "target": "event:00064",
+      "type": "Records"
+    },
+    {
+      "source": "task:00063",
+      "target": "task:00065",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00065",
+      "target": "event:00065",
+      "type": "Records"
+    },
+    {
+      "source": "task:00063",
+      "target": "task:00066",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00066",
+      "target": "event:00066",
+      "type": "Records"
+    },
+    {
+      "source": "task:00066",
+      "target": "checkpoint:00028",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00028",
+      "target": "task:00067",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00067",
+      "target": "event:00067",
+      "type": "Records"
+    },
+    {
+      "source": "task:00066",
+      "target": "task:00068",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00068",
+      "target": "event:00068",
+      "type": "Records"
+    },
+    {
+      "source": "task:00068",
+      "target": "checkpoint:00029",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00029",
+      "target": "task:00069",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00069",
+      "target": "event:00069",
+      "type": "Records"
+    },
+    {
+      "source": "task:00068",
+      "target": "task:00070",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00070",
+      "target": "event:00070",
+      "type": "Records"
+    },
+    {
+      "source": "task:00070",
+      "target": "checkpoint:00030",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00030",
+      "target": "task:00071",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00071",
+      "target": "event:00071",
+      "type": "Records"
+    },
+    {
+      "source": "task:00070",
+      "target": "task:00072",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00072",
+      "target": "event:00072",
+      "type": "Records"
+    },
+    {
+      "source": "task:00070",
+      "target": "task:00073",
+      "type": "Subtask"
+    },
+    {
+      "source": "task:00073",
+      "target": "event:00073",
+      "type": "Records"
+    },
+    {
+      "source": "task:00073",
+      "target": "checkpoint:00031",
+      "type": "Checks"
+    },
+    {
+      "source": "checkpoint:00031",
+      "target": "task:00074",
+      "type": "Corrective"
+    },
+    {
+      "source": "task:00074",
+      "target": "event:00074",
+      "type": "Records"
+    }
+  ],
+  "entry": "incident:00000",
+  "metadata": {
+    "initial_nodes": 183,
+    "initial_edges": 182,
+    "parameter": 32,
+    "type_counts": {
+      "Incident": 1,
+      "Task": 75,
+      "Event": 75,
+      "Checkpoint": 32
+    },
+    "graph_kind": "directed ordered rooted tree; heterogeneous type recurrence is not an instance cycle",
+    "mutation": "Read-only business operations; fixture setup excluded"
+  }
+}
