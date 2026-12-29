@@ -1,23 +1,19 @@
 'use strict';
-// Called only against the fresh private cluster owned by validate.py.
+const baselineViews = require('./baseline_views');
+// Called only against the fresh private cluster owned by local_pg.py.
 const fs=require('node:fs'), path=require('node:path'), assert=require('node:assert/strict');
 const root=path.resolve(__dirname, '..', 'baselines');
 const {Client}=require(path.join(root,'node_modules/pg'));
-const {app,actor,requests,expected,mutation}=JSON.parse(fs.readFileSync(0,'utf8'));
-assert(/^postgresql:\/\/vwtest:[a-f0-9]+@127\.0\.0\.1:\d+\/postgres$/.test(process.env.JAC_DB_URL));
+const {app,database,actor,requests,expected,mutation}=JSON.parse(fs.readFileSync(0,'utf8'));
+assert(/^postgresql:\/\/vwtest:[a-f0-9]+@127\.0\.0\.1:\d+\/(postgres|vw_[a-z0-9_]+_quick)$/.test(process.env.JAC_DB_URL));
+assert.equal(new URL(process.env.JAC_DB_URL).pathname, "/"+database);
 process.env.DATABASE_URL=process.env.JAC_DB_URL;
 const dir=path.join(root,app);
 const db=new Client({connectionString:process.env.DATABASE_URL});
 async function run(){
     await db.connect();
-    if (fs.existsSync(path.join(dir,'views.sql'))) {
-        await db.query(fs.readFileSync(path.join(dir,'views.sql'),'utf8'));
-    } else {
-        const {views}=JSON.parse(fs.readFileSync(path.join(dir,'views.json')));
-        for(const [name,{definition}] of Object.entries(views)){
-            assert(/^vw_\w+$/.test(name));
-            await db.query('CREATE VIEW '+name+' AS '+definition);
-        }
+    if (database === 'postgres') {
+        await db.query(baselineViews(app));
     }
     const state=async()=> (await db.query('SELECT * FROM anchors ORDER BY id')).rows;
     const before=await state();

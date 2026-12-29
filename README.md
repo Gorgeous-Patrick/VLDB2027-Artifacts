@@ -101,7 +101,29 @@ password and stops it on exit. The comparison covers the selected component,
 business outputs, logical state and RW resets. Read [the validation notes](docs/STATUS.md)
 for scope, diagnostics and limitations.
 
-## 3. Study the full experiment
+## 3. Rebuild a database
+
+Preview the paper population offline or build a small persistent database
+on PostgreSQL 18.6. The build requires the Node dependencies above and a
+dedicated role with CREATEDB. Set PGHOST, PGPORT, PGUSER and a password
+file as described in the [database guide](docs/DATABASES.md).
+
+```sh
+python3 -B scripts/database.py plan jdrive --scale paper
+python3 -B scripts/database.py build jdrive
+python3 -B scripts/database.py verify jdrive
+```
+
+The default `quick` scale keeps the entire selected graph and adds two
+background copies. Pass `--scale paper` to build and verify the recorded
+population. Existing database names are never overwritten. To check business
+outputs on a disposable rebuilt graph, run the following after step 2.
+
+```sh
+.venv-ft/bin/python -I -B scripts/matrix.py --rebuilt --apps daytrader
+```
+
+## 4. Study the full experiment
 
 * [System source and runtime composition](docs/PROVENANCE.md)
 * [Paper crosswalk, statistics and execution protocol](docs/PAPER.md)

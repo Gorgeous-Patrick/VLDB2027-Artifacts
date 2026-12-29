@@ -8,7 +8,7 @@ The latter builds all the items below into a fresh destination.
 
 | Item | Scope | Source and archived input | Output |
 |---|---|---|---|
-| Table 2, workloads | 21 workflows on 19 databases | scripts/tables.py, workloads.csv, workloads/ and datasets/ | workloads.csv |
+| Table 2, workloads | 21 workflows on 19 databases | scripts/tables.py, workloads.csv, [database reconstruction](DATABASES.md) | workloads.csv |
 | Table 3, rewrites | 21 original and 42 comparison programs | scripts/check_dbridge.py, scripts/tables.py, baselines/, dbridge/programs.json, dbridge/sites.csv | workloads.csv and the reviewed site ledger |
 | Figure 4, RQ1 | One dynamic workflow for each application | graph-counts/replay.py, graph-counts/graph-counts.csv, scripts/plot_read_grouping.py | access-fusion |
 | Figure 5, RQ2 | 21 workflows, seven series | measurements/protocol-workflows.csv, dbridge/main-7.csv, scripts/plot_protocol_comparison.py | protocol-comparison, client-protocol-time, database-exchanges |

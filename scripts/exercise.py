@@ -1,17 +1,24 @@
 """Verify one workflow in the private local validation cluster."""
 
 from pathlib import Path
-import os, sys, json, shutil
+import os, sys, json, shutil, re
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import runtime
 
 app, mode = sys.argv[1:3]
-import re
+rebuilt = "--rebuilt" in sys.argv
+database = "postgres"
+if rebuilt:
+    from database import catalog, database_name
+    from graph_seed import seed_rows, recipe_for
+
+    family = catalog()[app]["database_id"]
+    database = database_name(family)
 
 if not __debug__ or not re.fullmatch(
-    r"postgresql://vwtest:[a-f0-9]{48}@127[.]0[.]0[.]1:[0-9]+/postgres",
+    r"postgresql://vwtest:[a-f0-9]{48}@127[.]0[.]0[.]1:[0-9]+/" + re.escape(database),
     os.environ["JAC_DB_URL"],
 ):
     raise RuntimeError("Run through matrix.py with assertions enabled")
@@ -55,17 +62,22 @@ def spawn(cls, target, **kw):
     return list(w.reports)
 
 
-ctx = enter()
-Jac.root()
-user = Root()
-Jac.save(user)
-actor = Jac.object_ref(user)
-ctx.mem.commit()
-ctx.close()
-ctx = enter(actor)
-(mapping,) = spawn(server.SuiteImport, Jac.root(), roots={"user:0": actor})
-ctx.mem.commit()
-ctx.close()
+if rebuilt:
+    _, bindings = seed_rows(family, recipe_for(family, "main"))
+    actor = bindings["main"]["actor"]
+    mapping = bindings["main"]["mapping"]
+else:
+    ctx = enter()
+    Jac.root()
+    user = Root()
+    Jac.save(user)
+    actor = Jac.object_ref(user)
+    ctx.mem.commit()
+    ctx.close()
+    ctx = enter(actor)
+    (mapping,) = spawn(server.SuiteImport, Jac.root(), roots={"user:0": actor})
+    ctx.mem.commit()
+    ctx.close()
 print("seed", len(mapping), flush=True)
 # Bulk import has just completed. Do not depend on asynchronous autovacuum.
 from jaclang.data.pgwire import PgWireConnection
@@ -77,7 +89,7 @@ db = PgWireConnection(
     password=u.password,
     host=u.hostname,
     port=u.port,
-    database="postgres",
+    database=database,
 )
 try:
     db.run("ANALYZE anchors")
@@ -87,6 +99,7 @@ ops = json.loads((path / "operations.json").read_bytes())
 import subprocess, dataclasses, asyncio
 from fixtures import build, CATALOG
 from uuid import UUID
+
 
 def normalize(x):
     if dataclasses.is_dataclass(x):
@@ -185,6 +198,7 @@ if mode == "off":
         input=json.dumps(
             dict(
                 app=app,
+                database=database,
                 actor=actor,
                 requests=list(map(js, ops)),
                 expected=expected,

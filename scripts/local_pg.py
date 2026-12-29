@@ -17,7 +17,7 @@ def main():
     pg = Path(os.environ["PG_BIN"]).resolve()
     out = ROOT / "out"
     out.mkdir(exist_ok=True)
-    app, mode = sys.argv[1:]
+    app, mode = sys.argv[1:3]
     assert app in {p.name for p in (ROOT / "workloads").iterdir() if p.is_dir()}
     ops = json.loads((ROOT / "workloads" / app / "operations.json").read_bytes())
     with tempfile.TemporaryDirectory(dir=out) as tmp:
@@ -56,8 +56,27 @@ def main():
         ctl = [pg / "pg_ctl", "-D", db, "-w", "-t", "45"]
         try:
             run(*ctl, "-l", path / "postgres.log", "start")
+            database = "postgres"
+            if "--rebuilt" in sys.argv:
+                from database import catalog, database_name
+
+                database = database_name(catalog()[app]["database_id"])
+                run(
+                    sys.executable,
+                    "-B",
+                    ROOT / "scripts/database.py",
+                    "build",
+                    app,
+                    env=dict(
+                        os.environ,
+                        PGHOST="127.0.0.1",
+                        PGPORT=str(port),
+                        PGUSER="vwtest",
+                        PGPASSWORD=password,
+                    ),
+                )
             os.environ["JAC_DB_URL"] = (
-                f"postgresql://vwtest:{password}@127.0.0.1:{port}/postgres"
+                f"postgresql://vwtest:{password}@127.0.0.1:{port}/{database}"
             )
             run(
                 sys.executable,

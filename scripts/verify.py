@@ -77,6 +77,9 @@ def check():
             path = ROOT / "baselines" / app / "dbridge" / file
             assert hashlib.sha256(path.read_bytes()).hexdigest() == digest, path
     subprocess.run([sys.executable, "-B", ROOT / "scripts/fixtures.py"], check=True)
+    subprocess.run(
+        [sys.executable, "-B", ROOT / "scripts/database.py", "check"], check=True
+    )
     subprocess.run([sys.executable, "-B", DATA / "verify.py"], check=True)
 
 

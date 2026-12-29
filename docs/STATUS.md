@@ -56,6 +56,28 @@ the paper exports and checksum list.
   Later manuscript layouts can differ.
   PDF metadata and SVG element identifiers can vary across runs.
 
+## Reconstructed database checks
+
+The separate [database workflow](DATABASES.md) was checked on PostgreSQL
+18.6. These checks supplement the native-import receipts above.
+
+* Checked the seed and replication inputs for 19 main and nine additional
+  databases against the original build records, including ordered rows,
+  clone paths, batch boundaries and exact population counts.
+* Built and independently reopened all 28 quick databases. The verifier
+  rejected a modified row. A second build with an existing name failed
+  without replacing the data.
+* Ran `scripts/matrix.py --rebuilt --modes off` across the 21 workflows
+  in two groups. All 62 registered operations passed for Jac Off and each
+  of the three JavaScript baselines, including both RW resets. Also checked
+  all three optimized modes on DayTrader and Adaptive on Atlas. Rechecked
+  the default native-import workflow on DayTrader Off.
+* No full-volume database was materialized during this verification. The
+  remaining checks are full-size execution, storage consumption on the
+  reviewer's server and two-host timing. The quick workflow checks cover
+  the main selected actors. The request-size variants were checked at the
+  data layer only.
+
 ## Limits
 
 These checks cover the registered operations, selected fixtures, single-owner
@@ -67,9 +89,9 @@ inside transactions. No HTTP transport or login behavior is asserted here.
 
 The offline release does not include original multi-gigabyte database images,
 private service identities, raw host logs or the lab-specific orchestration
-system. The selected component builders and clone layout describe the data
-model. Repeating the full two-host performance campaign requires the volume
-builder, restore and reset orchestration, timing observers and delay proxy.
+system. The [database builder](DATABASES.md) reconstructs the benchmark graph
+and indexes. Repeating the full two-host performance campaign still requires
+restore and reset orchestration, timing observers and a delay proxy.
 The recorded measurements remain the source of the paper plots. The original
 Reformulator analysis toolchain was not rerun.
 

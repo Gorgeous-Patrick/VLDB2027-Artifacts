@@ -13,6 +13,11 @@ p = argparse.ArgumentParser()
 p.add_argument("--apps", nargs="+", choices=apps, default=apps)
 modes = ["off", "base-wait", "adaptive-wait", "adaptive-one-wait"]
 p.add_argument("--modes", nargs="+", choices=modes, default=modes)
+p.add_argument(
+    "--rebuilt",
+    action="store_true",
+    help="validate a freshly rebuilt quick database instead of a native import",
+)
 opts = p.parse_args()
 (root / "out").mkdir(exist_ok=True)
 out = Path(mkdtemp(dir=root / "out", prefix="matrix-"))
@@ -24,7 +29,8 @@ for mode in opts.modes:
         log = out / (key + ".log")
         with log.open("x") as stream:
             run = subprocess.run(
-                [sys.executable, "-I", "-B", root / "scripts/local_pg.py", app, mode],
+                [sys.executable, "-I", "-B", root / "scripts/local_pg.py", app, mode]
+                + (["--rebuilt"] if opts.rebuilt else []),
                 stdout=stream,
                 stderr=subprocess.STDOUT,
             )
