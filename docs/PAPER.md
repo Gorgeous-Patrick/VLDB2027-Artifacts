@@ -47,5 +47,5 @@ observations here. Do not count those entries as independent runs. Inspect the
 
 The evidence package identifies archives by digest and includes per-workflow
 and per-process exports. Workload labels are the stable join keys. A digest
-alone cannot reconstruct an absent server log. The small local run produces
+alone cannot reconstruct an absent server log. A new two-host run produces
 no additional data points for these figures.

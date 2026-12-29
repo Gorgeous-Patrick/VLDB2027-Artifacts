@@ -44,7 +44,7 @@ origin cache, pooling and the same mode-specific overlays. The selector
 rejects conflicting settings. Use a fresh process when switching modes.
 
 The regression suite loads both versions of every profile and compares
-all 33 pre-existing RunConfig fields. The matrix repeats this check on the
+all 33 pre-existing RunConfig fields. The two-host runner repeats this check on the
 configuration actually loaded by each Jac business process. The hash check in
 `scripts/verify.py` also runs offline without importing Jac.
 
@@ -66,11 +66,16 @@ the owner-only default and calls the following hooks in the recorded order.
    pairs root resolution and transaction cleanup. Both RW programs retain
    the ordinary write path.
 
-The service launcher and telemetry are replaced by the local scripts. The
-original policy check and path assertions are implemented in runtime.py.
-The protocol_observer shim supplies an inactive trace context for correctness
-runs. It cannot measure protocol time. The local harness does not issue JWTs,
-capture timing traces or reconfigure a shared database. RunConfig accepts the
+The [two-host runner](TWO-HOST.md) uses the original native Jac CLI, user
+login, signed JWT, middleware and HTTP client. The [source manifest](../scripts/native/sources.json)
+lists original and packaged hashes. The compact observer resolves its sibling
+modules locally. The controller extracts the original login, workflow loops,
+JS client and ReadyForQuery checks from larger files. The original protocol
+observer is imported before wire_record in the business process. The inactive
+shim in overlay is used only for independent import checks. The JS services
+verify the token from the Jac login and execute the measured Sequelize code.
+
+RunConfig accepts the
 prefetch flags, wait setting, estimator and capacity. The historical TOML
 also contains topology_index and cross_root_resolve, which are outside this
 version of RunConfig. Native query caching stays enabled and origin-partitioned

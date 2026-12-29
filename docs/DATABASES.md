@@ -43,7 +43,7 @@ settings. The scripts never start or restart that server.
 
 ```sh
 npm ci --prefix baselines --ignore-scripts
-export PGHOST=127.0.0.1 PGPORT=5432 PGUSER=vwreview
+export PGHOST=192.0.2.20 PGPORT=5432 PGUSER=vwreview
 python3 -B scripts/database.py build jdrive
 python3 -B scripts/database.py verify jdrive
 ```
@@ -66,17 +66,15 @@ python3 -B scripts/database.py bindings jdrive > jdrive-bindings.json
 The output database is `vw_jdrive_paper`. The bindings file maps the actor
 and application keys to graph identifiers. They stay fixed across scales.
 Use these references to address the selected objects. No login secrets or
-precomputed query answers are required. For application tests with Jac
-installed, the following command builds a separate disposable quick graph
-and runs the correctness oracles. It leaves any persistent database alone.
+precomputed query answers are required. To run the application against a disposable copy,
+follow the [two-host guide](TWO-HOST.md) and use the same IPv4 address,
+port and role in experiment.toml. Substitute the real database address for
+the documentation address above. The lower-level builder reads PGHOST,
+PGPORT and PGUSER. The launcher supplies them automatically.
 
 ```sh
-.venv-ft/bin/python -I -B scripts/matrix.py --rebuilt --apps jdrive
+python3 -B run.py quick --app jdrive
 ```
-
-Follow the [installation steps](../README.md#2-check-the-applications-against-postgresql)
-first, including PG_BIN. Omit `--apps jdrive` to check all workflows. The
-default matrix without `--rebuilt` still exercises the native Jac importer.
 
 ## Select the study
 

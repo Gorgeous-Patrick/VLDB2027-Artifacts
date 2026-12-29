@@ -1,0 +1,98 @@
+{
+  "continuation_probe.py": {
+    "source": "reproduction/ttg-continuation-performance/continuation_probe.py",
+    "sha256": "a4da9fccb1141c2d7148f5d5da377a6f95511517e2fce06353c43f743bd8b485",
+    "source_sha256": "a4da9fccb1141c2d7148f5d5da377a6f95511517e2fce06353c43f743bd8b485"
+  },
+  "http_observer.py": {
+    "source": "reproduction/ttg-continuation-performance/http_observer.py",
+    "sha256": "47ddb5b2011a6443f5ff1ae0e71156f2aaf769990c84bc038ceebd02a293b3ba",
+    "source_sha256": "47ddb5b2011a6443f5ff1ae0e71156f2aaf769990c84bc038ceebd02a293b3ba"
+  },
+  "control_server.py": {
+    "source": "reproduction/ttg-continuation-performance/control_server.py",
+    "sha256": "98b0f7d91baa306b025a6921e3ac62f3290252894a9fd5d3ade92281e0aca365",
+    "source_sha256": "98b0f7d91baa306b025a6921e3ac62f3290252894a9fd5d3ade92281e0aca365"
+  },
+  "compact_observer.py": {
+    "source": "reproduction/ttg-background-pushdown-performance-20261115/compact_observer.py",
+    "sha256": "88850c82c65e510e2a8737ab99a6156ab8098e5c022a3752cc5f6edd94e5dde0",
+    "source_sha256": "d2907bdbc8c8a367b415dfe6f890cf615351ec816caba8b102295493b38f3b6f"
+  },
+  "background_observer.py": {
+    "source": "reproduction/ttg-background-pushdown-performance-20261115/background_observer.py",
+    "sha256": "4334c9de11598fbb1d389f69f5cbfa6b5338c5959b9b8094e4fde3f796e7ae71",
+    "source_sha256": "4334c9de11598fbb1d389f69f5cbfa6b5338c5959b9b8094e4fde3f796e7ae71"
+  },
+  "wire_observer.py": {
+    "source": "reproduction/ttg-probability-bench-20261202/wire_observer.py",
+    "sha256": "e8558f7cab601482ece83a7d64bb54724767c083702d81f934527ea9b989c77f",
+    "source_sha256": "e8558f7cab601482ece83a7d64bb54724767c083702d81f934527ea9b989c77f"
+  },
+  "wait_observer.py": {
+    "source": "reproduction/visitweave-scale-db-20261215/wait_observer.py",
+    "sha256": "a9ced15f52ba497b39ee5e763020521272912413b05ad58a713e119ad6273bdd",
+    "source_sha256": "a9ced15f52ba497b39ee5e763020521272912413b05ad58a713e119ad6273bdd"
+  },
+  "protocol_observer.py": {
+    "source": "reproduction/visitweave-scale-db-20261215/protocol_observer.py",
+    "sha256": "1c9d943417f90638ad920a6c6ecc97b34ae315cda1b87f5bb3e4e3832386a083",
+    "source_sha256": "1c9d943417f90638ad920a6c6ecc97b34ae315cda1b87f5bb3e4e3832386a083"
+  },
+  "serve.py": {
+    "source": "reproduction/ttg-complete-benchmark-20261209/serve.py",
+    "sha256": "5ec9d85c078bcf6ed9372261380a774b1ad242197a3ea2a53edcca36d260b6c6",
+    "source_sha256": "5ec9d85c078bcf6ed9372261380a774b1ad242197a3ea2a53edcca36d260b6c6"
+  },
+  "observer.py": {
+    "source": "reproduction/ttg-complete-benchmark-20261209/observer.py",
+    "sha256": "df6ad8b1c18ea5f534c8c61cec2e002d9c3b71752fbe8756b515a8f27618040a",
+    "source_sha256": "df6ad8b1c18ea5f534c8c61cec2e002d9c3b71752fbe8756b515a8f27618040a"
+  },
+  "measurement_client.py": {
+    "source": "reproduction/visitweave-gb-scaling-20261215/measurement_client.py",
+    "sha256": "b3b21adb0b29ee31b0e93609a0afe1ffb42527386b8a853fea0f89f34c2e0358",
+    "source_sha256": "b3b21adb0b29ee31b0e93609a0afe1ffb42527386b8a853fea0f89f34c2e0358"
+  },
+  "workflow.py": {
+    "source": "reproduction/visitweave-full-direct-20261214/jac_side.py (login and run_workflows) + reproduction/visitweave-large-db-rw-20261216/adapter.py (workflows)",
+    "sha256": "18fa5c2a85ce182eb0c8de2441e7242fedf6ad585802ce551b87f258f09d2fc1",
+    "source_sha256": "312a461ceeedff5ec8627853c6fd8ab50f4fa557fb0c7aac3926650211f757f6",
+    "rw_source_sha256": "c6279a2ed7497580ece929d817e629d16ba62120dbb9f1096f153827b800bdfc"
+  },
+  "ready.py": {
+    "source": "reproduction/visitweave-pair-sort-20261227/q_metrics.py (lines and summarize through wire reconstruction)",
+    "sha256": "4a857aef4f634ace9c1f0dff1ea8f5f84007b3e57f0d5569bee4c35a5c2eb026",
+    "source_sha256": "470c3fed40b507f6dfef01f81fba1ce24a3ab252b3dc999cca17fef6302897d6"
+  },
+  "visitweave-scale-db-20261215/protocol_observer.js": {
+    "source": "reproduction/visitweave-scale-db-20261215/protocol_observer.js",
+    "sha256": "61b8133052f520a24d9329b859814277a2dd2f0758a42b71e8c231c7b62c20b8",
+    "source_sha256": "61b8133052f520a24d9329b859814277a2dd2f0758a42b71e8c231c7b62c20b8"
+  },
+  "visitweave-scale-db-20261215/server.js": {
+    "source": "reproduction/visitweave-scale-db-20261215/server.js",
+    "sha256": "7265a729ce8b331f89e3ae3c89554a04f2241571f76cae44b8baf6767bbabce2",
+    "source_sha256": "7265a729ce8b331f89e3ae3c89554a04f2241571f76cae44b8baf6767bbabce2"
+  },
+  "visitweave-large-db-external-20261216/server_rw.js": {
+    "source": "reproduction/visitweave-large-db-external-20261216/server_rw.js",
+    "sha256": "be3ada28baa431821d4c709cab993a45bb4db6180dcc8e43949bed9734076cda",
+    "source_sha256": "be3ada28baa431821d4c709cab993a45bb4db6180dcc8e43949bed9734076cda"
+  },
+  "visitweave-dbridge-round2-20261228/server.js": {
+    "source": "reproduction/visitweave-dbridge-round2-20261228/server.js",
+    "sha256": "6a9bbb8f7105908e4c9de66b76f4613a5dc4afa103af91afab48394b045a2ed8",
+    "source_sha256": "6a9bbb8f7105908e4c9de66b76f4613a5dc4afa103af91afab48394b045a2ed8"
+  },
+  "js_client.py": {
+    "source": "reproduction/visitweave-large-db-external-20261216/serial_driver.py (imports, helpers and JSProcess)",
+    "sha256": "dc25e042c75af8ca9231c2541e8a3275480b3610c2b752f18a807dcae9395f2b",
+    "source_sha256": "dbe26f0b26eb9035c9a6092084f4e4e5fb6edf7454560ffdd38e2555c8496edb"
+  },
+  "jac_side.py": {
+    "source": "reproduction/visitweave-full-direct-20261214/jac_side.py (ref)",
+    "sha256": "073e58609ed8cd1cfe9e6535b1138e27bdf7476abd3e0796b2cdcb919496179f",
+    "source_sha256": "312a461ceeedff5ec8627853c6fd8ab50f4fa557fb0c7aac3926650211f757f6"
+  }
+}

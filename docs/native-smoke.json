@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-29",
+  "scope": "Two-host functional checks, PostgreSQL 18.6 with SCRAM, dedicated temporary clusters, checked restarts. No latency comparison.",
+  "phase_counts": {
+    "cold": 1,
+    "warmup": 1,
+    "evaluation": 2
+  },
+  "native_sources_sha256": "47b57e1fd8a51ab5ed6eacdd0a27f0a02126a7e736ca9f0d6ee58e4df422fc3f",
+  "primary_reference": "evidence/2026-12-28-full/measurements/protocol-workflows.csv",
+  "reference_sha256": "f0dae0959e872dd6685e75ad802cd9a6b3b19cab0c5e88476b0c909a823ff334",
+  "processes": 25,
+  "business_responses": 180,
+  "checks": [
+    {
+      "app": "jdrive_rw",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "sequelize",
+      "responses": 4,
+      "rows_sha256": "f604d91c60c0fc5550b38e7d7877d1ee9bc95a7f398be70bc283a6893c0a66f2",
+      "exchanges": 296.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        296.0
+      ]
+    },
+    {
+      "app": "jdrive_rw",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "base",
+      "responses": 4,
+      "rows_sha256": "1519d798c87b244aa596674d6e892690a261277880beed7b888f23cc460436bb",
+      "exchanges": 17.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        17.0
+      ]
+    },
+    {
+      "app": "jdrive_rw",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "base",
+      "responses": 4,
+      "rows_sha256": "d6ce13db4fe50a88b9203e5f3f129babfbf9d25ba61c7f7ec4f2c7d34f69ef61"
+    },
+    {
+      "app": "assembly_bom",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "reformulator",
+      "responses": 12,
+      "rows_sha256": "ba10f04c65d33b0b5c6098bc23a06a9f4152999791d46ad88a95d040feb96009",
+      "exchanges": 633.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        633.0
+      ]
+    },
+    {
+      "app": "assembly_bom",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 12,
+      "rows_sha256": "234f292ab35f06dfd3affa72ac285b94b4f3ed782ad606a9e08ac20a48184272",
+      "exchanges": 12.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        12.0
+      ]
+    },
+    {
+      "app": "assembly_bom",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "adaptive",
+      "responses": 12,
+      "rows_sha256": "a10f0b385e5a7bf6e51a212e2a6102f05f6cf3276a043c5bd4c005247b0b9ba0"
+    },
+    {
+      "app": "openmrs_concept_set",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "reformulator",
+      "responses": 12,
+      "rows_sha256": "e99f9e1afefbc00c49b243d111e22280563ca0c9e39e5e827ea44c1ed07385e1",
+      "exchanges": 777.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        777.0
+      ]
+    },
+    {
+      "app": "openmrs_concept_set",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 12,
+      "rows_sha256": "6e5bce3452e01157a8c73cee7e81244ce652b24d57057d603cc71e613e928dce",
+      "exchanges": 15.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        15.0
+      ]
+    },
+    {
+      "app": "openmrs_concept_set",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "adaptive",
+      "responses": 12,
+      "rows_sha256": "ab4fe09e9fa8cba87e45c84df6ade39fc4c506c76f9d4d20636f107f946cb27b"
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "sequelize",
+      "responses": 4,
+      "rows_sha256": "d319d918e72d0a1034ef5edd8be3c9e8db863a3acad069809a76db004844eda4",
+      "exchanges": 103.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        103.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "reformulator",
+      "responses": 4,
+      "rows_sha256": "83983b2072c5b44ceaad47af2180051c9dbc6f102f2956d9052ea274edafd22c",
+      "exchanges": 4.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        4.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "dbridge",
+      "responses": 4,
+      "rows_sha256": "354189c76a53bcd92b9b4d660dda89fcf68b73347219aee7cc7dfb9acaa704f9",
+      "exchanges": 3.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        3.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "off",
+      "responses": 4,
+      "rows_sha256": "92df6c8f26855296d3a6d3b0c3d65b20581af3fa0add33ee54febcbe17a6bedb",
+      "exchanges": 103.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        103.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "base",
+      "responses": 4,
+      "rows_sha256": "6e9284dd01d04bbdb27bf0907652acd58f0b6fdaa846a3272f8e4dc79787a231",
+      "exchanges": 4.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        4.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 4,
+      "rows_sha256": "67e8ce98259456a7021102f9112e943db916709c7f9670c530060f4a69267788",
+      "exchanges": 4.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        4.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "assume_one",
+      "responses": 4,
+      "rows_sha256": "a0ddccbc945d5a4e33c29b2fce6002d22557be37610ee2da37fffae73b04ca99",
+      "exchanges": 4.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        4.0
+      ]
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "off",
+      "responses": 4,
+      "rows_sha256": "215664a81974964b6434c3990223e9f44b596a0e342183236b0ebed5a10e4aef"
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "base",
+      "responses": 4,
+      "rows_sha256": "a9e89ad5ea0f069639ce4f5f695a6aff4bba201dfcd215552326a9207f0d77cf"
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "adaptive",
+      "responses": 4,
+      "rows_sha256": "1de4942d12b4cd1c977bd5eab0d7d44a4fc6b66e648f81118bd726e73dd1f417"
+    },
+    {
+      "app": "daytrader",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "assume_one",
+      "responses": 4,
+      "rows_sha256": "e5786bc0c1bf5e36daff3c0e0c4a776cbd3e28f24f5f283cd52e7c0e3f936390"
+    },
+    {
+      "app": "jdrive",
+      "study": "rtt",
+      "point": "0",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 4,
+      "rows_sha256": "4b27464553603ff29f9aafe241d09f79da862f101dab8ffa42683c1db2b939c0",
+      "exchanges": 5.0
+    },
+    {
+      "app": "jdrive",
+      "study": "rtt",
+      "point": "1",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 4,
+      "rows_sha256": "f2939d30181eff75c8f5ef97dbf650bd0ed993973bba57472e637feb6ec43696",
+      "exchanges": 5.0
+    },
+    {
+      "app": "jdrive",
+      "study": "rtt",
+      "point": "3",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 4,
+      "rows_sha256": "7372b89f6e699e1594f52f21c8780aff83276b0cb06fccc8941f0179935123bf",
+      "exchanges": 5.0
+    },
+    {
+      "app": "typo3_menu",
+      "study": "main",
+      "point": "main",
+      "metric": "protocol",
+      "mode": "adaptive",
+      "responses": 20,
+      "rows_sha256": "4b7c162acaeae106c1a41f3a59ed0c3669aa5bc54b76a11a1893a9cb02e98f32",
+      "exchanges": 43.0,
+      "archived_observations": 24,
+      "archived_counts": [
+        43.0,
+        44.0
+      ]
+    },
+    {
+      "app": "typo3_menu",
+      "study": "main",
+      "point": "main",
+      "metric": "http",
+      "mode": "adaptive",
+      "responses": 20,
+      "rows_sha256": "41092fc9f84827a55080a6868904c80fafacb4c09774344ff0818d0898429167"
+    }
+  ]
+}

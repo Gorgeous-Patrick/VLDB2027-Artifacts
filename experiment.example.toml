@@ -1,0 +1,11 @@
+# Direct SQL from the application host to the private PostgreSQL endpoint.
+host = "192.0.2.20"
+port = 5432
+user = "vwreview"
+
+# Control only. The SSH account owns a dedicated, running PostgreSQL cluster.
+# See docs/TWO-HOST.md for the required marker. Do not use a shared instance.
+[cluster]
+ssh = "pgowner@192.0.2.20"
+pgdata = "/srv/visitweave/data"
+pg_ctl = "/usr/lib/postgresql/18/bin/pg_ctl"

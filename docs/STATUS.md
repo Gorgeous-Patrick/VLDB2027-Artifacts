@@ -1,6 +1,14 @@
 # Validation and boundaries
 
-## What was checked
+## Current experiment interface
+
+Use [run.py](TWO-HOST.md) for all live experiments. The local matrix
+mentioned in the earlier checks below was retired after revision
+`92b3aa3`. Its archived receipts remain available. See the two-host guide
+for the authenticated two-host checks and the distinction between historical
+direct invocation tests and the native HTTP path used by the current runner.
+
+## Earlier checks
 
 The December 29 local verification used the selected components of the
 December 28 workloads. See [the mode-by-mode receipts](checks.json),
@@ -67,7 +75,7 @@ The separate [database workflow](DATABASES.md) was checked on PostgreSQL
 * Built and independently reopened all 28 quick databases. The verifier
   rejected a modified row. A second build with an existing name failed
   without replacing the data.
-* Ran `scripts/matrix.py --rebuilt --modes off` across the 21 workflows
+* Ran the former rebuilt Off matrix across the 21 workflows
   in two groups. All 62 registered operations passed for Jac Off and each
   of the three JavaScript baselines, including both RW resets. Also checked
   all three optimized modes on DayTrader and Adaptive on Atlas. Rechecked
@@ -83,22 +91,21 @@ The separate [database workflow](DATABASES.md) was checked on PostgreSQL
 These checks cover the registered operations, selected fixtures, single-owner
 policy and one local execution per mode. They do not prove equivalence for
 arbitrary inputs, concurrent writers, multi-tenant authorization or every
-possible learned state. Jac calls use the native runtime with an explicit
-actor and fresh request contexts. JS calls invoke the business functions
-inside transactions. No HTTP transport or login behavior is asserted here.
+possible learned state. The earlier local checks supplied an explicit actor
+and tested business functions. They provide no HTTP or login evidence.
+The current launcher exercises login and middleware in separate live tests.
 
 The offline release does not include original multi-gigabyte database images,
 private service identities, raw host logs or the lab-specific orchestration
-system. The [database builder](DATABASES.md) reconstructs the benchmark graph
-and indexes. Repeating the full two-host performance campaign still requires
-restore and reset orchestration, timing observers and a delay proxy.
+system. The [database builder](DATABASES.md) and two-host runner supply graph
+reconstruction, working copies, client observers and a stream delay relay.
 The recorded measurements remain the source of the paper plots. The original
 Reformulator analysis toolchain was not rerun.
 
 For a permission error creating sockets, run on a host where an unprivileged
 user may bind loopback. For an import error, check that the checkout has not
 moved since installing the venv. For a slow initial run, allow the compiler
-cache to populate. Inspect the individual log files named by scripts/matrix.py
+cache to populate. Inspect worker.log in each process directory
 for a nonzero exit. A warning in ttg_access_plan.py about a return inside
 finally is inherited from the pinned source. It does not imply a failed check.
 
@@ -129,6 +136,5 @@ done
 ```
 
 Run the README setup in each copy and use
-`scripts/matrix.py --apps contao_navigation typo3_menu` with the local
-free-threaded interpreter. The old files intentionally fail the current
+`python3 -B run.py quick --app contao_navigation typo3_menu` with the two-host configuration. The old files intentionally fail the current
 source checksum check, so run the offline integrity check before substitution.
