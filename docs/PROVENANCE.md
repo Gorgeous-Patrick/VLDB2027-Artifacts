@@ -4,8 +4,8 @@ The formal December 28 controller used a frozen Jac tree identified by
 `ac94e56a7b44c01809ef97f58591aad6161793d78c01dc800b609d9ef3f297b2`
 (the source manifest SHA-256). Its source label c470832b predates the
 e1ce9e385 checkpoint. Neither revision alone describes the execution.
-Six files differ from the later commit. The artifact takes file bytes
-directly from the snapshot. Of 2,307 manifest entries, 2,306 are present.
+Six files differ from the later commit. Of 2,307 snapshot entries, 2,306
+paths are present. Two have the configuration-only update described below.
 The excluded executable is the bundled Bun client binary, unused by the
 Python backend and the Node workloads. This release does not build the UI.
 
@@ -17,6 +17,36 @@ We keep that module from the snapshot and place the three new modules in
 the same directory. The checks in scripts/verify.py reconstruct the original
 directory literals in pair_overlay.py and declared_install.py before checking
 the overlay hashes. No SQL templates or decisions are changed by relocation.
+
+## Configuration profiles
+
+The December 28 measurements used the explicit profiles in
+[recorded-modes](../experiments/recorded-modes). Their original hashes
+remain in [run.json](run.json). For the complete pre-selector checkout,
+use Git revision `5886a391a890ece4e15cfaf56694a8e8c03a6f86`.
+The evaluation data and plotting inputs are unchanged.
+
+The December 29 configuration check used two updated Jac files,
+`jac/jaclang/project/config.jac` and
+`jac/jaclang/project/impl/config.impl.jac`. This checkout uses those
+same files. Their hashes appear in [runtime.sha256](runtime.sha256).
+The [short profiles](../experiments/modes) select a preset at configuration
+load time. The compiler, worker and SQL paths still consume the same settings.
+The legacy explicit settings remain available when the selector is absent.
+The two legacy keys `topology_index` and `cross_root_resolve` in the original
+TOMLs are outside RunConfig and had no effect on its fields.
+
+Each preset sets a 16,384 limit and one thread worker. Off disables
+prefetch and block waits. All three enabled presets use fused background
+SQL with block waits. Only Adaptive and Assume One enable region prediction.
+The launcher keeps owner-only access, the default query cache, no extra
+origin cache, pooling and the same mode-specific overlays. The selector
+rejects conflicting settings. Use a fresh process when switching modes.
+
+The regression suite loads both versions of every profile and compares
+all 33 pre-existing RunConfig fields. The matrix repeats this check on the
+configuration actually loaded by each Jac business process. The hash check in
+`scripts/verify.py` also runs offline without importing Jac.
 
 ## One business process
 

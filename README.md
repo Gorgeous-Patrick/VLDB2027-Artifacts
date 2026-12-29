@@ -6,7 +6,8 @@ continuations. Adaptive estimates execution counts at runtime to decide how far 
 prefetch. Assume One uses the same mechanism with a constant estimate.
 
 This checkout accompanies the **December 28 evaluation**. It includes the
-[measurements](evidence/2026-12-28-full/README.md), the frozen compiler and runtime,
+[measurements](evidence/2026-12-28-full/README.md), the compiler and runtime
+with a [compact configuration selector](docs/PROVENANCE.md#configuration-profiles),
 21 application workflows, and three executable JavaScript baselines per workflow.
 The [evaluation map](docs/PAPER.md) connects each result to its data and code.
 
@@ -54,7 +55,8 @@ node scripts/check_apps.js
 Set PG_BIN directly if pg_config is absent. The venv links this checkout's
 Jac sources. It needs no PyPI distribution of Jac. Recreate it if you move
 the checkout. The smoke test checks 14 SQL cases in a rolled-back transaction.
-The matrix runner verifies an entire workflow in each selected Jac mode.
+The matrix runner compares the resolved Jac settings with the recorded
+experiment profile and verifies an entire workflow in each selected Jac mode.
 Selecting Off also runs Sequelize, Reformulator and the DBridge reproduction
 against the same seeded graph. Use the full matrix to check all 147 combinations.
 
@@ -63,8 +65,29 @@ against the same seeded graph. Use the full matrix to check all 147 combinations
 ```
 
 Logs and checks.jsonl go to a fresh directory printed on startup. To inspect
-one mode, add e.g. `--apps openmrs_concept_set --modes base-wait`. The CLI
-mode names are off, base-wait (VW Block), adaptive-wait and adaptive-one-wait.
+one mode, add e.g. `--apps openmrs_concept_set --modes base-wait`.
+
+### Choose a Jac mode
+
+The matrix selects a [profile](experiments/modes) and its matching runtime
+hooks together. For example, the Adaptive profile contains just
+
+```toml
+[run]
+visitweave = "adaptive"
+```
+
+| Matrix CLI mode | TOML selector | Behavior |
+|---|---|---|
+| `off` | `off` | Native Jac reads |
+| `base-wait` | `base` | SQL blocks with the wait point |
+| `adaptive-wait` | `adaptive` | SQL regions with learned counts |
+| `adaptive-one-wait` | `assume_one` | SQL regions with a constant count of one |
+
+Use one selector per process. Do not mix it with individual prefetch settings.
+Use the matrix CLI for the complete evaluation environment, including the
+post4 and Atlas hooks. A TOML selector alone does not install those hooks.
+
 To check the recorded results of a complete local matrix, substitute its
 printed directory for RUN below. If you split the run by mode, pass all
 four directories to the same command.

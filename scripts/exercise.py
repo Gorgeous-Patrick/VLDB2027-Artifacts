@@ -31,6 +31,7 @@ from jaclang.runtime.archetype import Root
 from jaclang.project.config import get_config
 import server
 
+runtime.verify_mode(mode, get_config().run)
 print("config", str(get_config().run.prefetching))
 
 
@@ -83,15 +84,9 @@ try:
 finally:
     db.close()
 ops = json.loads((path / "operations.json").read_bytes())
-import subprocess, dataclasses, asyncio, tomllib
+import subprocess, dataclasses, asyncio
 from fixtures import build, CATALOG
 from uuid import UUID
-
-for k, v in tomllib.loads((path / "jac.toml").read_text())["run"].items():
-    if k in ("topology_index", "cross_root_resolve"):
-        continue  # Legacy TOML keys outside RunConfig
-    assert getattr(get_config().run, k) == v, (k, v, getattr(get_config().run, k))
-
 
 def normalize(x):
     if dataclasses.is_dataclass(x):

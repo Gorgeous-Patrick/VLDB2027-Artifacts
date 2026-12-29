@@ -1,7 +1,7 @@
 """Offline integrity, per-workload and numerical checks for this release."""
 
 from pathlib import Path
-import json, hashlib, subprocess, sys
+import json, hashlib, subprocess, sys, tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "evidence/2026-12-28-full"
@@ -19,6 +19,18 @@ def check():
             )
         print(name, len(lines), "verified")
     run = json.loads((ROOT / "docs/run.json").read_text())
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import runtime
+
+    assert set(run["modes"]) == set(runtime.MODES)
+    for name, digest in run["modes"].items():
+        original = ROOT / "experiments/recorded-modes" / (name + ".toml")
+        compact = ROOT / "experiments/modes" / original.name
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == digest, name
+        assert tomllib.loads(compact.read_text()) == {
+            "run": {"visitweave": runtime.SELECTORS[name]}
+        }, name
+    print("Verified four compact selectors and four recorded profiles")
     checks = json.loads((ROOT / "docs/checks.json").read_text())
     assert (
         hashlib.sha256((DATA / "SHA256SUMS").read_bytes()).hexdigest()
@@ -44,7 +56,6 @@ def check():
                 b"parents[2] / 'jac-ttg/jac/jaclang/runtime'",
             )
         assert hashlib.sha256(code).hexdigest() == digest, name
-    sys.path.insert(0, str(ROOT / "scripts"))
     import tables
 
     cases = tables.build()

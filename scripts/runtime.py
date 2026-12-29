@@ -21,7 +21,28 @@ FLAGS = dict(
 )
 
 
-MODES = ("off", "base-wait", "adaptive-wait", "adaptive-one-wait")
+SELECTORS = {
+    "off": "off",
+    "base-wait": "base",
+    "adaptive-wait": "adaptive",
+    "adaptive-one-wait": "assume_one",
+}
+MODES = tuple(SELECTORS)
+
+
+def verify_mode(mode, run):
+    """Compare every effective RunConfig field with the measured profile."""
+    from dataclasses import asdict
+    from jaclang.project.config import JacConfig
+
+    path = ROOT / "experiments/recorded-modes" / (mode + ".toml")
+    expected = asdict(JacConfig.load(path).run)
+    actual = asdict(run)
+    assert expected.pop("visitweave") == ""
+    assert actual.pop("visitweave") == SELECTORS[mode]
+    assert actual == expected, [
+        k for k in actual.keys() | expected.keys() if actual.get(k) != expected.get(k)
+    ]
 
 
 def install(emit=lambda event: None, *, mode="off", rw=False, receipts=None):

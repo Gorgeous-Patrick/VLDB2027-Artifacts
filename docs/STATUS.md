@@ -17,10 +17,15 @@ the paper exports and checksum list.
   source directories. Regenerated the DBridge selection from the frozen rules
   and verified 122 sites and all 21 staged programs against the measured locks.
 * Installed the local Jac source into a fresh 3.14t environment. Compiled
-  all 21 business modules. Ran 56 regression tests and 14 SQL checks on
+  all 21 business modules. Ran 62 regression tests and 14 SQL checks on
   PostgreSQL 18.6. An older test supplied an extra actor_text parameter to
   an owner-only template. The test now binds that parameter only for full
   ACL mode. The foreign-target visibility assertion remains in place.
+* Compared each [compact mode](../experiments/modes) with the corresponding
+  [December 28 profile](../experiments/recorded-modes). All 33 existing
+  RunConfig fields matched for all four modes. The six selector tests cover
+  profile equality, fixed settings, inheritance and file merges, conflicts,
+  legacy configuration and the settings received by the worker.
 * Ran the matrix on 21 applications, four Jac modes and three JS arms.
   The 84 Jac and 63 JS workflows cover 62 operations per mode, 434 operation
   comparisons in total. These are correctness checks, with no timed repetitions.
@@ -46,7 +51,9 @@ the paper exports and checksum list.
   archived measurements or add an index.
 * Replayed 1,711 archived receipts, including 147 primary protocol groups
   and 162 sensitivity groups. With Matplotlib 3.10.5 the seven PNG files
-  and the generated E2E LaTeX table match the paper checkout byte for byte.
+  and the generated E2E LaTeX table match paper revision
+  `0e2aaf64b960eff3c7047f5d4c907968c05155fc` byte for byte.
+  Later manuscript layouts can differ.
   PDF metadata and SVG element identifiers can vary across runs.
 
 ## Limits

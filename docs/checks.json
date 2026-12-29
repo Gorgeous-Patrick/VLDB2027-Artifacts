@@ -1,7 +1,7 @@
 {
   "scope": "Selected components, local PostgreSQL, one workflow per arm",
-  "inputs_sha256": "cb2abc18210b965103e82ae6f13eb8aa332e6dbd67edfd0fc39cbe52c6c8c9b4",
-  "runtime_sha256": "5361ad62c58330982898b2d42772a302aa64c812f974fa0bd4aacd345b0d36f0",
+  "inputs_sha256": "f9d958ceb9ed43467a38a0eb68a64ab0d45141b5997465c48b1048088d822d22",
+  "runtime_sha256": "6aab3a580406401400c4d16d3832712d145e62981502c843ef42f11ac32e8b59",
   "js_checked_with_off": [
     "sequelize",
     "reformulator",
