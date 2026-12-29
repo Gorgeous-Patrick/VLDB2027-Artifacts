@@ -1,0 +1,134 @@
+{
+  "previous_source_commit": "a96428795f75591ce2d18e46fef5cb7c58e036ea",
+  "scope": "Only server.jac varies. Both use the December 28 runtime and the same expected business reports.",
+  "runs": [
+    {
+      "variant": "pre-projection",
+      "app": "contao_navigation",
+      "mode": "off",
+      "server_sha256": "57ca7908816d331de785924e48f8bc622264e9aa3e23bbf8d0fd96eb2ab599d5",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "typo3_menu",
+      "mode": "off",
+      "server_sha256": "372eaa0df2796d0cee90dd855867c1e7d1ea4500127492a60028e682544c7d33",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "contao_navigation",
+      "mode": "base-wait",
+      "server_sha256": "57ca7908816d331de785924e48f8bc622264e9aa3e23bbf8d0fd96eb2ab599d5",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "typo3_menu",
+      "mode": "base-wait",
+      "server_sha256": "372eaa0df2796d0cee90dd855867c1e7d1ea4500127492a60028e682544c7d33",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "contao_navigation",
+      "mode": "adaptive-wait",
+      "server_sha256": "57ca7908816d331de785924e48f8bc622264e9aa3e23bbf8d0fd96eb2ab599d5",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "typo3_menu",
+      "mode": "adaptive-wait",
+      "server_sha256": "372eaa0df2796d0cee90dd855867c1e7d1ea4500127492a60028e682544c7d33",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "contao_navigation",
+      "mode": "adaptive-one-wait",
+      "server_sha256": "57ca7908816d331de785924e48f8bc622264e9aa3e23bbf8d0fd96eb2ab599d5",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "pre-projection",
+      "app": "typo3_menu",
+      "mode": "adaptive-one-wait",
+      "server_sha256": "372eaa0df2796d0cee90dd855867c1e7d1ea4500127492a60028e682544c7d33",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "contao_navigation",
+      "mode": "off",
+      "server_sha256": "373de1b3677398eeb8864a9a690c707a16aa14b2b326fdc2d3ef88fa6c0b811e",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "typo3_menu",
+      "mode": "off",
+      "server_sha256": "b15cda6a3c73647f51389a3147d08541b9255bf4baf18345b7f28b2b9b26f727",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "contao_navigation",
+      "mode": "base-wait",
+      "server_sha256": "373de1b3677398eeb8864a9a690c707a16aa14b2b326fdc2d3ef88fa6c0b811e",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "typo3_menu",
+      "mode": "base-wait",
+      "server_sha256": "b15cda6a3c73647f51389a3147d08541b9255bf4baf18345b7f28b2b9b26f727",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "contao_navigation",
+      "mode": "adaptive-wait",
+      "server_sha256": "373de1b3677398eeb8864a9a690c707a16aa14b2b326fdc2d3ef88fa6c0b811e",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "typo3_menu",
+      "mode": "adaptive-wait",
+      "server_sha256": "b15cda6a3c73647f51389a3147d08541b9255bf4baf18345b7f28b2b9b26f727",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "contao_navigation",
+      "mode": "adaptive-one-wait",
+      "server_sha256": "373de1b3677398eeb8864a9a690c707a16aa14b2b326fdc2d3ef88fa6c0b811e",
+      "operations": 5,
+      "matched_oracle": true
+    },
+    {
+      "variant": "clean",
+      "app": "typo3_menu",
+      "mode": "adaptive-one-wait",
+      "server_sha256": "b15cda6a3c73647f51389a3147d08541b9255bf4baf18345b7f28b2b9b26f727",
+      "operations": 5,
+      "matched_oracle": true
+    }
+  ]
+}

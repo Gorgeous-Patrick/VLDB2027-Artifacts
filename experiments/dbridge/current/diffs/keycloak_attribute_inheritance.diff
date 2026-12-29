@@ -1,0 +1,10 @@
+--- keycloak_attribute_inheritance/sequelize/business.js
++++ keycloak_attribute_inheritance/dbridge/business.js
+@@ -31,6 +31,7 @@
+     return values;
+   }
+   const attributes = await Attribute.findAll({
++    attributes: ['key', 'value'],
+     where: {parent_id: user.id, owner_id: actor, name: input.attribute_name},
+     order: [['position', 'ASC']],
+   });

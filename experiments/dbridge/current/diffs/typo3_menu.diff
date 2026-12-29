@@ -1,0 +1,24 @@
+--- typo3_menu/sequelize/business.js
++++ typo3_menu/dbridge/business.js
+@@ -1,4 +1,5 @@
+ 'use strict';
++const {col, fn} = require('sequelize');
+ const {Page, Child, Parent} = require('./models');
+ 
+ async function workflow(actor, input) {
+@@ -24,10 +25,12 @@
+       where: {owner_id: actor, origin: here.id, enabled: true}, order: [['position','ASC']]});
+     const branches = new Set();
+     if (input.show_substate && children.length) {
+-      const grandchildren = await Child.findAll({
++      const keys = await Child.findAll({
++        attributes: [[fn('DISTINCT', col('parent_id')), 'parent_id']],
+         where: {owner_id: actor, origin: children.map(c => c.id), enabled: true},
+-        order: [['position','ASC']]});
+-      for (const child of grandchildren) branches.add(child.parent_id);
++        raw: true,
++      });
++      for (const row of keys) branches.add(row.parent_id);
+     }
+     for (const child of children) await display(child, level + 1, input.show_substate ? branches.has(child.key) : undefined);
+   }

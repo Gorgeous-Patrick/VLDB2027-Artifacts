@@ -1,1 +1,11 @@
-/results/** -text
+/baselines/** -text
+/experiments/** -text
+/workloads/** -text
+/jac/** -text
+/overlay/** -text
+/datasets/** -text
+/evidence/** -text
+/docs/*.sha256 -text
+# Keep archived patch context and the frozen module byte-exact.
+/experiments/dbridge/**/*.diff whitespace=-blank-at-eol
+/overlay/pair_lane.py whitespace=-blank-at-eof

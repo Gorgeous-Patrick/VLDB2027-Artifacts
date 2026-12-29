@@ -1,0 +1,360 @@
+{
+  "assembly_bom": {
+    "files": {
+      "sequelize/business.js": "72110621b211049c565435ed8b32a4ce882ab191cfd8ada087099d96ce2efa86",
+      "sequelize/models/index.js": "760ef68b403e9ad8171d1cf459ecb121cc9ed88edcff807ce06f59b2a22b08cf",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "92e0d4a8da2e55cc99f994bdb28869a88b8c998b16b2bc5398826b1dbbbd8fd0"
+    },
+    "program": "d708912a920d6e8d2cd979aaedc3dea4cc11f91326a5e3d0b9a9a3c9b5051b40",
+    "diff": "79b018733eab947945036ac4d3657b3dcb46cdf55ce8b42811cbb7993a8fc226",
+    "sites": {
+      "keep": 3,
+      "batch": 2
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/assembly_bom/business.js"
+  },
+  "atlas_lineage": {
+    "files": {
+      "sequelize/business.js": "2abc31ce1da93e9994d1e6d4631c8f0031b81a07a6f59cf6069d4030779d528c",
+      "sequelize/models/index.js": "c67a2b32e296cfd612185d26c5179572455764b9c8872010549e13f2e3838c8b",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "f55fe6aaf29e9e1873425b23d8fa85dafabdf72d863f526308f8fe86decf368f"
+    },
+    "program": "2abc31ce1da93e9994d1e6d4631c8f0031b81a07a6f59cf6069d4030779d528c",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sites": {
+      "keep": 3
+    },
+    "entry": "workflow",
+    "decision": "unchanged",
+    "path": "programs/atlas_lineage/business.js"
+  },
+  "clinical_rounds": {
+    "files": {
+      "sequelize/business.js": "d28d020c6241418c3e8f3a080179b1af48d977179f8c8e67b28b409b0b7d7af0",
+      "sequelize/models/index.js": "7ca2eb2789c772e7e5ebd635acfd3da5a501040b084bf3424951a51d6fe29e77",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "8042c0cdcfe1cb9e9503a99e5f660ca427908339b9ad68d9885afd57b469d21e"
+    },
+    "program": "a4f6fc7b53b7ae888580ce4fdf6c27f145b4fa25a35916fac8f9a04b2a6cfaf5",
+    "diff": "5680fc7203b95a4f9824a987178f5da4df9aff4e1eda8f0b05630ec5b58c4b8f",
+    "sites": {
+      "keep": 6,
+      "batch": 6
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/clinical_rounds/business.js"
+  },
+  "contao_navigation": {
+    "files": {
+      "sequelize/business.js": "f70cbedab9e88d2f238dd37723d42a43f5e93f56cd4c3d63e52561d2d25c4694",
+      "sequelize/models/index.js": "dbe1fc301b373be0ab2c514ff426c255dd63ef00b47284ebd2ad40118b930ff9",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.json": "291ecb6183ad29f2e31c13c4f2849816142b7a2ce95a949739753d18c55c33a0"
+    },
+    "program": "403c1063acc7d08697eac0bf745e29339de63de046cbcd935d097dcfe29ba6e4",
+    "diff": "c1a46d5fef8f421d8730a1d34bcd98766ff1c0d03a0a768cd8fffc5ac1bf0dde",
+    "sites": {
+      "keep": 3,
+      "T2 + T1.2": 1
+    },
+    "entry": "workflow",
+    "decision": "local-set",
+    "path": "current/programs/contao_navigation/business.js"
+  },
+  "curriculum_modules": {
+    "files": {
+      "sequelize/business.js": "271c12ca25d54be426e8737890fe5925e5fcd59beae52c157de7c9276342f8c6",
+      "sequelize/models/index.js": "da60d08632d127a607a4d9949d65aaea9b7cc25cc61ac0c62fb78250a4b17441",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "f33d25352072b5c1dd83736a82f1ef95b61f7685f91f7a4c34784dedec140f70"
+    },
+    "program": "871fe348d13283d260c3328fd72476595b9695302d95eecb3d5f76588ac7a889",
+    "diff": "5b53e8de3b7967724860af4b8f9d5252b09fa04968894afed21026f923982d56",
+    "sites": {
+      "keep": 4,
+      "batch": 3
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/curriculum_modules/business.js"
+  },
+  "daytrader": {
+    "files": {
+      "sequelize/business.js": "81731fe352c2a6c046b7f911bc994c1345af86a04c0862b1f3b25f81813dfcf6",
+      "sequelize/models/index.js": "85a774589b8469899d389ee703183ac5cd445a084c801123d85476dacab97fd8",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "9316d845a3eb7790314c64e2895742a6bf0a49e3d67058aa67d15ac141e81434"
+    },
+    "program": "4c85027ba617fca160dc308ea7f078b4fcd506d15070984a9ed8ecaf75382af4",
+    "diff": "c767528186177889791f521d910b4d86a551a6fd21ea1572f7473da098746cb5",
+    "sites": {
+      "producer": 1,
+      "consumer": 1
+    },
+    "entry": "portfolio",
+    "decision": "local-combine",
+    "path": "programs/daytrader/business.js"
+  },
+  "energy_distribution": {
+    "files": {
+      "sequelize/business.js": "5baeb85709e603e6ea6d6b0d38a7792d874da07dfcaeb924c6c8690ffda1be43",
+      "sequelize/models/index.js": "7bc88ef31b8291aac697301e04750729b1cfb7fd2ea2ea966a0ffd290985e346",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "32976b0b9cf66d53233034f37814567d70115159a46436a2f8a36c35587ea2e9"
+    },
+    "program": "00106e0fc214dfb89e3449987d54da3c6f535ac8c2c0a97dbe28345970d18cf0",
+    "diff": "adb9047c541629cf60e59cec2a85bbd900ff5a5b60986a0f6c062d9b8c864402",
+    "sites": {
+      "keep": 4,
+      "batch": 3
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/energy_distribution/business.js"
+  },
+  "erpnext_cost_rollup": {
+    "files": {
+      "sequelize/business.js": "f61fdfa27adbea098ae31716a883b6d3b433a1fdc827dcc2e5bc44a2bd074f87",
+      "sequelize/models/index.js": "72e8e07c1232ac10414177d1179699b7dbc336354966e998efbc45c0065bebe4",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "e766950b55eb2b4fa983189d9b2fe4acc6a1a96b66be12ae9a8d85b9593f2f8b"
+    },
+    "program": "ad2184751cb497a7b5cf2fa4bec8d27250a8a9fdbd12cf2c4ac80179248aee77",
+    "diff": "4fb8ba33b870e884daa2e2f00d2a810dc1fadb8f2dd5968b7be0f92b6c3fa600",
+    "sites": {
+      "keep": 1,
+      "producer": 1,
+      "consumer": 1
+    },
+    "entry": "workflow",
+    "decision": "local-combine",
+    "path": "programs/erpnext_cost_rollup/business.js"
+  },
+  "escalation_org": {
+    "files": {
+      "sequelize/business.js": "1a0d23399132be50cf9f5376c9f5014ec32b35d6897a9130e3dd5cf4edc23c25",
+      "sequelize/models/index.js": "6d8b5b8b751c99a53e85e51af5c5bf740b5fb60b3780ab052be2d8d47e6ce26d",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "0a0d309c44f33529b5aa65e47986bccf997fae608dfea6ef0995ff946c61b211"
+    },
+    "program": "2acfacc27c262e110ff9c9e290a58d92c004a7fa23afe8aaf06cf3bf445e9a72",
+    "diff": "1c9772f298f44eaa4daff3a7f2f09351c1f4a4cf15e3f32090861e185b910a5a",
+    "sites": {
+      "keep": 3,
+      "batch": 2
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/escalation_org/business.js"
+  },
+  "incident_causality": {
+    "files": {
+      "sequelize/business.js": "53fbdd5de8e3205e70a261ea595e7104f9c488e988b8ccfbb3e1a7f2c304ece3",
+      "sequelize/models/index.js": "6f8e0997c0fb522c54c78507b2dcaf6b2781cd49c3ad89daf02b5c9fa4fd1620",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "c8a9f2fe4ad2254efb6eff65bf1f960fdc6d5e59c22a3eacc540324c8d45fa03"
+    },
+    "program": "d9e2527d571640043763559e3f3bc0406b388d544feeedc7ef7927a1e32af083",
+    "diff": "af67bace24e49d769acd8d6d1cd5b0428bac98bd76b7bc34ec3ebd017b2a9607",
+    "sites": {
+      "keep": 6,
+      "batch": 10
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/incident_causality/business.js"
+  },
+  "jdrive": {
+    "files": {
+      "sequelize/business.js": "5c84e7222355fa9180ca050b0cc1ae5917dba94fd2798e9044cefb8ac34c788f",
+      "sequelize/models/index.js": "8e46b2eea7a5eb196d707a8cffa39413c691d17a6f763ffa9caeb68039efddf1",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "9316d845a3eb7790314c64e2895742a6bf0a49e3d67058aa67d15ac141e81434"
+    },
+    "program": "5c84e7222355fa9180ca050b0cc1ae5917dba94fd2798e9044cefb8ac34c788f",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sites": {
+      "keep": 2
+    },
+    "entry": "tree",
+    "decision": "unchanged",
+    "path": "programs/jdrive/business.js"
+  },
+  "jdrive_rw": {
+    "files": {
+      "sequelize/business.js": "88797bf62ababbd0c9ffbe03f0c2a3a20bf2eb72c9db8483511cb6365d1e960a",
+      "sequelize/models/index.js": "8e46b2eea7a5eb196d707a8cffa39413c691d17a6f763ffa9caeb68039efddf1",
+      "sequelize/models/rw_anchor.js": "62eb4a5b2375425b51b46f39a77a9970c66e8c3157d6b01f7768332dfcc649de",
+      "sequelize/mutation.js": "d534ff0b47e191d3e4407a3b4bd9e295fd30a8945cc77e198ef257e8a9803fdc",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "9316d845a3eb7790314c64e2895742a6bf0a49e3d67058aa67d15ac141e81434"
+    },
+    "program": "88797bf62ababbd0c9ffbe03f0c2a3a20bf2eb72c9db8483511cb6365d1e960a",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sites": {
+      "keep": 4
+    },
+    "entry": "readWrite",
+    "decision": "unchanged",
+    "path": "programs/jdrive_rw/business.js"
+  },
+  "keycloak_attribute_inheritance": {
+    "files": {
+      "sequelize/business.js": "b55c2bd9d2b8fa720a0a4feae1f171d6410e18d86f43f6887eeb47689bb3611c",
+      "sequelize/models/index.js": "8c7c1bf73bf2c56b61d18ca09dfcf36b02bc6fac506293cbe3f1842a50548406",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "27a1d8c3d452c65c6e39b113bd1e088204b39388a92cdbc4918cf2f09d5d80eb"
+    },
+    "program": "42cd4d4b320ffd3b4767a4b753db29a5ff35a1c2aa964bdc6ef247fba7132336",
+    "diff": "32dfe6ff57da894de82baab3f3239cf8276fcf675c1e616c27edbee33fbcc4e7",
+    "sites": {
+      "keep": 4,
+      "projection": 1
+    },
+    "entry": "workflow",
+    "decision": "local-projection",
+    "path": "current/programs/keycloak_attribute_inheritance/business.js"
+  },
+  "legal_evidence": {
+    "files": {
+      "sequelize/business.js": "fafda816b99e7d89d2f5f4cfd3711f598904ffcc00082519bd9aa030d2a81a04",
+      "sequelize/models/index.js": "23b65481fcfe630d1de361c62c72e0cfaa1fee1020be22e7e4fd0d8f60f1ccf3",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "1e93d7d4f953e28e16a8c452e25b7f58d08ee84a2fd6a3533a984317f088979d"
+    },
+    "program": "f64c5471004d34673e5aa659c9f1ff29e4e8cbbd7d55337c4db780ab1351f90b",
+    "diff": "1b239cf0413adcea01e93022967107e27cbd6f56a936e842f9d8658804783260",
+    "sites": {
+      "keep": 5,
+      "batch": 4
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/legal_evidence/business.js"
+  },
+  "network_faults": {
+    "files": {
+      "sequelize/business.js": "6f896b7d2cd480bcb84078e6dec23a99d1a8766836caf1e96a70d1da229e03fb",
+      "sequelize/models/index.js": "346967cd114b52954111891a5bae7b145d427000d3deb3b03b72e9ec7af5c3b5",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "4c2605dffae6a053a83bce0c8ed5b457f2ee27c5454287569a93de0f54423007"
+    },
+    "program": "cf88bc7fb5ccfc38f2f2e55ffd75d5bb0028ce95270e7b9f3b45b8e2e8553d62",
+    "diff": "cbc6e5b5997da78a082c8476acd3cdbe6ae0c889ef1e163c35e0ab5b91ab0193",
+    "sites": {
+      "keep": 5,
+      "batch": 4
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/network_faults/business.js"
+  },
+  "openfga_check": {
+    "files": {
+      "sequelize/business.js": "053e4666e2309673bcb9ad6604e5d7233d026d0050712db17fafebfb4f69934b",
+      "sequelize/models/index.js": "c80c4dd53861567d34337c0b0e427f42640ff37dbea145ee8232f83abc272f12",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "2bf297839c7f1aef27c567b74b5275d180c96eb09f58f2983d27936d1c13f9dd"
+    },
+    "program": "053e4666e2309673bcb9ad6604e5d7233d026d0050712db17fafebfb4f69934b",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sites": {
+      "keep": 4
+    },
+    "entry": "workflow",
+    "decision": "unchanged",
+    "path": "programs/openfga_check/business.js"
+  },
+  "openfga_rw": {
+    "files": {
+      "sequelize/business.js": "72d9afea7bf7b4587bd2a0a8bdf119c2a278ac8de9566b0df5a3aae00a013193",
+      "sequelize/models/index.js": "c80c4dd53861567d34337c0b0e427f42640ff37dbea145ee8232f83abc272f12",
+      "sequelize/models/rw_anchor.js": "62eb4a5b2375425b51b46f39a77a9970c66e8c3157d6b01f7768332dfcc649de",
+      "sequelize/mutation.js": "d534ff0b47e191d3e4407a3b4bd9e295fd30a8945cc77e198ef257e8a9803fdc",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "2bf297839c7f1aef27c567b74b5275d180c96eb09f58f2983d27936d1c13f9dd"
+    },
+    "program": "72d9afea7bf7b4587bd2a0a8bdf119c2a278ac8de9566b0df5a3aae00a013193",
+    "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sites": {
+      "keep": 6
+    },
+    "entry": "readWrite",
+    "decision": "unchanged",
+    "path": "programs/openfga_rw/business.js"
+  },
+  "openmrs_concept_set": {
+    "files": {
+      "sequelize/business.js": "5bb20612bde56a263c56942171f90354316dcb6afb3527e3e5b0b7fa40c20e05",
+      "sequelize/models/index.js": "8bf0a82144bb98372f8845e93c1eac6879fd977c58462d3008d543b577d5932a",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "039bc19da3eb8723efc1a5ee633d0721f2faee1f5bd438c828a2230736ddea60"
+    },
+    "program": "612ec2dadc3afa566b1328c7923f7285d8a723d9e67c60423fedcf2d343fd8b2",
+    "diff": "0a08aa6dbaa32ff93919fcfec481a8426539d01aa8741cc87fdd11367074ab60",
+    "sites": {
+      "keep": 1,
+      "producer": 1,
+      "consumer": 1
+    },
+    "entry": "workflow",
+    "decision": "local-combine",
+    "path": "programs/openmrs_concept_set/business.js"
+  },
+  "supply_provenance": {
+    "files": {
+      "sequelize/business.js": "691a13bd4af8eb539457329a4647e3071a22d34b88c06fa08b09b6b056dc02b5",
+      "sequelize/models/index.js": "44b789715a57109187526270f2f169be93f7a3e60ff831e5538c513ae386ec93",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "2f88227c5eb6b3146bc607a78e3fa55efd342a5e15e026cc37bffa38ae816d83"
+    },
+    "program": "cc61aa9cc119e6a6d22a718f966ddaf8be62c4509e73d60fedc71bdc907c4f1a",
+    "diff": "5a4b096f60f8c66e5a75bea8ac14b8d3aece2c6a9b84dd83bdbe409ed069f046",
+    "sites": {
+      "keep": 5,
+      "batch": 4
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/supply_provenance/business.js"
+  },
+  "typo3_menu": {
+    "files": {
+      "sequelize/business.js": "528be1f7e6ad3ddfbe85c9674ad2dd3eea89b61a6c8707bff30ad8df434e8b11",
+      "sequelize/models/index.js": "ad3bec87ca35f548b5be1dfa849674909e2412967a5f014959b4e118eb60c501",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.json": "2d54c6e38c4f362862c5b47fb8b35da29865234fd5e0c4edca9abbdbf5e9aef1"
+    },
+    "program": "eb2cccfd19f616e27db47b406aabfe1df88d9462268b374ce599b24d36e0c528",
+    "diff": "ae1d90587a69e3f238a61950c713928f922cd250616c11c0694fcfe358f5a43f",
+    "sites": {
+      "keep": 3,
+      "T1.2": 1
+    },
+    "entry": "workflow",
+    "decision": "local-set",
+    "path": "current/programs/typo3_menu/business.js"
+  },
+  "watershed_reaches": {
+    "files": {
+      "sequelize/business.js": "90243228eee060bd9052ee8a63e6ab46d4ba8bb358c573bd83409e3b2b615e00",
+      "sequelize/models/index.js": "fe59b0b8d4762a699604d293e41234b2112355033ec27e6011c8b5af20d9a571",
+      "sequelize/sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e",
+      "views.sql": "ca6c1124614a22de0aff773e8b274b104bb42f3f0cf7ff2da20380bc6046325d"
+    },
+    "program": "aeb00cfba2c78aa5ff86de65f628304459dd29ad453aaee0fca5fa12f86bc691",
+    "diff": "c6e433fbf92abe291ce9cae4462788caa27825d6ea51d1dc2e235b523f9949d9",
+    "sites": {
+      "keep": 2,
+      "batch": 1
+    },
+    "entry": "workflow",
+    "decision": "local-batch",
+    "path": "programs/watershed_reaches/business.js"
+  }
+}

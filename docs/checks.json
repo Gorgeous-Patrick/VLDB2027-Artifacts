@@ -1,0 +1,883 @@
+{
+  "scope": "Selected components, local PostgreSQL, one workflow per arm",
+  "inputs_sha256": "cb2abc18210b965103e82ae6f13eb8aa332e6dbd67edfd0fc39cbe52c6c8c9b4",
+  "runtime_sha256": "5361ad62c58330982898b2d42772a302aa64c812f974fa0bd4aacd345b0d36f0",
+  "js_checked_with_off": [
+    "sequelize",
+    "reformulator",
+    "dbridge"
+  ],
+  "checks": [
+    {
+      "app": "jdrive",
+      "mode": "off",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "jdrive",
+      "mode": "base-wait",
+      "operations": 1,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "jdrive",
+      "mode": "adaptive-wait",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "jdrive",
+      "mode": "adaptive-one-wait",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "daytrader",
+      "mode": "off",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "daytrader",
+      "mode": "base-wait",
+      "operations": 1,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 1,
+        "finite": 1,
+        "resume": 0
+      }
+    },
+    {
+      "app": "daytrader",
+      "mode": "adaptive-wait",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "daytrader",
+      "mode": "adaptive-one-wait",
+      "operations": 1,
+      "roots": {
+        "pair": 1,
+        "reset": 1
+      }
+    },
+    {
+      "app": "watershed_reaches",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "watershed_reaches",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "watershed_reaches",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "watershed_reaches",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "assembly_bom",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "assembly_bom",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "assembly_bom",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "assembly_bom",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "escalation_org",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "escalation_org",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "escalation_org",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "escalation_org",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "curriculum_modules",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "curriculum_modules",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "curriculum_modules",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "curriculum_modules",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "clinical_rounds",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "clinical_rounds",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "clinical_rounds",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "clinical_rounds",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "supply_provenance",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "supply_provenance",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "supply_provenance",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "supply_provenance",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "network_faults",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "network_faults",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "network_faults",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "network_faults",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "legal_evidence",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "legal_evidence",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "legal_evidence",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "legal_evidence",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "energy_distribution",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "energy_distribution",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "energy_distribution",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "energy_distribution",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "incident_causality",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "incident_causality",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "incident_causality",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "incident_causality",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "openmrs_concept_set",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "openmrs_concept_set",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 384,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 1,
+        "finite": 1,
+        "resume": 0
+      }
+    },
+    {
+      "app": "openmrs_concept_set",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "openmrs_concept_set",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "keycloak_attribute_inheritance",
+      "mode": "off",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "keycloak_attribute_inheritance",
+      "mode": "base-wait",
+      "operations": 5,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 1,
+        "finite": 5,
+        "resume": 4
+      }
+    },
+    {
+      "app": "keycloak_attribute_inheritance",
+      "mode": "adaptive-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "keycloak_attribute_inheritance",
+      "mode": "adaptive-one-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "erpnext_cost_rollup",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "erpnext_cost_rollup",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 1,
+        "finite": 1,
+        "resume": 0
+      }
+    },
+    {
+      "app": "erpnext_cost_rollup",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "erpnext_cost_rollup",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "openfga_check",
+      "mode": "off",
+      "operations": 4,
+      "roots": {
+        "pair": 4,
+        "reset": 4
+      }
+    },
+    {
+      "app": "openfga_check",
+      "mode": "base-wait",
+      "operations": 4,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 4,
+        "reset": 4
+      },
+      "singletons": {
+        "after": 3441,
+        "entry": 3827,
+        "finite": 1,
+        "resume": 2681
+      }
+    },
+    {
+      "app": "openfga_check",
+      "mode": "adaptive-wait",
+      "operations": 4,
+      "roots": {
+        "pair": 4,
+        "reset": 4
+      }
+    },
+    {
+      "app": "openfga_check",
+      "mode": "adaptive-one-wait",
+      "operations": 4,
+      "roots": {
+        "pair": 4,
+        "reset": 4
+      }
+    },
+    {
+      "app": "atlas_lineage",
+      "mode": "off",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "atlas_lineage",
+      "mode": "base-wait",
+      "operations": 3,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      },
+      "singletons": {
+        "after": 0,
+        "entry": 1,
+        "finite": 1,
+        "resume": 0
+      }
+    },
+    {
+      "app": "atlas_lineage",
+      "mode": "adaptive-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "atlas_lineage",
+      "mode": "adaptive-one-wait",
+      "operations": 3,
+      "roots": {
+        "pair": 3,
+        "reset": 3
+      }
+    },
+    {
+      "app": "jdrive_rw",
+      "mode": "off",
+      "operations": 1
+    },
+    {
+      "app": "jdrive_rw",
+      "mode": "base-wait",
+      "operations": 1,
+      "pair_selected": 0,
+      "singletons": {
+        "after": 0,
+        "entry": 0,
+        "finite": 0,
+        "resume": 0
+      }
+    },
+    {
+      "app": "jdrive_rw",
+      "mode": "adaptive-wait",
+      "operations": 1
+    },
+    {
+      "app": "jdrive_rw",
+      "mode": "adaptive-one-wait",
+      "operations": 1
+    },
+    {
+      "app": "openfga_rw",
+      "mode": "off",
+      "operations": 1
+    },
+    {
+      "app": "openfga_rw",
+      "mode": "base-wait",
+      "operations": 1,
+      "pair_selected": 0,
+      "singletons": {
+        "after": 2292,
+        "entry": 2549,
+        "finite": 1,
+        "resume": 1786
+      }
+    },
+    {
+      "app": "openfga_rw",
+      "mode": "adaptive-wait",
+      "operations": 1
+    },
+    {
+      "app": "openfga_rw",
+      "mode": "adaptive-one-wait",
+      "operations": 1
+    },
+    {
+      "app": "typo3_menu",
+      "mode": "off",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "typo3_menu",
+      "mode": "base-wait",
+      "operations": 5,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      },
+      "singletons": {
+        "after": 140,
+        "entry": 594,
+        "finite": 1,
+        "resume": 415
+      }
+    },
+    {
+      "app": "typo3_menu",
+      "mode": "adaptive-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "typo3_menu",
+      "mode": "adaptive-one-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "contao_navigation",
+      "mode": "off",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "contao_navigation",
+      "mode": "base-wait",
+      "operations": 5,
+      "pair_selected": 0,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      },
+      "singletons": {
+        "after": 182,
+        "entry": 822,
+        "finite": 1,
+        "resume": 363
+      }
+    },
+    {
+      "app": "contao_navigation",
+      "mode": "adaptive-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    },
+    {
+      "app": "contao_navigation",
+      "mode": "adaptive-one-wait",
+      "operations": 5,
+      "roots": {
+        "pair": 5,
+        "reset": 5
+      }
+    }
+  ]
+}

@@ -1,7 +1,8 @@
-import argparse,csv,hashlib,importlib.util,json,math,tempfile
-from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
-def plot_count_error(output):
+"""Figure 6. Read count prediction accuracy."""
+import csv, math
+
+
+def plot_count_error(output, source):
     import matplotlib.pyplot as plt
     from matplotlib.ticker import FormatStrFormatter
 
@@ -9,12 +10,13 @@ def plot_count_error(output):
 
     workloads = {'openmrs_concept_set', 'keycloak_attribute_inheritance', 'openfga_check',
                  'typo3_menu', 'contao_navigation'}
-    with (ROOT / 'results/current-count-prediction-summary.csv').open(newline='') as stream:
+    with source.open(newline='') as stream:
         rows = list(csv.DictReader(stream))
     if len(rows) != len(workloads) or {r['app'] for r in rows} != workloads:
         raise ValueError('Expected one prediction summary per workload')
-    series = [('count_mse', 'Adaptive', '#275a82'),
-              ('constant1_mse', 'Assume One Execution per Call', '#9ba7af')]
+    rows.sort(key=lambda r: list(ABBREVIATIONS).index(r['app']))
+    series = [('count_mse', 'VW Adaptive', '#275a82'),
+              ('constant1_mse', 'VW Assume One', '#9ba7af')]
     values = [float(r[key]) for r in rows for key, _, _ in series]
     if not all(math.isfinite(v) and v > 0 for v in values):
         raise ValueError('A logarithmic MSE axis requires positive, finite scores')
@@ -39,5 +41,3 @@ def plot_count_error(output):
         for ext in ('pdf', 'svg', 'png'):
             fig.savefig(output / f'recursive-call-prediction.{ext}', dpi=200)
         plt.close(fig)
-
-

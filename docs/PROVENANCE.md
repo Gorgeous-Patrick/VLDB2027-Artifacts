@@ -1,28 +1,52 @@
-# Implementation provenance and execution boundaries
+# Implementation provenance
 
-The December 23 controller imported the December 22 Atlas binding. That
-binding pinned a December 21 Python-backend Jac tree and installed additional
-code in each business process. The source revision recorded by the controller
-was dd5985001e852ffa4cb39d0e43b1916ba4f5be2f. Comparing the frozen Jac files
-with that revision found two capacity changes. In ttg_access_plan.py the
-submission bound is 16,384. In ttg_recursive_call_sql.py the expansion limit
-is 16,384 and the overflow probe reads up to 16,385. The original limits were
-2,048 and 2,049. These changes are already in jac/. No capacity edit is
-required.
+The formal December 28 controller used a frozen Jac tree identified by
+`ac94e56a7b44c01809ef97f58591aad6161793d78c01dc800b609d9ef3f297b2`
+(the source manifest SHA-256). Its source label c470832b predates the
+e1ce9e385 checkpoint. Neither revision alone describes the execution.
+Six files differ from the later commit. The artifact takes file bytes
+directly from the snapshot. Of 2,307 manifest entries, 2,306 are present.
+The excluded executable is the bundled Bun client binary, unused by the
+Python backend and the Node workloads. This release does not build the UI.
 
-scripts/install.py checks 2,305 frozen files and six overlay files against
-docs/runtime.sha256. The unrelated bundled Bun executable was excluded.
-The installer adds a checkout-local link in the active venv. Repeat the
-installation if the checkout moves. Do not install a Jac distribution from
-a package index. The test sources are additional files from the Jac tree.
+Three additional compiler modules, ttg_call_hops.py, ttg_flat_pair.py and
+ttg_ordered_pair.py, came from the controller's list of supplementary files.
+The original importer extended the runtime path to find these modules. The
+main runtime search path took precedence for ttg_recursive_call_sql.py.
+We keep that module from the snapshot and place the three new modules in
+the same directory. The checks in scripts/verify.py reconstruct the original
+directory literals in pair_overlay.py and declared_install.py before checking
+the overlay hashes. No SQL templates or decisions are changed by relocation.
 
-scripts/runtime.py sets the captured flags and imports the bundled runtime.
-overlay/probe123.py includes the Atlas edge handling. It uses shape.py,
-owner_inline.py, bg_prepared.py and enqueue.py. The latter is evaluated in
-the access-plan module after checking equality with upstream.py. Apply this
-exactly once per business process, including Off. The default event sink in
-the smoke launcher discards diagnostic events. This launcher verifies loading
-and cannot replace the measurement observer.
+## One business process
+
+The entry is scripts/runtime.py. It verifies the local Jac path, uses
+the owner-only default and calls the following hooks in the recorded order.
+
+1. The post4 and Atlas code in overlay/probe123.py installs the projection,
+   worker and post-write paths with shape 1m and unnamed statements.
+2. declared_install selects indexed validation, row reuse and key preparation.
+3. Only VW Block installs native_checkpoint. Single-read shortcuts do not
+   remove the corresponding graph groups from the counts.
+4. inline_rows installs the fused-row decoder. Only VW Block additionally
+   installs pair_overlay with both specializations, a leased reader and
+   the generic edge-direction contract.
+5. wire_record installs the packed and scalar wire representations.
+6. Only the 19 read-only workflows install root_txn. Each business request
+   pairs root resolution and transaction cleanup. Both RW programs retain
+   the ordinary write path.
+
+The service launcher and telemetry are replaced by the local scripts. The
+original policy check and path assertions are implemented in runtime.py.
+The protocol_observer shim supplies an inactive trace context for correctness
+runs. It cannot measure protocol time. The local harness does not issue JWTs,
+capture timing traces or reconfigure a shared database. RunConfig accepts the
+prefetch flags, wait setting, estimator and capacity. The historical TOML
+also contains topology_index and cross_root_resolve, which are outside this
+version of RunConfig. Native query caching stays enabled and origin-partitioned
+caching is off. The submission and recursive expansion limit is 16,384.
+
+## Navigation
 
 | Component | Entry points |
 |---|---|
@@ -32,14 +56,14 @@ and cannot replace the measurement observer.
 | Graph storage and protocol | jac/jaclang/data/store.jac, pgwire.jac, pgpool.jac, query_planner.jac and data/impl |
 | Access and request state | jac/jaclang/data/ttg_acl.jac, jac/jaclang/server/session.jac and runtime/ |
 | Applications | workloads/APP/server.jac, operations.json, dataset/fixture.json |
-| External arms | baselines/APP/sequelize and reformulator, nonmaterialized SQL view definitions |
+| External arms | baselines/APP/{sequelize,reformulator,dbridge}, nonmaterialized SQL view definitions |
 
 ## Source selection
 
 The prepared server files include setup and inspection walkers. ERPNext uses
 the corrected December 20 BOM fixture. The Contao departments and TYPO3
 moderate graphs each contain 781 pages with five requests. The two RW
-workflows share their mother's data. The recorded target_id fields are
+workflows share the data of their read-only counterparts. The recorded target_id fields are
 native object identifiers from the captured setup. A new importer must bind
 these to the new mapping for folder:1 and the unique active direct grant to
 bob at time 100. Never use the captured ID for a new database.
@@ -51,7 +75,7 @@ edf4bb3d88e6cac2acb133266667a5d5c067bd68, orm-refactoring
 3b3e0985879072e6f9b9d15ab542d6dc030b677e and reformulator-analysis
 0814180fc00794495f4027d2dd569cb199d9e28c. The generated JS is included.
 A byte difference identifies changed source and does not by itself prove
-semantic validity. No transformation tool was rerun for this package.
+semantic validity. The Reformulator toolchain was not rerun. The packaged DBridge reproduction was independently regenerated and checked.
 
 ## Application provenance
 

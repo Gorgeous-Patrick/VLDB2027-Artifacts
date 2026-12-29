@@ -7,6 +7,8 @@ An omitted origin has no cached path. Native calls and effects remain intact.
 import json
 from uuid import UUID
 
+from jaclang.access_policy import actor_slots, target_visibility
+
 
 def compile_call_templates(certificate):
     from jaclang.runtime.graph_query import GraphQuery, QHop, QPred
@@ -23,7 +25,7 @@ def compile_call_templates(certificate):
         for name in cert['self_inputs']:
             slots.append(['input_' + name, 'text', False])
         if gated:
-            slots += [['actor_uuid', 'uuid', False], ['actor_text', 'text', False]]
+            slots += actor_slots()
         recursive_slots = slots + [
             ['max_depth', 'bigint', False], ['transition_mean', 'double precision', False],
             ['min_expected_visits', 'double precision', False], ['adaptive', 'boolean', False]]
@@ -55,12 +57,7 @@ def compile_call_templates(certificate):
                     terms.append(f'({alias}.arch_type = {p} OR {alias}.arch_type IN '
                                  f'(SELECT type_name FROM graph_types WHERE ancestor = {p}))')
             if gated:
-                terms.append("(n.root_id = CAST(:actor_uuid AS uuid) OR "
-                    "(n.props->'access'->>'all')::int > -1 OR "
-                    "(n.props->'access'->'roots'->'anchors') ? CAST(:actor_text AS text) OR "
-                    "EXISTS (SELECT 1 FROM anchors ge WHERE ge.kind = 'EdgeAnchor' "
-                    "AND ge.src = CAST(:actor_uuid AS uuid) AND "
-                    "(n.props->'access'->'groups'->'anchors') ? CAST(ge.dst AS text)))")
+                terms.append(target_visibility())
             for field, op, val, typ in rule['predicates']:
                 if op != '==' or typ not in ('str', 'bool', 'int'):
                     raise ValueError('Unsupported recursive query predicate')

@@ -1,4 +1,5 @@
 """TYPO3 ordinary hierarchical menu, same-site pages, no mount or shortcut."""
+import from jaclang.runtime.graph_query { field_set }
 node MenuPage {
     has key: str, parent_id: str, position: int, caption: str, enabled: bool;
 }
@@ -30,8 +31,7 @@ walker TypoMenuVisit {
         children = [->:MenuChild:->[?:MenuPage, enabled == True]];
         children.sort(key=lambda (p: MenuPage) { p.position; });
         if self.show_substate and children {
-            grandchildren = [children ->:MenuChild:->[?:MenuPage, enabled == True]];
-            for page in grandchildren { self.has_children.add(page.parent_id); }
+            self.has_children.update(field_set([children ->:MenuChild:->[?:MenuPage, enabled == True]], "parent_id"));
         }
         for child in children { self.depths[child.key] = level + 1; }
         visit : 0 : children;

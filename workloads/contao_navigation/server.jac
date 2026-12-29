@@ -1,4 +1,5 @@
 """Contao regular-page navigation. The starting page is a container, not a menu row."""
+import from jaclang.runtime.graph_query { field_set }
 node NavPage {
     has key: str, parent_id: str, position: int, title: str, published: bool,
         hidden: bool, guest_only: bool, restricted: bool, groups: list[str];
@@ -40,8 +41,7 @@ walker NavigationVisit {
         pages.sort(key=lambda (p: NavPage) { p.position; });
         # Probe all siblings together. Permission checks still run on entry.
         if not self.max_level or level + 1 < self.max_level {
-            children = [pages ->:NavChild:->[?:NavPage, published == True, hidden == False]];
-            for child in children { self.branches.add(child.parent_id); }
+            self.branches.update(field_set([pages ->:NavChild:->[?:NavPage, published == True, hidden == False]], "parent_id"));
         }
         for page in pages {
             self.depths[page.key] = level + 1;

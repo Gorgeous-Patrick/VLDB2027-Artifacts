@@ -36,7 +36,7 @@ def inspect(app):
 
 
 if __name__ == "__main__":
-    with (ROOT/"results/current-large-db/workload-sizes/workloads.csv").open() as f:
+    with (ROOT/"evidence/2026-12-28-full/workloads.csv").open() as f:
         apps = [r["app"] for r in csv.DictReader(f)]
     selected = sys.argv[1:] or apps
     if not set(selected).issubset(apps):

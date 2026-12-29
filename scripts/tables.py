@@ -1,32 +1,66 @@
-"""Reconstruct the numerical columns of Table 2, rewrite split and headline ratios."""
-import csv
-from statistics import geometric_mean, median
-from verify import DATA, LARGE, MAIN, read, check
-from plot_read_grouping import ABBREVIATIONS
+"""Audit the workload and rewrite columns for Tables 2 and 3."""
 
-def build(out):
-    out.mkdir(exist_ok=True, parents=True)
-    sizes = {r['app']:r for r in read(LARGE/'workload-sizes/workloads.csv')}
-    paired = read(DATA/'2026-12-23-deep-dbtime/all21/results.csv')
-    rewritten = []
-    with (out/'workloads.csv').open('w',newline='') as f:
-        writer = csv.writer(f)
-        writer.writerow(['app','abbreviation','nodes','edges','changed_business_js'])
-        for app,abbr in ABBREVIATIONS.items():
-            js = DATA.parent/'baselines'/app
-            changed = (js/'reformulator/business.js').read_bytes() != (js/'sequelize/business.js').read_bytes()
-            if changed:
-                rewritten.append(app)
-            writer.writerow([app,abbr,sizes[app]['database_nodes'],sizes[app]['database_edges'],int(changed)])
-    check(len(rewritten)==13 and len(sizes)==21,'rewrite split')
-    for metric,arm,target in [('all_protocol_union_ms','reformulator',3.24),
-                              ('ready_messages','reformulator',16.23),
-                              ('all_protocol_union_ms','jac-off',6.06)]:
-        data = {(r['app'],r['family']):float(r[metric]) for r in paired}
-        ratios = {a:data[a,arm]/data[a,'jac-adaptive-wait'] for a in sizes}
-        print(metric, arm, median(ratios.values()), 'ratio <= 1:', [a for a in ratios if ratios[a]<=1])
-        check(round(median(ratios.values()),2)==target,metric)
-    e2e = {(r['app'],r['arm']):float(r['e2e_ms']) for r in read(MAIN/'e2e.csv')}
-    speedup = geometric_mean(e2e[a,'jac-off']/e2e[a,'jac-adaptive-wait'] for a in sizes)
-    print('HTTP geometric mean speedup',speedup)
-    check(round(speedup,2)==1.71,'E2E')
+import csv
+import json
+import hashlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ROUND = ROOT / "evidence/2026-12-28-full"
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def build():
+    if not __debug__:
+        raise SystemExit("Assertions are required.")
+    sizes = list(csv.DictReader((ROUND / "workloads.csv").read_text().splitlines()))
+    inputs = list(
+        csv.DictReader((ROOT / "docs/workload-sources.csv").read_text().splitlines())
+    )
+    assert (
+        len(inputs) == len(sizes) == 21 and len({r["database_id"] for r in sizes}) == 19
+    )
+    assert len({r["app"] for r in inputs}) == 21
+    programs = json.loads((ROUND / "dbridge/programs.json").read_text())
+    rows = []
+    for case, source in zip(sizes, inputs):
+        app = case["app"]
+        w = ROOT / "workloads" / app
+        b = ROOT / "baselines" / app
+        assert app == source["app"]
+        assert len(json.loads((w / "operations.json").read_bytes())) == int(
+            source["operations"]
+        )
+        assert sha(w / "server.jac") == source["server_sha256"]
+        fixture = w / "dataset/fixture.json"
+        assert sha(fixture) == source["fixture_sha256"]
+        graph = json.loads(fixture.read_bytes())
+        assert len(graph["nodes"]) == int(case["selected_nodes"])
+        for name in ("sequelize", "reformulator", "dbridge"):
+            assert sha(b / name / "business.js") == source[name + "_sha256"]
+        changed = {
+            arm: source["sequelize_sha256"] != source[arm + "_sha256"]
+            for arm in ("reformulator", "dbridge")
+        }
+        assert changed["dbridge"] == (programs[app]["decision"] != "unchanged")
+        rows.append(
+            {
+                **case,
+                "operations": source["operations"],
+                **changed,
+                "dbridge_rule": programs[app]["decision"],
+            }
+        )
+    assert [sum(r[k] for r in rows) for k in ("reformulator", "dbridge")] == [13, 16]
+    return rows
+
+
+def export(out):
+    rows = build()
+    with (out / "workloads.csv").open("x") as f:
+        writer = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)

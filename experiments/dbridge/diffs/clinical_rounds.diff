@@ -1,0 +1,66 @@
+--- clinical_rounds/sequelize/business.js
++++ clinical_rounds/dbridge/business.js
+@@ -42,11 +42,15 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SubwardChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, accepting: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await HasRoomChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SubwardChildren.findAll({where: {parent_id: member.id, owner_id: actor, accepting: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await HasRoomChildren.findAll({where: {parent_id: member.id, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+     }
+     return next;
+@@ -57,11 +61,15 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SubwardChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, accepting: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await HasRoomChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SubwardChildren.findAll({where: {parent_id: member.id, owner_id: actor, accepting: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await HasRoomChildren.findAll({where: {parent_id: member.id, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+     }
+     return next;
+@@ -72,9 +80,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await HousesChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, admitted: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await HousesChildren.findAll({where: {parent_id: member.id, owner_id: actor, admitted: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -85,9 +96,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await HasTestChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, valid: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await HasTestChildren.findAll({where: {parent_id: member.id, owner_id: actor, valid: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;

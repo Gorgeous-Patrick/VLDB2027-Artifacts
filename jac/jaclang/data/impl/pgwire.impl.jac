@@ -626,36 +626,42 @@ impl PgWireConnection.run(sql: str, **params: any) -> list {
     pos_sql = sql;
     args: list = [];
     try {
-        (pos_sql, args) = _named_to_positional(sql, params);
-        bind = (
-            b'\x00\x00'
-            + struct.pack(_INT16, 0)
-            + struct.pack(_INT16, len(args))
-        );
-        for a in args {
-            enc = _encode_param(a);
-            if enc is None {
-                bind += struct.pack(_INT32, -1);
-            } else {
-                bind += struct.pack(_INT32, len(enc)) + enc;
+        renderer: any = getattr(self, '_vw_read_render', None);
+        rendered: any = renderer(sql, params) if renderer is not None else None;
+        if rendered is not None {
+            self._sock.sendall(_frame('Q', rendered.encode('utf-8') + b'\x00'));
+        } else {
+            (pos_sql, args) = _named_to_positional(sql, params);
+            bind = (
+                b'\x00\x00'
+                + struct.pack(_INT16, 0)
+                + struct.pack(_INT16, len(args))
+            );
+            for a in args {
+                enc = _encode_param(a);
+                if enc is None {
+                    bind += struct.pack(_INT32, -1);
+                } else {
+                    bind += struct.pack(_INT32, len(enc)) + enc;
+                }
             }
-        }
-        bind += struct.pack(_INT16, 0);
-        sock: any = self._sock;
-        sock.sendall(
-            _frame(
-                'P',
-                b'\x00'
-                    + pos_sql.encode('utf-8')
-                    + b'\x00'
-                    + struct.pack(_INT16, 0)
-            )
-                + _frame('B', bind)
-                + _frame('D', b'P\x00')
-                + _frame('E', b'\x00' + struct.pack(_INT32, 0))
-                + _frame('S', b'')
-        );
+            bind += struct.pack(_INT16, 0);
+            sock: any = self._sock;
+            sock.sendall(
+                _frame(
+                    'P',
+                    b'\x00'
+                        + pos_sql.encode('utf-8')
+                        + b'\x00'
+                        + struct.pack(_INT16, 0)
+                )
+                    + _frame('B', bind)
+                    + _frame('D', b'P\x00')
+                    + _frame('E', b'\x00' + struct.pack(_INT32, 0))
+                    + _frame('S', b'')
+            );
 
+        }
         oids: list[int] = [];
         err: (dict | None) = None;
         while True {
@@ -823,6 +829,10 @@ impl PgWireConnection.run_batch(statements: list[tuple[str, dict]]) -> list {
         );
     }
     wire = b''.join(frames) + _frame('S', b'');
+    single_q = len(statements) == 1 and not statements[0][1] and getattr(statements[0][0], '_vw_scalar_read', False) is True;
+    if single_q {
+        wire = _frame('Q', statements[0][0].encode('utf-8') + b'\x00');
+    }
     self._batch_status = '';
     results: list = [];
     rows: list = [];
@@ -843,7 +853,7 @@ impl PgWireConnection.run_batch(statements: list[tuple[str, dict]]) -> list {
                 'statements': [dict(s) for s in states],
                 'send_ns': None,
                 'sendall_count': 1,
-                'sync_count': 1,
+                'sync_count': (0 if single_q else 1), 'simple_query': single_q,
                 'ready_count': 0,
                 'timing_scope': 'ready event carries exact send_ns'
             }
@@ -953,7 +963,7 @@ impl PgWireConnection.run_batch(statements: list[tuple[str, dict]]) -> list {
                         'elapsed_ns': ready_ns - send_ns,
                         'transaction_status': self._batch_status,
                         'sendall_count': 1,
-                        'sync_count': 1,
+                        'sync_count': (0 if single_q else 1), 'simple_query': single_q,
                         'ready_count': 1,
                         'statements': [dict(s) for s in states]
                     }

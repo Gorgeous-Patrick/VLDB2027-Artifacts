@@ -1,0 +1,932 @@
+[
+  {
+    "app": "assembly_bom",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"mass\", \"available\" FROM \"vw_ext_assembly_bom_consumeschildren\" AS \"ConsumesChildren\" WHERE \"ConsumesChildren\".\"parent_id\" = '?' AND \"ConsumesChildren\".\"owner_id\" = '?' AND \"ConsumesChildren\".\"available\" = true ORDER BY \"ConsumesChildren\".\"seq\" ASC, \"ConsumesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_consumeschildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"mass\", \"available\" FROM \"vw_ext_assembly_bom_consumeschildren\" AS \"ConsumesChildren\" WHERE \"ConsumesChildren\".\"parent_id\" IN ('?', '?') AND \"ConsumesChildren\".\"owner_id\" = '?' AND \"ConsumesChildren\".\"available\" = true ORDER BY \"ConsumesChildren\".\"seq\" ASC, \"ConsumesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_consumeschildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"mass\", \"available\" FROM \"vw_ext_assembly_bom_consumeschildren\" AS \"ConsumesChildren\" WHERE \"ConsumesChildren\".\"parent_id\" IN ('?', '?', '?') AND \"ConsumesChildren\".\"owner_id\" = '?' AND \"ConsumesChildren\".\"available\" = true ORDER BY \"ConsumesChildren\".\"seq\" ASC, \"ConsumesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_consumeschildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"overhead\", \"released\" FROM \"vw_ext_assembly_bom_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"released\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_rootchildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"overhead\", \"released\" FROM \"vw_ext_assembly_bom_subassemblychildren\" AS \"SubassemblyChildren\" WHERE \"SubassemblyChildren\".\"parent_id\" = '?' AND \"SubassemblyChildren\".\"owner_id\" = '?' AND \"SubassemblyChildren\".\"released\" = true ORDER BY \"SubassemblyChildren\".\"seq\" ASC, \"SubassemblyChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_subassemblychildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"overhead\", \"released\" FROM \"vw_ext_assembly_bom_subassemblychildren\" AS \"SubassemblyChildren\" WHERE \"SubassemblyChildren\".\"parent_id\" IN ('?', '?') AND \"SubassemblyChildren\".\"owner_id\" = '?' AND \"SubassemblyChildren\".\"released\" = true ORDER BY \"SubassemblyChildren\".\"seq\" ASC, \"SubassemblyChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_subassemblychildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"overhead\", \"released\" FROM \"vw_ext_assembly_bom_subassemblychildren\" AS \"SubassemblyChildren\" WHERE \"SubassemblyChildren\".\"parent_id\" IN ('?', '?', '?') AND \"SubassemblyChildren\".\"owner_id\" = '?' AND \"SubassemblyChildren\".\"released\" = true ORDER BY \"SubassemblyChildren\".\"seq\" ASC, \"SubassemblyChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_assembly_bom_subassemblychildren"
+  },
+  {
+    "app": "assembly_bom",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "atlas_lineage",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "atlas_lineage",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"relationship_guid\", \"process_guid\", \"dataset_guid\", \"key\", \"guid\", \"type_name\", \"name\", \"qualified_name\", \"status\" FROM \"vw_atlas_input\" AS \"InputForDataset\" WHERE \"InputForDataset\".\"parent_id\" = '?' AND \"InputForDataset\".\"owner_id\" = '?' ORDER BY \"InputForDataset\".\"seq\" ASC, \"InputForDataset\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_atlas_input; projected fields: dataset_guid,edge_id,guid,id,key,name,owner_id,parent_id,process_guid,qualified_name,relationship_guid,seq,status,type_name']"
+  },
+  {
+    "app": "atlas_lineage",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"relationship_guid\", \"process_guid\", \"dataset_guid\", \"key\", \"guid\", \"type_name\", \"name\", \"qualified_name\", \"status\" FROM \"vw_atlas_output\" AS \"OutputForProcess\" WHERE \"OutputForProcess\".\"parent_id\" = '?' AND \"OutputForProcess\".\"owner_id\" = '?' ORDER BY \"OutputForProcess\".\"seq\" ASC, \"OutputForProcess\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_atlas_output; projected fields: dataset_guid,edge_id,guid,id,key,name,owner_id,parent_id,process_guid,qualified_name,relationship_guid,seq,status,type_name']"
+  },
+  {
+    "app": "atlas_lineage",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"guid\", \"type_name\", \"name\", \"qualified_name\", \"status\" FROM \"vw_atlas_dataset\" AS \"Dataset\" WHERE \"Dataset\".\"id\" = '?' AND \"Dataset\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_atlas_dataset; projected fields: guid,id,key,name,owner_id,qualified_name,status,type_name']"
+  },
+  {
+    "app": "atlas_lineage",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"acuity\", \"admitted\" FROM \"vw_ext_clinical_rounds_houseschildren\" AS \"HousesChildren\" WHERE \"HousesChildren\".\"parent_id\" = '?' AND \"HousesChildren\".\"owner_id\" = '?' AND \"HousesChildren\".\"admitted\" = true ORDER BY \"HousesChildren\".\"seq\" ASC, \"HousesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_houseschildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"acuity\", \"admitted\" FROM \"vw_ext_clinical_rounds_houseschildren\" AS \"HousesChildren\" WHERE \"HousesChildren\".\"parent_id\" IN ('?') AND \"HousesChildren\".\"owner_id\" = '?' AND \"HousesChildren\".\"admitted\" = true ORDER BY \"HousesChildren\".\"seq\" ASC, \"HousesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_houseschildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"acuity\", \"admitted\" FROM \"vw_ext_clinical_rounds_houseschildren\" AS \"HousesChildren\" WHERE \"HousesChildren\".\"parent_id\" IN ('?', '?') AND \"HousesChildren\".\"owner_id\" = '?' AND \"HousesChildren\".\"admitted\" = true ORDER BY \"HousesChildren\".\"seq\" ASC, \"HousesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_houseschildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"beds\", \"accepting\" FROM \"vw_ext_clinical_rounds_haswardchildren\" AS \"HasWardChildren\" WHERE \"HasWardChildren\".\"parent_id\" = '?' AND \"HasWardChildren\".\"owner_id\" = '?' AND \"HasWardChildren\".\"accepting\" = true ORDER BY \"HasWardChildren\".\"seq\" ASC, \"HasWardChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_haswardchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"beds\", \"accepting\" FROM \"vw_ext_clinical_rounds_subwardchildren\" AS \"SubwardChildren\" WHERE \"SubwardChildren\".\"parent_id\" = '?' AND \"SubwardChildren\".\"owner_id\" = '?' AND \"SubwardChildren\".\"accepting\" = true ORDER BY \"SubwardChildren\".\"seq\" ASC, \"SubwardChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_subwardchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"beds\", \"accepting\" FROM \"vw_ext_clinical_rounds_subwardchildren\" AS \"SubwardChildren\" WHERE \"SubwardChildren\".\"parent_id\" IN ('?') AND \"SubwardChildren\".\"owner_id\" = '?' AND \"SubwardChildren\".\"accepting\" = true ORDER BY \"SubwardChildren\".\"seq\" ASC, \"SubwardChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_subwardchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"open\" FROM \"vw_ext_clinical_rounds_hasroomchildren\" AS \"HasRoomChildren\" WHERE \"HasRoomChildren\".\"parent_id\" = '?' AND \"HasRoomChildren\".\"owner_id\" = '?' AND \"HasRoomChildren\".\"open\" = true ORDER BY \"HasRoomChildren\".\"seq\" ASC, \"HasRoomChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_hasroomchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"open\" FROM \"vw_ext_clinical_rounds_hasroomchildren\" AS \"HasRoomChildren\" WHERE \"HasRoomChildren\".\"parent_id\" IN ('?') AND \"HasRoomChildren\".\"owner_id\" = '?' AND \"HasRoomChildren\".\"open\" = true ORDER BY \"HasRoomChildren\".\"seq\" ASC, \"HasRoomChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_hasroomchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"operational\" FROM \"vw_ext_clinical_rounds_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"operational\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_rootchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"reading\", \"valid\" FROM \"vw_ext_clinical_rounds_hastestchildren\" AS \"HasTestChildren\" WHERE \"HasTestChildren\".\"parent_id\" = '?' AND \"HasTestChildren\".\"owner_id\" = '?' AND \"HasTestChildren\".\"valid\" = true ORDER BY \"HasTestChildren\".\"seq\" ASC, \"HasTestChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_hastestchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"reading\", \"valid\" FROM \"vw_ext_clinical_rounds_hastestchildren\" AS \"HasTestChildren\" WHERE \"HasTestChildren\".\"parent_id\" IN ('?', '?') AND \"HasTestChildren\".\"owner_id\" = '?' AND \"HasTestChildren\".\"valid\" = true ORDER BY \"HasTestChildren\".\"seq\" ASC, \"HasTestChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_hastestchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"reading\", \"valid\" FROM \"vw_ext_clinical_rounds_hastestchildren\" AS \"HasTestChildren\" WHERE \"HasTestChildren\".\"parent_id\" IN ('?', '?', '?') AND \"HasTestChildren\".\"owner_id\" = '?' AND \"HasTestChildren\".\"valid\" = true ORDER BY \"HasTestChildren\".\"seq\" ASC, \"HasTestChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_clinical_rounds_hastestchildren"
+  },
+  {
+    "app": "clinical_rounds",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"parent_id\", \"position\", \"title\", \"published\", \"hidden\", \"guest_only\", \"restricted\", \"groups\" FROM \"vw_menu_page\" AS \"Page\" WHERE \"Page\".\"owner_id\" = '?' AND \"Page\".\"id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_menu_page; projected fields: groups,guest_only,hidden,id,key,owner_id,parent_id,position,published,restricted,title']"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"parent_id\", \"position\", \"title\", \"published\", \"hidden\", \"guest_only\", \"restricted\", \"groups\", \"edge_id\", \"origin\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" = '?' AND \"Child\".\"published\" = true AND \"Child\".\"hidden\" = false ORDER BY \"Child\".\"position\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_menu_child; projected fields: edge_id,groups,guest_only,hidden,id,key,origin,owner_id,parent_id,position,published,restricted,title']"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "SELECT DISTINCT(\"parent_id\") AS \"parent_id\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" IN ('?', '?', '?') AND \"Child\".\"published\" = true AND \"Child\".\"hidden\" IS NOT true;",
+    "category": "combined",
+    "rule": "Child relationship + projected business parent_id property, not an anchor ID"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "SELECT DISTINCT(\"parent_id\") AS \"parent_id\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" IN ('?', '?', '?', '?') AND \"Child\".\"published\" = true AND \"Child\".\"hidden\" IS NOT true;",
+    "category": "combined",
+    "rule": "Child relationship + projected business parent_id property, not an anchor ID"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "SELECT DISTINCT(\"parent_id\") AS \"parent_id\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" IN ('?', '?', '?', '?', '?') AND \"Child\".\"published\" = true AND \"Child\".\"hidden\" IS NOT true;",
+    "category": "combined",
+    "rule": "Child relationship + projected business parent_id property, not an anchor ID"
+  },
+  {
+    "app": "contao_navigation",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"hours\", \"published\" FROM \"vw_ext_curriculum_modules_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"published\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_rootchildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"hours\", \"published\" FROM \"vw_ext_curriculum_modules_submodulechildren\" AS \"SubmoduleChildren\" WHERE \"SubmoduleChildren\".\"parent_id\" = '?' AND \"SubmoduleChildren\".\"owner_id\" = '?' AND \"SubmoduleChildren\".\"published\" = true ORDER BY \"SubmoduleChildren\".\"seq\" ASC, \"SubmoduleChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_submodulechildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"hours\", \"published\" FROM \"vw_ext_curriculum_modules_submodulechildren\" AS \"SubmoduleChildren\" WHERE \"SubmoduleChildren\".\"parent_id\" IN ('?', '?') AND \"SubmoduleChildren\".\"owner_id\" = '?' AND \"SubmoduleChildren\".\"published\" = true ORDER BY \"SubmoduleChildren\".\"seq\" ASC, \"SubmoduleChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_submodulechildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"minutes\", \"released\" FROM \"vw_ext_curriculum_modules_teacheschildren\" AS \"TeachesChildren\" WHERE \"TeachesChildren\".\"parent_id\" = '?' AND \"TeachesChildren\".\"owner_id\" = '?' AND \"TeachesChildren\".\"released\" = true ORDER BY \"TeachesChildren\".\"seq\" ASC, \"TeachesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_teacheschildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"minutes\", \"released\" FROM \"vw_ext_curriculum_modules_teacheschildren\" AS \"TeachesChildren\" WHERE \"TeachesChildren\".\"parent_id\" IN ('?', '?') AND \"TeachesChildren\".\"owner_id\" = '?' AND \"TeachesChildren\".\"released\" = true ORDER BY \"TeachesChildren\".\"seq\" ASC, \"TeachesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_teacheschildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"points\", \"enabled\" FROM \"vw_ext_curriculum_modules_practiceschildren\" AS \"PracticesChildren\" WHERE \"PracticesChildren\".\"parent_id\" = '?' AND \"PracticesChildren\".\"owner_id\" = '?' AND \"PracticesChildren\".\"enabled\" = true ORDER BY \"PracticesChildren\".\"seq\" ASC, \"PracticesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_practiceschildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"points\", \"enabled\" FROM \"vw_ext_curriculum_modules_practiceschildren\" AS \"PracticesChildren\" WHERE \"PracticesChildren\".\"parent_id\" IN ('?') AND \"PracticesChildren\".\"owner_id\" = '?' AND \"PracticesChildren\".\"enabled\" = true ORDER BY \"PracticesChildren\".\"seq\" ASC, \"PracticesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_practiceschildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"points\", \"enabled\" FROM \"vw_ext_curriculum_modules_practiceschildren\" AS \"PracticesChildren\" WHERE \"PracticesChildren\".\"parent_id\" IN ('?', '?') AND \"PracticesChildren\".\"owner_id\" = '?' AND \"PracticesChildren\".\"enabled\" = true ORDER BY \"PracticesChildren\".\"seq\" ASC, \"PracticesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_curriculum_modules_practiceschildren"
+  },
+  {
+    "app": "curriculum_modules",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "daytrader",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "daytrader",
+    "sql": "SELECT p.edge_id AS occurrence, p.id AS p_id, p.account_id AS p_account_id, p.holding_id AS p_holding_id, p.quantity AS p_quantity, p.purchase_price_cents AS p_purchase_price_cents, p.purchase_date AS p_purchase_date, p.quote_symbol AS p_quote_symbol, m.edge_id AS m_edge_id, m.holding_id AS m_holding_id, m.owner_id AS m_owner_id, m.quote_id AS m_quote_id, m.symbol AS m_symbol, m.company_name AS m_company_name, m.price_cents AS m_price_cents, m.open_cents AS m_open_cents, m.low_cents AS m_low_cents, m.high_cents AS m_high_cents, m.change_cents AS m_change_cents, m.volume AS m_volume FROM vw_holding p LEFT JOIN LATERAL ( SELECT t.* FROM vw_quote_for_holding t WHERE t.holding_id=p.id AND t.owner_id='?' ) m ON TRUE WHERE p.account_id='?'",
+    "category": "combined",
+    "rule": "Frozen correlated query returns relation and target fields"
+  },
+  {
+    "app": "daytrader",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"energized\" FROM \"vw_ext_energy_distribution_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"energized\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_rootchildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"energized\" FROM \"vw_ext_energy_distribution_supplieschildren\" AS \"SuppliesChildren\" WHERE \"SuppliesChildren\".\"parent_id\" IN ('?') AND \"SuppliesChildren\".\"owner_id\" = '?' AND \"SuppliesChildren\".\"energized\" = true ORDER BY \"SuppliesChildren\".\"seq\" ASC, \"SuppliesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_supplieschildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"capacity\", \"energized\" FROM \"vw_ext_energy_distribution_supplieschildren\" AS \"SuppliesChildren\" WHERE \"SuppliesChildren\".\"parent_id\" IN ('?', '?') AND \"SuppliesChildren\".\"owner_id\" = '?' AND \"SuppliesChildren\".\"energized\" = true ORDER BY \"SuppliesChildren\".\"seq\" ASC, \"SuppliesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_supplieschildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"demand\", \"connected\" FROM \"vw_ext_energy_distribution_measureschildren\" AS \"MeasuresChildren\" WHERE \"MeasuresChildren\".\"parent_id\" IN ('?') AND \"MeasuresChildren\".\"owner_id\" = '?' AND \"MeasuresChildren\".\"connected\" = true ORDER BY \"MeasuresChildren\".\"seq\" ASC, \"MeasuresChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_measureschildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"demand\", \"connected\" FROM \"vw_ext_energy_distribution_measureschildren\" AS \"MeasuresChildren\" WHERE \"MeasuresChildren\".\"parent_id\" IN ('?', '?') AND \"MeasuresChildren\".\"owner_id\" = '?' AND \"MeasuresChildren\".\"connected\" = true ORDER BY \"MeasuresChildren\".\"seq\" ASC, \"MeasuresChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_measureschildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"loss\", \"closed\" FROM \"vw_ext_energy_distribution_feedslinechildren\" AS \"FeedsLineChildren\" WHERE \"FeedsLineChildren\".\"parent_id\" = '?' AND \"FeedsLineChildren\".\"owner_id\" = '?' AND \"FeedsLineChildren\".\"closed\" = true ORDER BY \"FeedsLineChildren\".\"seq\" ASC, \"FeedsLineChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_energy_distribution_feedslinechildren"
+  },
+  {
+    "app": "energy_distribution",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "erpnext_cost_rollup",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "erpnext_cost_rollup",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"operating_cost\", \"quantity\" FROM \"vw_erp_bom\" AS \"BOM\" WHERE \"BOM\".\"id\" = '?' AND \"BOM\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_erp_bom; projected fields: id,key,operating_cost,owner_id,quantity']"
+  },
+  {
+    "app": "erpnext_cost_rollup",
+    "sql": "SELECT p.edge_id AS occurrence, p.id AS p_id, p.owner_id AS p_owner_id, p.edge_id AS p_edge_id, p.parent_id AS p_parent_id, p.seq AS p_seq, p.key AS p_key, p.stock_qty AS p_stock_qty, p.docstatus AS p_docstatus, p.position AS p_position, m.id AS m_id, m.owner_id AS m_owner_id, m.edge_id AS m_edge_id, m.parent_id AS m_parent_id, m.seq AS m_seq, m.key AS m_key, m.operating_cost AS m_operating_cost, m.quantity AS m_quantity FROM vw_erp_item p LEFT JOIN LATERAL ( SELECT t.* FROM vw_erp_child t WHERE t.parent_id=p.id AND t.owner_id='?' ) m ON TRUE WHERE p.owner_id='?' AND p.parent_id='?' AND p.docstatus=1 ORDER BY p.seq, p.edge_id, m.seq, m.edge_id",
+    "category": "combined",
+    "rule": "Frozen correlated query returns relation and target fields"
+  },
+  {
+    "app": "erpnext_cost_rollup",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"allocation\", \"approved\" FROM \"vw_ext_escalation_org_delegateschildren\" AS \"DelegatesChildren\" WHERE \"DelegatesChildren\".\"parent_id\" = '?' AND \"DelegatesChildren\".\"owner_id\" = '?' AND \"DelegatesChildren\".\"approved\" = true ORDER BY \"DelegatesChildren\".\"seq\" ASC, \"DelegatesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_escalation_org_delegateschildren"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"allocation\", \"approved\" FROM \"vw_ext_escalation_org_delegateschildren\" AS \"DelegatesChildren\" WHERE \"DelegatesChildren\".\"parent_id\" IN ('?') AND \"DelegatesChildren\".\"owner_id\" = '?' AND \"DelegatesChildren\".\"approved\" = true ORDER BY \"DelegatesChildren\".\"seq\" ASC, \"DelegatesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_escalation_org_delegateschildren"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"allocation\", \"approved\" FROM \"vw_ext_escalation_org_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"approved\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_escalation_org_rootchildren"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"salary\", \"employed\" FROM \"vw_ext_escalation_org_employschildren\" AS \"EmploysChildren\" WHERE \"EmploysChildren\".\"parent_id\" = '?' AND \"EmploysChildren\".\"owner_id\" = '?' AND \"EmploysChildren\".\"employed\" = true ORDER BY \"EmploysChildren\".\"seq\" ASC, \"EmploysChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_escalation_org_employschildren"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"salary\", \"employed\" FROM \"vw_ext_escalation_org_employschildren\" AS \"EmploysChildren\" WHERE \"EmploysChildren\".\"parent_id\" IN ('?') AND \"EmploysChildren\".\"owner_id\" = '?' AND \"EmploysChildren\".\"employed\" = true ORDER BY \"EmploysChildren\".\"seq\" ASC, \"EmploysChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_escalation_org_employschildren"
+  },
+  {
+    "app": "escalation_org",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"effort\", \"required\" FROM \"vw_ext_incident_causality_correctivechildren\" AS \"CorrectiveChildren\" WHERE \"CorrectiveChildren\".\"parent_id\" = '?' AND \"CorrectiveChildren\".\"owner_id\" = '?' AND \"CorrectiveChildren\".\"required\" = true ORDER BY \"CorrectiveChildren\".\"seq\" ASC, \"CorrectiveChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_correctivechildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"effort\", \"required\" FROM \"vw_ext_incident_causality_correctivechildren\" AS \"CorrectiveChildren\" WHERE \"CorrectiveChildren\".\"parent_id\" IN ('?') AND \"CorrectiveChildren\".\"owner_id\" = '?' AND \"CorrectiveChildren\".\"required\" = true ORDER BY \"CorrectiveChildren\".\"seq\" ASC, \"CorrectiveChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_correctivechildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"effort\", \"required\" FROM \"vw_ext_incident_causality_requireschildren\" AS \"RequiresChildren\" WHERE \"RequiresChildren\".\"parent_id\" = '?' AND \"RequiresChildren\".\"owner_id\" = '?' AND \"RequiresChildren\".\"required\" = true ORDER BY \"RequiresChildren\".\"seq\" ASC, \"RequiresChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_requireschildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"effort\", \"required\" FROM \"vw_ext_incident_causality_subtaskchildren\" AS \"SubtaskChildren\" WHERE \"SubtaskChildren\".\"parent_id\" = '?' AND \"SubtaskChildren\".\"owner_id\" = '?' AND \"SubtaskChildren\".\"required\" = true ORDER BY \"SubtaskChildren\".\"seq\" ASC, \"SubtaskChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_subtaskchildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"effort\", \"required\" FROM \"vw_ext_incident_causality_subtaskchildren\" AS \"SubtaskChildren\" WHERE \"SubtaskChildren\".\"parent_id\" IN ('?') AND \"SubtaskChildren\".\"owner_id\" = '?' AND \"SubtaskChildren\".\"required\" = true ORDER BY \"SubtaskChildren\".\"seq\" ASC, \"SubtaskChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_subtaskchildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"failures\", \"applicable\" FROM \"vw_ext_incident_causality_checkschildren\" AS \"ChecksChildren\" WHERE \"ChecksChildren\".\"parent_id\" = '?' AND \"ChecksChildren\".\"owner_id\" = '?' AND \"ChecksChildren\".\"applicable\" = true ORDER BY \"ChecksChildren\".\"seq\" ASC, \"ChecksChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_checkschildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"failures\", \"applicable\" FROM \"vw_ext_incident_causality_checkschildren\" AS \"ChecksChildren\" WHERE \"ChecksChildren\".\"parent_id\" IN ('?') AND \"ChecksChildren\".\"owner_id\" = '?' AND \"ChecksChildren\".\"applicable\" = true ORDER BY \"ChecksChildren\".\"seq\" ASC, \"ChecksChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_checkschildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"minutes\", \"confirmed\" FROM \"vw_ext_incident_causality_recordschildren\" AS \"RecordsChildren\" WHERE \"RecordsChildren\".\"parent_id\" = '?' AND \"RecordsChildren\".\"owner_id\" = '?' AND \"RecordsChildren\".\"confirmed\" = true ORDER BY \"RecordsChildren\".\"seq\" ASC, \"RecordsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_recordschildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"minutes\", \"confirmed\" FROM \"vw_ext_incident_causality_recordschildren\" AS \"RecordsChildren\" WHERE \"RecordsChildren\".\"parent_id\" IN ('?') AND \"RecordsChildren\".\"owner_id\" = '?' AND \"RecordsChildren\".\"confirmed\" = true ORDER BY \"RecordsChildren\".\"seq\" ASC, \"RecordsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_recordschildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"severity\", \"active\" FROM \"vw_ext_incident_causality_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"active\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_incident_causality_rootchildren"
+  },
+  {
+    "app": "incident_causality",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "jdrive",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "jdrive",
+    "sql": "SELECT \"edge_id\", \"parent_id\", \"owner_id\", \"id\", \"seq\", \"name\", \"created_at\", \"updated_at\", \"trashed\" FROM \"vw_child_folder\" AS \"ChildFolder\" WHERE \"ChildFolder\".\"parent_id\" = '?' AND \"ChildFolder\".\"owner_id\" = '?' AND \"ChildFolder\".\"trashed\" = false ORDER BY \"ChildFolder\".\"seq\" ASC, \"ChildFolder\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_child_folder; projected fields: created_at,edge_id,id,name,owner_id,parent_id,seq,trashed,updated_at']"
+  },
+  {
+    "app": "jdrive",
+    "sql": "SELECT \"id\", \"owner_id\", \"name\", \"created_at\", \"updated_at\", \"trashed\" FROM \"vw_folder\" AS \"Folder\" WHERE \"Folder\".\"id\" = '?' AND \"Folder\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_folder; projected fields: created_at,id,name,owner_id,trashed,updated_at']"
+  },
+  {
+    "app": "jdrive",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "SELECT \"edge_id\", \"parent_id\", \"owner_id\", \"id\", \"seq\", \"name\", \"created_at\", \"updated_at\", \"trashed\" FROM \"vw_child_folder\" AS \"ChildFolder\" WHERE \"ChildFolder\".\"parent_id\" = '?' AND \"ChildFolder\".\"owner_id\" = '?' AND \"ChildFolder\".\"trashed\" = false ORDER BY \"ChildFolder\".\"seq\" ASC, \"ChildFolder\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_child_folder; projected fields: created_at,edge_id,id,name,owner_id,parent_id,seq,trashed,updated_at']"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "SELECT \"id\", \"owner_id\", \"name\", \"created_at\", \"updated_at\", \"trashed\" FROM \"vw_folder\" AS \"Folder\" WHERE \"Folder\".\"id\" = '?' AND \"Folder\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_folder; projected fields: created_at,id,name,owner_id,trashed,updated_at']"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "SELECT \"id\", \"root_id\", \"kind\", \"arch_type\", \"arch_module\", \"props\", \"version\", \"updated_at\" FROM \"anchors\" AS \"RWAnchor\" WHERE \"RWAnchor\".\"id\" = '?' AND \"RWAnchor\".\"root_id\" = '?' AND \"RWAnchor\".\"kind\" = '?' AND \"RWAnchor\".\"arch_type\" = '?' AND \"RWAnchor\".\"arch_module\" = '?';",
+    "category": "payload",
+    "rule": "RWAnchor by known id, selected props and version"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "jdrive_rw",
+    "sql": "UPDATE \"anchors\" SET \"props\"=$1,\"version\"=$2,\"updated_at\"=now() WHERE \"id\" = $3 AND \"root_id\" = $4 AND \"kind\" = $5 AND \"arch_type\" = $6 AND \"arch_module\" = $7 AND \"version\" = $8",
+    "category": "write",
+    "rule": "UPDATE anchors WHERE id and version"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "SELECT \"edge_id\", \"child_id\", \"owner_id\", \"id\", \"key\", \"port_order\", \"parent_key\" FROM \"vw_rf_kc_parent_group\" AS \"ParentGroup\" WHERE \"ParentGroup\".\"child_id\" = '?' AND \"ParentGroup\".\"owner_id\" = '?';",
+    "category": "combined",
+    "rule": "['reviewed view vw_rf_kc_parent_group; projected fields: child_id,edge_id,id,key,owner_id,parent_key,port_order']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "SELECT \"edge_id\", \"parent_id\", \"owner_id\", \"id\", \"key\", \"name\", \"value\", \"position\" FROM \"vw_rf_kc_attribute\" AS \"Attribute\" WHERE \"Attribute\".\"parent_id\" = '?' AND \"Attribute\".\"owner_id\" = '?' AND \"Attribute\".\"name\" = '?';",
+    "category": "combined",
+    "rule": "['reviewed view vw_rf_kc_attribute; projected fields: edge_id,id,key,name,owner_id,parent_id,position,value']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "SELECT \"edge_id\", \"user_id\", \"owner_id\", \"id\", \"key\", \"port_order\", \"parent_key\" FROM \"vw_rf_kc_member_group\" AS \"MemberGroup\" WHERE \"MemberGroup\".\"user_id\" = '?' AND \"MemberGroup\".\"owner_id\" = '?' ORDER BY \"MemberGroup\".\"port_order\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_rf_kc_member_group; projected fields: edge_id,id,key,owner_id,parent_key,port_order,user_id']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\" FROM \"vw_rf_kc_user\" AS \"UserAccount\" WHERE \"UserAccount\".\"id\" = '?' AND \"UserAccount\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_rf_kc_user; projected fields: id,key,owner_id']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "SELECT \"key\", \"value\" FROM \"vw_rf_kc_attribute\" AS \"Attribute\" WHERE \"Attribute\".\"parent_id\" = '?' AND \"Attribute\".\"owner_id\" = '?' AND \"Attribute\".\"name\" = '?' ORDER BY \"Attribute\".\"position\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_rf_kc_attribute; projected fields: key,value']"
+  },
+  {
+    "app": "keycloak_attribute_inheritance",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"authority\", \"accepted\" FROM \"vw_ext_legal_evidence_supportedbychildren\" AS \"SupportedByChildren\" WHERE \"SupportedByChildren\".\"parent_id\" = '?' AND \"SupportedByChildren\".\"owner_id\" = '?' AND \"SupportedByChildren\".\"accepted\" = true ORDER BY \"SupportedByChildren\".\"seq\" ASC, \"SupportedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_legal_evidence_supportedbychildren"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"disputed\", \"open\" FROM \"vw_ext_legal_evidence_citescasechildren\" AS \"CitesCaseChildren\" WHERE \"CitesCaseChildren\".\"parent_id\" IN ('?') AND \"CitesCaseChildren\".\"owner_id\" = '?' AND \"CitesCaseChildren\".\"open\" = true ORDER BY \"CitesCaseChildren\".\"seq\" ASC, \"CitesCaseChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_legal_evidence_citescasechildren"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"disputed\", \"open\" FROM \"vw_ext_legal_evidence_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"open\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_legal_evidence_rootchildren"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"minutes\", \"held\" FROM \"vw_ext_legal_evidence_scheduleschildren\" AS \"SchedulesChildren\" WHERE \"SchedulesChildren\".\"parent_id\" = '?' AND \"SchedulesChildren\".\"owner_id\" = '?' AND \"SchedulesChildren\".\"held\" = true ORDER BY \"SchedulesChildren\".\"seq\" ASC, \"SchedulesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_legal_evidence_scheduleschildren"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"weight\", \"admissible\" FROM \"vw_ext_legal_evidence_presentschildren\" AS \"PresentsChildren\" WHERE \"PresentsChildren\".\"parent_id\" IN ('?') AND \"PresentsChildren\".\"owner_id\" = '?' AND \"PresentsChildren\".\"admissible\" = true ORDER BY \"PresentsChildren\".\"seq\" ASC, \"PresentsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_legal_evidence_presentschildren"
+  },
+  {
+    "app": "legal_evidence",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "network_faults",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"latency\", \"up\" FROM \"vw_ext_network_faults_uplinkchildren\" AS \"UplinkChildren\" WHERE \"UplinkChildren\".\"parent_id\" = '?' AND \"UplinkChildren\".\"owner_id\" = '?' AND \"UplinkChildren\".\"up\" = true ORDER BY \"UplinkChildren\".\"seq\" ASC, \"UplinkChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_uplinkchildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"load\", \"powered\" FROM \"vw_ext_network_faults_hasrackchildren\" AS \"HasRackChildren\" WHERE \"HasRackChildren\".\"parent_id\" = '?' AND \"HasRackChildren\".\"owner_id\" = '?' AND \"HasRackChildren\".\"powered\" = true ORDER BY \"HasRackChildren\".\"seq\" ASC, \"HasRackChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_hasrackchildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"power\", \"online\" FROM \"vw_ext_network_faults_reacheschildren\" AS \"ReachesChildren\" WHERE \"ReachesChildren\".\"parent_id\" IN ('?') AND \"ReachesChildren\".\"owner_id\" = '?' AND \"ReachesChildren\".\"online\" = true ORDER BY \"ReachesChildren\".\"seq\" ASC, \"ReachesChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_reacheschildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"power\", \"online\" FROM \"vw_ext_network_faults_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"online\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_rootchildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"risk\", \"online\" FROM \"vw_ext_network_faults_hasdevicechildren\" AS \"HasDeviceChildren\" WHERE \"HasDeviceChildren\".\"parent_id\" IN ('?') AND \"HasDeviceChildren\".\"owner_id\" = '?' AND \"HasDeviceChildren\".\"online\" = true ORDER BY \"HasDeviceChildren\".\"seq\" ASC, \"HasDeviceChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_hasdevicechildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"risk\", \"online\" FROM \"vw_ext_network_faults_hasdevicechildren\" AS \"HasDeviceChildren\" WHERE \"HasDeviceChildren\".\"parent_id\" IN ('?', '?') AND \"HasDeviceChildren\".\"owner_id\" = '?' AND \"HasDeviceChildren\".\"online\" = true ORDER BY \"HasDeviceChildren\".\"seq\" ASC, \"HasDeviceChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_network_faults_hasdevicechildren"
+  },
+  {
+    "app": "network_faults",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"kind\" FROM \"vw_fga_target\" AS \"TargetForTuple\" WHERE \"TargetForTuple\".\"parent_id\" = '?' AND \"TargetForTuple\".\"owner_id\" = '?' ORDER BY \"TargetForTuple\".\"seq\" ASC, \"TargetForTuple\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_target; projected fields: edge_id,id,key,kind,owner_id,parent_id,seq']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"relation\", \"position\", \"not_before\", \"expires\" FROM \"vw_fga_tuple\" AS \"TupleForObject\" WHERE \"TupleForObject\".\"parent_id\" = '?' AND \"TupleForObject\".\"owner_id\" = '?' ORDER BY \"TupleForObject\".\"seq\" ASC, \"TupleForObject\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_tuple; projected fields: edge_id,expires,id,key,not_before,owner_id,parent_id,position,relation,seq']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"subject\", \"not_before\", \"expires\" FROM \"vw_fga_grant\" AS \"GrantForObject\" WHERE \"GrantForObject\".\"parent_id\" = '?' AND \"GrantForObject\".\"owner_id\" = '?' AND \"GrantForObject\".\"subject\" = '?' ORDER BY \"GrantForObject\".\"seq\" ASC, \"GrantForObject\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_grant; projected fields: edge_id,expires,id,key,not_before,owner_id,parent_id,seq,subject']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"kind\" FROM \"vw_fga_object\" AS \"PermissionObject\" WHERE \"PermissionObject\".\"id\" = '?' AND \"PermissionObject\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_fga_object; projected fields: id,key,kind,owner_id']"
+  },
+  {
+    "app": "openfga_check",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"kind\" FROM \"vw_fga_target\" AS \"TargetForTuple\" WHERE \"TargetForTuple\".\"parent_id\" = '?' AND \"TargetForTuple\".\"owner_id\" = '?' ORDER BY \"TargetForTuple\".\"seq\" ASC, \"TargetForTuple\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_target; projected fields: edge_id,id,key,kind,owner_id,parent_id,seq']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"relation\", \"position\", \"not_before\", \"expires\" FROM \"vw_fga_tuple\" AS \"TupleForObject\" WHERE \"TupleForObject\".\"parent_id\" = '?' AND \"TupleForObject\".\"owner_id\" = '?' ORDER BY \"TupleForObject\".\"seq\" ASC, \"TupleForObject\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_tuple; projected fields: edge_id,expires,id,key,not_before,owner_id,parent_id,position,relation,seq']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "SELECT \"id\", \"owner_id\", \"edge_id\", \"parent_id\", \"seq\", \"key\", \"subject\", \"not_before\", \"expires\" FROM \"vw_fga_grant\" AS \"GrantForObject\" WHERE \"GrantForObject\".\"parent_id\" = '?' AND \"GrantForObject\".\"owner_id\" = '?' AND \"GrantForObject\".\"subject\" = '?' ORDER BY \"GrantForObject\".\"seq\" ASC, \"GrantForObject\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_fga_grant; projected fields: edge_id,expires,id,key,not_before,owner_id,parent_id,seq,subject']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"kind\" FROM \"vw_fga_object\" AS \"PermissionObject\" WHERE \"PermissionObject\".\"id\" = '?' AND \"PermissionObject\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_fga_object; projected fields: id,key,kind,owner_id']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "SELECT \"id\", \"root_id\", \"kind\", \"arch_type\", \"arch_module\", \"props\", \"version\", \"updated_at\" FROM \"anchors\" AS \"RWAnchor\" WHERE \"RWAnchor\".\"id\" = '?' AND \"RWAnchor\".\"root_id\" = '?' AND \"RWAnchor\".\"kind\" = '?' AND \"RWAnchor\".\"arch_type\" = '?' AND \"RWAnchor\".\"arch_module\" = '?';",
+    "category": "payload",
+    "rule": "RWAnchor by known id, selected props and version"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openfga_rw",
+    "sql": "UPDATE \"anchors\" SET \"props\"=$1,\"version\"=$2,\"updated_at\"=now() WHERE \"id\" = $3 AND \"root_id\" = $4 AND \"kind\" = $5 AND \"arch_type\" = $6 AND \"arch_module\" = $7 AND \"version\" = $8",
+    "category": "write",
+    "rule": "UPDATE anchors WHERE id and version"
+  },
+  {
+    "app": "openmrs_concept_set",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "openmrs_concept_set",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"is_set\", \"retired\" FROM \"vw_rf_om_concept\" AS \"Concept\" WHERE \"Concept\".\"id\" = '?' AND \"Concept\".\"owner_id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_rf_om_concept; projected fields: id,is_set,key,owner_id,retired']"
+  },
+  {
+    "app": "openmrs_concept_set",
+    "sql": "SELECT p.edge_id AS occurrence, p.edge_id AS p_edge_id, p.parent_id AS p_parent_id, p.owner_id AS p_owner_id, p.id AS p_id, p.key AS p_key, p.sort_weight AS p_sort_weight, m.edge_id AS m_edge_id, m.member_id AS m_member_id, m.id AS m_id, m.owner_id AS m_owner_id, m.key AS m_key, m.is_set AS m_is_set, m.retired AS m_retired FROM vw_rf_om_membership p LEFT JOIN LATERAL ( SELECT t.* FROM vw_rf_om_member_concept t WHERE t.member_id=p.id AND t.owner_id='?' ) m ON TRUE WHERE p.owner_id='?' AND p.parent_id='?' ORDER BY p.sort_weight",
+    "category": "combined",
+    "rule": "Frozen correlated query returns relation and target fields"
+  },
+  {
+    "app": "openmrs_concept_set",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"energy\", \"approved\" FROM \"vw_ext_supply_provenance_producedbychildren\" AS \"ProducedByChildren\" WHERE \"ProducedByChildren\".\"parent_id\" = '?' AND \"ProducedByChildren\".\"owner_id\" = '?' AND \"ProducedByChildren\".\"approved\" = true ORDER BY \"ProducedByChildren\".\"seq\" ASC, \"ProducedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_producedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"energy\", \"approved\" FROM \"vw_ext_supply_provenance_producedbychildren\" AS \"ProducedByChildren\" WHERE \"ProducedByChildren\".\"parent_id\" IN ('?') AND \"ProducedByChildren\".\"owner_id\" = '?' AND \"ProducedByChildren\".\"approved\" = true ORDER BY \"ProducedByChildren\".\"seq\" ASC, \"ProducedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_producedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"energy\", \"approved\" FROM \"vw_ext_supply_provenance_producedbychildren\" AS \"ProducedByChildren\" WHERE \"ProducedByChildren\".\"parent_id\" IN ('?', '?') AND \"ProducedByChildren\".\"owner_id\" = '?' AND \"ProducedByChildren\".\"approved\" = true ORDER BY \"ProducedByChildren\".\"seq\" ASC, \"ProducedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_producedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"score\", \"valid\" FROM \"vw_ext_supply_provenance_certifiedbychildren\" AS \"CertifiedByChildren\" WHERE \"CertifiedByChildren\".\"parent_id\" = '?' AND \"CertifiedByChildren\".\"owner_id\" = '?' AND \"CertifiedByChildren\".\"valid\" = true ORDER BY \"CertifiedByChildren\".\"seq\" ASC, \"CertifiedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_certifiedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"score\", \"valid\" FROM \"vw_ext_supply_provenance_certifiedbychildren\" AS \"CertifiedByChildren\" WHERE \"CertifiedByChildren\".\"parent_id\" IN ('?') AND \"CertifiedByChildren\".\"owner_id\" = '?' AND \"CertifiedByChildren\".\"valid\" = true ORDER BY \"CertifiedByChildren\".\"seq\" ASC, \"CertifiedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_certifiedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"score\", \"valid\" FROM \"vw_ext_supply_provenance_certifiedbychildren\" AS \"CertifiedByChildren\" WHERE \"CertifiedByChildren\".\"parent_id\" IN ('?', '?') AND \"CertifiedByChildren\".\"owner_id\" = '?' AND \"CertifiedByChildren\".\"valid\" = true ORDER BY \"CertifiedByChildren\".\"seq\" ASC, \"CertifiedByChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_certifiedbychildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"units\", \"released\" FROM \"vw_ext_supply_provenance_frombatchchildren\" AS \"FromBatchChildren\" WHERE \"FromBatchChildren\".\"parent_id\" = '?' AND \"FromBatchChildren\".\"owner_id\" = '?' AND \"FromBatchChildren\".\"released\" = true ORDER BY \"FromBatchChildren\".\"seq\" ASC, \"FromBatchChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_frombatchchildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"units\", \"released\" FROM \"vw_ext_supply_provenance_frombatchchildren\" AS \"FromBatchChildren\" WHERE \"FromBatchChildren\".\"parent_id\" IN ('?') AND \"FromBatchChildren\".\"owner_id\" = '?' AND \"FromBatchChildren\".\"released\" = true ORDER BY \"FromBatchChildren\".\"seq\" ASC, \"FromBatchChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_frombatchchildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"units\", \"released\" FROM \"vw_ext_supply_provenance_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"released\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_rootchildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"volume\", \"usable\" FROM \"vw_ext_supply_provenance_usesinputchildren\" AS \"UsesInputChildren\" WHERE \"UsesInputChildren\".\"parent_id\" = '?' AND \"UsesInputChildren\".\"owner_id\" = '?' AND \"UsesInputChildren\".\"usable\" = true ORDER BY \"UsesInputChildren\".\"seq\" ASC, \"UsesInputChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_usesinputchildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"volume\", \"usable\" FROM \"vw_ext_supply_provenance_usesinputchildren\" AS \"UsesInputChildren\" WHERE \"UsesInputChildren\".\"parent_id\" IN ('?') AND \"UsesInputChildren\".\"owner_id\" = '?' AND \"UsesInputChildren\".\"usable\" = true ORDER BY \"UsesInputChildren\".\"seq\" ASC, \"UsesInputChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_supply_provenance_usesinputchildren"
+  },
+  {
+    "app": "supply_provenance",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"parent_id\", \"position\", \"caption\", \"enabled\" FROM \"vw_menu_page\" AS \"Page\" WHERE \"Page\".\"owner_id\" = '?' AND \"Page\".\"id\" = '?';",
+    "category": "payload",
+    "rule": "['reviewed view vw_menu_page; projected fields: caption,enabled,id,key,owner_id,parent_id,position']"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"parent_id\", \"position\", \"caption\", \"enabled\", \"edge_id\", \"origin\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" = '?' AND \"Child\".\"enabled\" = true ORDER BY \"Child\".\"position\" ASC;",
+    "category": "combined",
+    "rule": "['reviewed view vw_menu_child; projected fields: caption,edge_id,enabled,id,key,origin,owner_id,parent_id,position']"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "SELECT \"id\", \"owner_id\", \"key\", \"parent_id\", \"position\", \"caption\", \"enabled\", \"edge_id\", \"origin\" FROM \"vw_menu_parent\" AS \"Parent\" WHERE \"Parent\".\"owner_id\" = '?' AND \"Parent\".\"origin\" = '?';",
+    "category": "combined",
+    "rule": "['reviewed view vw_menu_parent; projected fields: caption,edge_id,enabled,id,key,origin,owner_id,parent_id,position']"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "SELECT DISTINCT(\"parent_id\") AS \"parent_id\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" IN ('?', '?', '?', '?') AND \"Child\".\"enabled\" = true;",
+    "category": "combined",
+    "rule": "Child relationship + projected business parent_id property, not an anchor ID"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "SELECT DISTINCT(\"parent_id\") AS \"parent_id\" FROM \"vw_menu_child\" AS \"Child\" WHERE \"Child\".\"owner_id\" = '?' AND \"Child\".\"origin\" IN ('?', '?', '?', '?', '?') AND \"Child\".\"enabled\" = true;",
+    "category": "combined",
+    "rule": "Child relationship + projected business parent_id property, not an anchor ID"
+  },
+  {
+    "app": "typo3_menu",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "COMMIT;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"flow\", \"open\" FROM \"vw_ext_watershed_reaches_feedschildren\" AS \"FeedsChildren\" WHERE \"FeedsChildren\".\"parent_id\" = '?' AND \"FeedsChildren\".\"owner_id\" = '?' AND \"FeedsChildren\".\"open\" = true ORDER BY \"FeedsChildren\".\"seq\" ASC, \"FeedsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_watershed_reaches_feedschildren"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"flow\", \"open\" FROM \"vw_ext_watershed_reaches_feedschildren\" AS \"FeedsChildren\" WHERE \"FeedsChildren\".\"parent_id\" IN ('?') AND \"FeedsChildren\".\"owner_id\" = '?' AND \"FeedsChildren\".\"open\" = true ORDER BY \"FeedsChildren\".\"seq\" ASC, \"FeedsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_watershed_reaches_feedschildren"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"flow\", \"open\" FROM \"vw_ext_watershed_reaches_feedschildren\" AS \"FeedsChildren\" WHERE \"FeedsChildren\".\"parent_id\" IN ('?', '?') AND \"FeedsChildren\".\"owner_id\" = '?' AND \"FeedsChildren\".\"open\" = true ORDER BY \"FeedsChildren\".\"seq\" ASC, \"FeedsChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_watershed_reaches_feedschildren"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "SELECT \"id\", \"edge_id\", \"parent_id\", \"owner_id\", \"seq\", \"key\", \"level\", \"node_type\", \"flow\", \"open\" FROM \"vw_ext_watershed_reaches_rootchildren\" AS \"RootChildren\" WHERE \"RootChildren\".\"parent_id\" = '?' AND \"RootChildren\".\"owner_id\" = '?' AND \"RootChildren\".\"open\" = true ORDER BY \"RootChildren\".\"seq\" ASC, \"RootChildren\".\"edge_id\" ASC;",
+    "category": "combined",
+    "rule": "vw_ext_watershed_reaches_rootchildren"
+  },
+  {
+    "app": "watershed_reaches",
+    "sql": "START TRANSACTION;",
+    "category": "control",
+    "rule": "['transaction/session']"
+  }
+]

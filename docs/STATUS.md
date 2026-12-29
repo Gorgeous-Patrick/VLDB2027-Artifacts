@@ -1,38 +1,105 @@
-# Local release checklist
+# Validation and boundaries
 
-## Verified on Linux
+## What was checked
 
-* Recomputed 53 data hashes and checked main and sensitivity process means.
-  All six PNGs and the E2E LaTeX table match the paper files byte for byte
-  with Matplotlib 3.10.5. Table 2 node and edge values match for all 21.
-  Recomputed medians of 3.24 for protocol time and 16.23 for exchanges
-  (Reformulator/Adaptive). DayTrader is the exception. The Off/Adaptive
-  protocol median is 6.06 and HTTP geometric mean is 1.71.
-* Installed 2,305 Jac files plus six overlay sources in a fresh linked
-  free-threaded venv, with no package-index Jac. Verified the module paths,
-  owner implementation, and enqueue hook. Compiled all 21 business modules.
-* Ran 56 selected regressions, covering call counts, constant-one binding,
-  dependency rows and the demand wait. A separate real PostgreSQL 18.6
-  test passed 14 checks including duplicate targets, empty slots, pruning,
-  overflow and permissions, with rollback and server shutdown.
-* Rebuilt all selected fixture graphs and exercised the offline oracles.
-  Parsed 134 JS modules and checked local requires. No full JS replay
-  or online cross-system equivalence run was performed in this checkout.
+The December 29 local verification used the selected components of the
+December 28 workloads. See [the mode-by-mode receipts](checks.json),
+[per-application hashes](workload-sources.csv), [runtime hashes](runtime.sha256)
+and [run identity](run.json). The files in the evidence directory retain
+the paper exports and checksum list.
 
-## Open before public release
+* Compared all 21 Jac programs, helper sources, fixture and expected-output
+  files where present with their input plans. Compared the operation lists
+  with the prepared inputs or menu generators. Two server files changed
+  relative to the earlier artifact, Contao and TYPO3. The 21 programs
+  match the new reference. No application code was tuned during packaging.
+* Checked the 21 Sequelize inputs and 21 Reformulator outputs against their
+  source directories. Regenerated the DBridge selection from the frozen rules
+  and verified 122 sites and all 21 staged programs against the measured locks.
+* Installed the local Jac source into a fresh 3.14t environment. Compiled
+  all 21 business modules. Ran 56 regression tests and 14 SQL checks on
+  PostgreSQL 18.6. An older test supplied an extra actor_text parameter to
+  an owner-only template. The test now binds that parameter only for full
+  ACL mode. The foreign-target visibility assertion remains in place.
+* Ran the matrix on 21 applications, four Jac modes and three JS arms.
+  The 84 Jac and 63 JS workflows cover 62 operations per mode, 434 operation
+  comparisons in total. These are correctness checks, with no timed repetitions.
+  Each fresh Jac case imported the actual fixture through SuiteImport. The
+  Off cases also ran all three JS programs on that graph, using the existing
+  SQL views and the transaction hook. The full JS output and order are checked
+  using strict assertions. Jac dataclass reports are converted to records and
+  compared by value with list order preserved. The oracle is regenerated
+  independently by scripts/fixtures.py. Run it before changing any saved input.
+* JDrive and both RW programs remap generated IDs at setup. The RW oracles
+  independently compute reads before and after changing a folder's trashed flag
+  or the expiration of an active grant. The check verifies the committed change,
+  resets it and reads back the restored logical graph. Jac checks node and edge
+  IDs, types, owners, application fields and endpoints. JS checks entire anchor
+  rows with explicit allowance for version and timestamp updates on the target.
+  Version counters need not rewind. Root-pair and cleanup counts match the
+  request counts for the read-only cases. In the OpenMRS Block run the pair
+  reader selected 384 operations.
+* An early validation runner loaded a fresh graph without updating planner
+  statistics. Its slow Block pass was stopped. The final harness runs ANALYZE
+  after seeding, checks transaction receipts and verifies RW reset. All four
+  modes were run from scratch with that harness. This does not change the
+  archived measurements or add an index.
+* Replayed 1,711 archived receipts, including 147 primary protocol groups
+  and 162 sensitivity groups. With Matplotlib 3.10.5 the seven PNG files
+  and the generated E2E LaTeX table match the paper checkout byte for byte.
+  PDF metadata and SVG element identifiers can vary across runs.
 
-* Package the HTTP and protocol observer drivers, seed import, full volume
-  builder, database restore workflow, read/write reset and state verification,
-  supplemental proxy, scheduling and raw-log analysis for a clean host.
-  A selection of run sections and a clone transform alone cannot regenerate
-  the full study. Do not cite the archive replay as an independent rerun.
-* Verify the JS dependencies and transformation tool from clean installations.
-  Resolve machine-specific worker settings and document measured host details.
-  Test the complete source-to-metrics loop on disposable small data.
-* Review redistribution permissions, including menu ports, transformed code,
-  third-party notices and the release license. The MIT text in jac/LICENSE
-  applies to Jac. It makes no licensing grant for the entire archive.
-  Inspect the staged tree and release metadata again before any publication.
-* Use fresh runtime secrets and remap recorded native IDs. No historical
-  JWT configuration, database credentials, Git submodules, large images
-  or prior repository history are required for the included local checks.
+## Limits
+
+These checks cover the registered operations, selected fixtures, single-owner
+policy and one local execution per mode. They do not prove equivalence for
+arbitrary inputs, concurrent writers, multi-tenant authorization or every
+possible learned state. Jac calls use the native runtime with an explicit
+actor and fresh request contexts. JS calls invoke the business functions
+inside transactions. No HTTP transport or login behavior is asserted here.
+
+The offline release does not include original multi-gigabyte database images,
+private service identities, raw host logs or the lab-specific orchestration
+system. The selected component builders and clone layout describe the data
+model. Repeating the full two-host performance campaign requires the volume
+builder, restore and reset orchestration, timing observers and delay proxy.
+The recorded measurements remain the source of the paper plots. The original
+Reformulator analysis toolchain was not rerun.
+
+For a permission error creating sockets, run on a host where an unprivileged
+user may bind loopback. For an import error, check that the checkout has not
+moved since installing the venv. For a slow initial run, allow the compiler
+cache to populate. Inspect the individual log files named by scripts/matrix.py
+for a nonzero exit. A warning in ttg_access_plan.py about a return inside
+finally is inherited from the pinned source. It does not imply a failed check.
+
+## Menu regression against the previous artifact
+
+The only application source changes since a96428795f75591ce2d18e46fef5cb7c58e036ea
+are the two menu server.jac files. The December 28 programs collect parent_id
+values using field_set for the existing child probes. The old code iterated
+over child objects to collect the same values. This changes what can be
+loaded from the database.
+
+For a separate [paired check](menu-comparison.json) we ran the two versions
+of each program under the December 28 runtime in all four Jac modes. Each
+version used the same five operations, selected graph and expected reports.
+All 80 operation results matched the oracle with list order preserved.
+Neither program changed persisted business state. These extra checks are
+excluded from the 434 primary comparisons. This checks observable results,
+not equality of SQL, payload sizes, performance or the two runtime versions.
+
+To repeat, use two clean copies of this release. In the second copy only,
+before running the menu matrix, substitute the two older server files.
+Use a clone containing the earlier commit.
+
+```sh
+for app in contao_navigation typo3_menu; do
+    git show "a96428795f75591ce2d18e46fef5cb7c58e036ea:workloads/$app/server.jac" > "workloads/$app/server.jac"
+done
+```
+
+Run the README setup in each copy and use
+`scripts/matrix.py --apps contao_navigation typo3_menu` with the local
+free-threaded interpreter. The old files intentionally fail the current
+source checksum check, so run the offline integrity check before substitution.

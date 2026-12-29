@@ -1,0 +1,48 @@
+--- supply_provenance/sequelize/business.js
++++ supply_provenance/dbridge/business.js
+@@ -38,9 +38,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await UsesInputChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, usable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await UsesInputChildren.findAll({where: {parent_id: member.id, owner_id: actor, usable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -58,9 +61,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await FromBatchChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, released: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await FromBatchChildren.findAll({where: {parent_id: member.id, owner_id: actor, released: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -71,11 +77,15 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await ProducedByChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, approved: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await CertifiedByChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, valid: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await ProducedByChildren.findAll({where: {parent_id: member.id, owner_id: actor, approved: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await CertifiedByChildren.findAll({where: {parent_id: member.id, owner_id: actor, valid: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+     }
+     return next;

@@ -1,0 +1,58 @@
+--- legal_evidence/sequelize/business.js
++++ legal_evidence/dbridge/business.js
+@@ -38,9 +38,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await PresentsChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, admissible: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await PresentsChildren.findAll({where: {parent_id: member.id, owner_id: actor, admissible: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -51,9 +54,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SupportedByChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, accepted: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SupportedByChildren.findAll({where: {parent_id: member.id, owner_id: actor, accepted: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -64,9 +70,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await CitesCaseChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await CitesCaseChildren.findAll({where: {parent_id: member.id, owner_id: actor, open: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -77,9 +86,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SchedulesChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, held: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SchedulesChildren.findAll({where: {parent_id: member.id, owner_id: actor, held: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;

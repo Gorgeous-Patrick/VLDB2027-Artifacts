@@ -1,0 +1,82 @@
+--- incident_causality/sequelize/business.js
++++ incident_causality/dbridge/business.js
+@@ -38,13 +38,18 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SubtaskChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await ChecksChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch2 = await RecordsChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SubtaskChildren.findAll({where: {parent_id: member.id, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await ChecksChildren.findAll({where: {parent_id: member.id, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+-      const rows2 = await RecordsChildren.findAll({where: {parent_id: member.id, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows2 = batch2.filter(row => row.parent_id === member.id);
+       for (const row of rows2) next.push(row);
+     }
+     return next;
+@@ -55,13 +60,18 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SubtaskChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await ChecksChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch2 = await RecordsChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SubtaskChildren.findAll({where: {parent_id: member.id, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await ChecksChildren.findAll({where: {parent_id: member.id, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+-      const rows2 = await RecordsChildren.findAll({where: {parent_id: member.id, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows2 = batch2.filter(row => row.parent_id === member.id);
+       for (const row of rows2) next.push(row);
+     }
+     return next;
+@@ -72,9 +82,12 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await CorrectiveChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await CorrectiveChildren.findAll({where: {parent_id: member.id, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+     }
+     return next;
+@@ -92,13 +105,18 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await SubtaskChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await ChecksChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch2 = await RecordsChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await SubtaskChildren.findAll({where: {parent_id: member.id, owner_id: actor, required: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await ChecksChildren.findAll({where: {parent_id: member.id, owner_id: actor, applicable: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+-      const rows2 = await RecordsChildren.findAll({where: {parent_id: member.id, owner_id: actor, confirmed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows2 = batch2.filter(row => row.parent_id === member.id);
+       for (const row of rows2) next.push(row);
+     }
+     return next;

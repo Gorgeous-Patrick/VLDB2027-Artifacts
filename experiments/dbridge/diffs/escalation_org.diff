@@ -1,0 +1,20 @@
+--- escalation_org/sequelize/business.js
++++ escalation_org/dbridge/business.js
+@@ -30,11 +30,15 @@
+     yield siblings;
+     const next = [];
+     if (!siblings.length) return next;
++    const {Op} = require('sequelize');
++    const ids = [...new Set(siblings.map(member => member.id))];
++    const batch0 = await DelegatesChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, approved: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++    const batch1 = await EmploysChildren.findAll({where: {parent_id: {[Op.in]: ids}, owner_id: actor, employed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
+     for (let i = 0; i < siblings.length; i++) {
+       const member = siblings[i];
+-      const rows0 = await DelegatesChildren.findAll({where: {parent_id: member.id, owner_id: actor, approved: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows0 = batch0.filter(row => row.parent_id === member.id);
+       for (const row of rows0) next.push(row);
+-      const rows1 = await EmploysChildren.findAll({where: {parent_id: member.id, owner_id: actor, employed: true}, order: [['seq','ASC'],['edge_id','ASC']]});
++      const rows1 = batch1.filter(row => row.parent_id === member.id);
+       for (const row of rows1) next.push(row);
+     }
+     return next;

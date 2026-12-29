@@ -3,6 +3,7 @@
 import sys
 from typing import TYPE_CHECKING
 
+from jaclang.access_policy import POLICY as ACCESS_POLICY
 from jaclang.meta_importer import JacMetaImporter  # noqa: E402
 
 # Register JacMetaImporter BEFORE anything else, so .jac modules can be imported

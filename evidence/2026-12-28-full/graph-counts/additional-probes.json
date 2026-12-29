@@ -1,0 +1,107 @@
+{
+  "openmrs_concept_set": {
+    "total": 1531,
+    "duplicated_key_probes": 381,
+    "vectors": [
+      "7526cb4d570fd8e3e0e3d10c99e58b12b3c5b5a02c509ff27b5ff2594fe641f2",
+      "fd6d1e6147a8cf9a1015f4c48e1aadba38d7403c86b13532847ad3f02927d0dc"
+    ],
+    "traces": [
+      "3d98d49b0fdbc411c7df95c0eb1a3295fbea965d00455f95c477ae5c8aef7cde",
+      "7fd47798fa4f8e7619e0e3b1bca5f67dbfab59b4c817cc595552708257de3f98"
+    ],
+    "note": "One Base lookup identity repeated inside a single observed Access; no Access removed.",
+    "archives": [
+      {
+        "sha256": "6e40b4d52b166a15951c191c58c6ad20ad08f28070de6eaff2f70812d369c902"
+      },
+      {
+        "sha256": "d4548d2ed4815995d5672b4f3904040253a80b37531aa5af79514b300a2b35de"
+      }
+    ]
+  },
+  "keycloak_attribute_inheritance": {
+    "total": 1661,
+    "duplicated_key_probes": 821,
+    "vectors": [
+      "e4ed2aef352ad58b00f1d6acb27eb2347eda0a80bf6c040e9c4817fd0aaabcb3",
+      "846268088f962e3a1290d0d62da0c74c748e2bf6ebb53eda8bde6633b6657741"
+    ],
+    "traces": [
+      "bc4c0e816238a01f244bd00dcf45e61fbad8882235469a55386b611c1d56bd8d",
+      "283ee6dae290f658e7258b54a6e697330bd1eba85a7720d90d557b5f3f34e937"
+    ],
+    "note": "One Base lookup identity repeated inside a single observed Access; no Access removed.",
+    "archives": [
+      {
+        "sha256": "9ed84b263cf98f48aba5bced3723b4d0b9d8b9fc67a497072ac25a85fdaffb6e"
+      },
+      {
+        "sha256": "f040f807bfef91312bea80c8c59a99738a1feedeec1ceba6347510b1a7049fc3"
+      }
+    ]
+  },
+  "openfga_check": {
+    "total": 3453,
+    "duplicated_key_probes": 1921,
+    "vectors": [
+      "d45fd9f48ffdf99d4e5286391e4d59179260c3a0f958a47675b750b707bc24bd",
+      "16c72452ac19474cfac76b2a1d59a91e4cba62d45c33b2a5c4cb7a785fd5edf8"
+    ],
+    "traces": [
+      "00cafaee10b321993501caa491ebcdde9d04b701729d5f20ed98a54efb5b44dc",
+      "8979a54706e037d3fcb773b55db3a0dfce8acd532b0f60fdcc962013a34caa99"
+    ],
+    "note": "One Base lookup identity repeated inside a single observed Access; no Access removed.",
+    "archives": [
+      {
+        "sha256": "bb2ccc17ce53c4b2fcabae272c6f2e0445e46ec37857f222f14ce182d6a9d6fc"
+      },
+      {
+        "sha256": "cf1c551fd9a862c23ab5ee9551e6ea871746fa1c80dbabaab415ae09ce4635f6"
+      }
+    ]
+  },
+  "jdrive_rw": {
+    "total": 290,
+    "duplicated_key_probes": 96,
+    "vectors": [
+      "540fb564f0454bbe53e2d1ad5b7d7ad8111368d5edb92d66a11b51c557c47fe8",
+      "53fc7647d55fa73796ed69ee4e5e5d669026c0f25a975ddba4bcd5404d18483c"
+    ],
+    "traces": [
+      "6e23b7fa71f7663721141a86fcae75e1cc81e26642c4410e79bf3a90a132b775",
+      "a819454f47dd202014f4c4f91d966bfe1d2b68d078a30c42f057d5d260ff841a"
+    ],
+    "note": "One Base lookup identity repeated inside a single observed Access; no Access removed.",
+    "archives": [
+      {
+        "sha256": "64619465fc8397b42e3d16878d6335c0891f08826741d3ec965f39beba5ce4d4"
+      },
+      {
+        "sha256": "a2162827fcf5371aeba250e520ae5cc190006730d9b378984f9d5320f090c7ef"
+      }
+    ]
+  },
+  "openfga_rw": {
+    "total": 2300,
+    "duplicated_key_probes": 1280,
+    "vectors": [
+      "4b1112b8ea20a35a216da7a62c443a766784b1185568085b06b374750a93e52b",
+      "5513edc2482ab5cec479de83df187391c3e522648d7e75be8fd75a36492cbfb4"
+    ],
+    "traces": [
+      "e2ec685e69d93ce8108f4ec3526d9570a13fb3150f5fa277a2814977d0cedb3c",
+      "4c23f9e4040b07263861318dde9ef8243b6a04fb69afbb90c529022a59cb761e"
+    ],
+    "note": "One Base lookup identity repeated inside a single observed Access; no Access removed.",
+    "archives": [
+      {
+        "sha256": "1e6c9be79d1f865fec1d6df3e21371fbe228a91c97f0bc358a96fd8f2f1adcb7"
+      },
+      {
+        "sha256": "9bb8bd0669a9894994b2437a6742f7c5376084059740684f934fcd09b478b8f3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "assembly_bom": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "d708912a920d6e8d2cd979aaedc3dea4cc11f91326a5e3d0b9a9a3c9b5051b40",
+      "models/index.js": "760ef68b403e9ad8171d1cf459ecb121cc9ed88edcff807ce06f59b2a22b08cf",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "atlas_lineage": {
+    "decision": "unchanged",
+    "entry": "workflow",
+    "files": {
+      "business.js": "2abc31ce1da93e9994d1e6d4631c8f0031b81a07a6f59cf6069d4030779d528c",
+      "models/index.js": "c67a2b32e296cfd612185d26c5179572455764b9c8872010549e13f2e3838c8b",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "clinical_rounds": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "a4f6fc7b53b7ae888580ce4fdf6c27f145b4fa25a35916fac8f9a04b2a6cfaf5",
+      "models/index.js": "7ca2eb2789c772e7e5ebd635acfd3da5a501040b084bf3424951a51d6fe29e77",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "contao_navigation": {
+    "decision": "local-set",
+    "entry": "workflow",
+    "files": {
+      "business.js": "403c1063acc7d08697eac0bf745e29339de63de046cbcd935d097dcfe29ba6e4",
+      "models/index.js": "dbe1fc301b373be0ab2c514ff426c255dd63ef00b47284ebd2ad40118b930ff9",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "curriculum_modules": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "871fe348d13283d260c3328fd72476595b9695302d95eecb3d5f76588ac7a889",
+      "models/index.js": "da60d08632d127a607a4d9949d65aaea9b7cc25cc61ac0c62fb78250a4b17441",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "daytrader": {
+    "decision": "local-combine",
+    "entry": "portfolio",
+    "files": {
+      "business.js": "4c85027ba617fca160dc308ea7f078b4fcd506d15070984a9ed8ecaf75382af4",
+      "models/index.js": "85a774589b8469899d389ee703183ac5cd445a084c801123d85476dacab97fd8",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "energy_distribution": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "00106e0fc214dfb89e3449987d54da3c6f535ac8c2c0a97dbe28345970d18cf0",
+      "models/index.js": "7bc88ef31b8291aac697301e04750729b1cfb7fd2ea2ea966a0ffd290985e346",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "erpnext_cost_rollup": {
+    "decision": "local-combine",
+    "entry": "workflow",
+    "files": {
+      "business.js": "ad2184751cb497a7b5cf2fa4bec8d27250a8a9fdbd12cf2c4ac80179248aee77",
+      "models/index.js": "72e8e07c1232ac10414177d1179699b7dbc336354966e998efbc45c0065bebe4",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "escalation_org": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "2acfacc27c262e110ff9c9e290a58d92c004a7fa23afe8aaf06cf3bf445e9a72",
+      "models/index.js": "6d8b5b8b751c99a53e85e51af5c5bf740b5fb60b3780ab052be2d8d47e6ce26d",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "incident_causality": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "d9e2527d571640043763559e3f3bc0406b388d544feeedc7ef7927a1e32af083",
+      "models/index.js": "6f8e0997c0fb522c54c78507b2dcaf6b2781cd49c3ad89daf02b5c9fa4fd1620",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "jdrive": {
+    "decision": "unchanged",
+    "entry": "tree",
+    "files": {
+      "business.js": "5c84e7222355fa9180ca050b0cc1ae5917dba94fd2798e9044cefb8ac34c788f",
+      "models/index.js": "8e46b2eea7a5eb196d707a8cffa39413c691d17a6f763ffa9caeb68039efddf1",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "jdrive_rw": {
+    "decision": "unchanged",
+    "entry": "readWrite",
+    "files": {
+      "business.js": "88797bf62ababbd0c9ffbe03f0c2a3a20bf2eb72c9db8483511cb6365d1e960a",
+      "models/index.js": "8e46b2eea7a5eb196d707a8cffa39413c691d17a6f763ffa9caeb68039efddf1",
+      "models/rw_anchor.js": "62eb4a5b2375425b51b46f39a77a9970c66e8c3157d6b01f7768332dfcc649de",
+      "mutation.js": "d534ff0b47e191d3e4407a3b4bd9e295fd30a8945cc77e198ef257e8a9803fdc",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "keycloak_attribute_inheritance": {
+    "decision": "local-projection",
+    "entry": "workflow",
+    "files": {
+      "business.js": "42cd4d4b320ffd3b4767a4b753db29a5ff35a1c2aa964bdc6ef247fba7132336",
+      "models/index.js": "8c7c1bf73bf2c56b61d18ca09dfcf36b02bc6fac506293cbe3f1842a50548406",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "legal_evidence": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "f64c5471004d34673e5aa659c9f1ff29e4e8cbbd7d55337c4db780ab1351f90b",
+      "models/index.js": "23b65481fcfe630d1de361c62c72e0cfaa1fee1020be22e7e4fd0d8f60f1ccf3",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "network_faults": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "cf88bc7fb5ccfc38f2f2e55ffd75d5bb0028ce95270e7b9f3b45b8e2e8553d62",
+      "models/index.js": "346967cd114b52954111891a5bae7b145d427000d3deb3b03b72e9ec7af5c3b5",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "openfga_check": {
+    "decision": "unchanged",
+    "entry": "workflow",
+    "files": {
+      "business.js": "053e4666e2309673bcb9ad6604e5d7233d026d0050712db17fafebfb4f69934b",
+      "models/index.js": "c80c4dd53861567d34337c0b0e427f42640ff37dbea145ee8232f83abc272f12",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "openfga_rw": {
+    "decision": "unchanged",
+    "entry": "readWrite",
+    "files": {
+      "business.js": "72d9afea7bf7b4587bd2a0a8bdf119c2a278ac8de9566b0df5a3aae00a013193",
+      "models/index.js": "c80c4dd53861567d34337c0b0e427f42640ff37dbea145ee8232f83abc272f12",
+      "models/rw_anchor.js": "62eb4a5b2375425b51b46f39a77a9970c66e8c3157d6b01f7768332dfcc649de",
+      "mutation.js": "d534ff0b47e191d3e4407a3b4bd9e295fd30a8945cc77e198ef257e8a9803fdc",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "openmrs_concept_set": {
+    "decision": "local-combine",
+    "entry": "workflow",
+    "files": {
+      "business.js": "612ec2dadc3afa566b1328c7923f7285d8a723d9e67c60423fedcf2d343fd8b2",
+      "models/index.js": "8bf0a82144bb98372f8845e93c1eac6879fd977c58462d3008d543b577d5932a",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "supply_provenance": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "cc61aa9cc119e6a6d22a718f966ddaf8be62c4509e73d60fedc71bdc907c4f1a",
+      "models/index.js": "44b789715a57109187526270f2f169be93f7a3e60ff831e5538c513ae386ec93",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "typo3_menu": {
+    "decision": "local-set",
+    "entry": "workflow",
+    "files": {
+      "business.js": "eb2cccfd19f616e27db47b406aabfe1df88d9462268b374ce599b24d36e0c528",
+      "models/index.js": "ad3bec87ca35f548b5be1dfa849674909e2412967a5f014959b4e118eb60c501",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  },
+  "watershed_reaches": {
+    "decision": "local-batch",
+    "entry": "workflow",
+    "files": {
+      "business.js": "aeb00cfba2c78aa5ff86de65f628304459dd29ad453aaee0fca5fa12f86bc691",
+      "models/index.js": "fe59b0b8d4762a699604d293e41234b2112355033ec27e6011c8b5af20d9a571",
+      "sequelize.js": "db995f3fadf01a4bc7bd6cec5c4dfc50a44a177a58b174a990dcbe4a3100089e"
+    }
+  }
+}

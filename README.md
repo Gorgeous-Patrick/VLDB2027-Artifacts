@@ -1,72 +1,93 @@
 # VisitWeave
 
-VisitWeave fuses dependent database reads in Jac traversals and prefetches
-across conditional continuations. This initial local snapshot contains the
-December 23 measurements and their offline evaluation pipeline.
+VisitWeave optimizes dependent PostgreSQL reads in Jac applications. A SQL block
+groups reads that can be issued together. A SQL region can cross conditional
+continuations. Adaptive estimates execution counts at runtime to decide how far to
+prefetch. Assume One uses the same mechanism with a constant estimate.
 
-## Replay the archived evaluation
+This checkout accompanies the **December 28 evaluation**. It includes the
+[measurements](evidence/2026-12-28-full/README.md), the frozen compiler and runtime,
+21 application workflows, and three executable JavaScript baselines per workflow.
+The [evaluation map](docs/PAPER.md) connects each result to its data and code.
 
-From the repository root, use Python 3.12 and run
+## 1. Inspect and reproduce the results offline
 
-    python3 scripts/verify.py
-    python3 -m venv .venv
-    .venv/bin/python -m pip install -r scripts/requirements.txt
-    .venv/bin/python scripts/replay.py
+Use Python 3.12 from the repository root. The first command uses the standard library
+only. It verifies the archived results, implementation hashes, selected fixtures,
+recorded validation coverage and the DBridge rewrite decisions.
 
-After dependency installation the replay runs offline, without PostgreSQL.
-It writes six figures in PDF, SVG and PNG and the workflow table in LaTeX
-to out/. See [the data guide](results/README.md) for the measurement units,
-trial populations, inclusion rules and archive boundaries.
+```sh
+python3 -B scripts/verify.py
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements.txt
+.venv/bin/python -B scripts/replay.py out/replay
+```
 
-## Local functionality checks
+The last step needs a new output path. Expect seven plots (five manuscript
+figures plus two separate protocol panels) in PDF, SVG and PNG, a LaTeX
+workflow table, and workloads.csv. No database or network is needed after
+installation. The main and sensitivity inputs both come from this round.
 
-Use Linux x86-64, free-threaded CPython 3.14 (tested with 3.14.6t), Node
-18.20.8 and PostgreSQL 18.6. Keep plotting in the separate Python 3.12
-environment. The Jac environment needs no third-party Python packages for
-these checks. Run all commands from a clean checkout root. Use a directory
-without a parent Jac project. Do not set PYTHONPATH or enable user plugins.
+## 2. Check the applications against PostgreSQL
 
-    python3.14t -I -m venv --without-pip .venv-ft
-    export XDG_CACHE_HOME="$PWD/.build/cache"
-    .venv-ft/bin/python -I -B scripts/install.py
-    .venv-ft/bin/python -I -B scripts/runtime.py
-    .venv-ft/bin/python -I -B scripts/catalog.py daytrader
-    .venv-ft/bin/python -I -B scripts/catalog.py
-    .venv-ft/bin/python -I -B -m unittest discover -s jac/tests/runtimelib -p 'test_ttg_*.py'
-    python3 -I scripts/fixtures.py
-    node scripts/check_apps.js
-    sha256sum -c docs/inputs.sha256 --quiet
+Tested on Linux x86-64 with free-threaded CPython 3.14.6, PostgreSQL 18.6,
+Node 18.20.8 and npm 10. Use a normal user, a clean checkout outside other
+Jac projects and a local filesystem. Allow loopback connections and at least
+2 GiB of scratch space. The first invocation builds a compiler cache.
+Use the PostgreSQL server binaries, including initdb and pg_ctl.
 
-The runtime loader checks the resolved module paths and overlay installation.
-The catalog lists each requested application walker and its traversal walker
-when they differ. A wrapper can have zero blocks. Compare static templates
-with the archived dynamic observations only after accounting for calls,
-workflow operations and singleton groups. The fixture test regenerates the
-selected components at seed 42. It compares 18 saved read-only references,
-checks JDrive traversal cardinality and checks the two before/after oracles
-offline. The Node check validates syntax and local imports in both arms.
-To install the JS libraries independently use `npm ci --prefix baselines --ignore-scripts`.
+```sh
+unset PYTHONPATH JAC_DB_URL JAC_ACCESS_POLICY JAC_BIND_LOGIN_ROOT VW_DIAG_BOUND_LOGIN
+export PG_BIN="$(pg_config --bindir)"
+export XDG_CACHE_HOME="$PWD/.build/cache"
+python3.14t -I -m venv --without-pip .venv-ft
+.venv-ft/bin/python -I -B scripts/install.py
+.venv-ft/bin/python -I -B scripts/runtime.py --mode adaptive-wait
+.venv-ft/bin/python -I -B scripts/catalog.py
+.venv-ft/bin/python -I -B -m unittest discover -s jac/tests/runtimelib -p 'test_ttg_*.py'
+.venv-ft/bin/python -I -B scripts/smoke.py
+npm ci --prefix baselines --ignore-scripts
+node scripts/check_apps.js
+.venv-ft/bin/python -I -B scripts/matrix.py --apps daytrader
+```
 
-For a database check install the server binaries including initdb and pg_ctl.
-On a host with PostgreSQL 18 available, select its bin directory explicitly.
-The test requires an unprivileged account with permission to listen on
-loopback. It ignores existing database URLs, initializes an isolated cluster,
-runs compiled queries over temporary tables, rolls back, and stops its server.
+Set PG_BIN directly if pg_config is absent. The venv links this checkout's
+Jac sources. It needs no PyPI distribution of Jac. Recreate it if you move
+the checkout. The smoke test checks 14 SQL cases in a rolled-back transaction.
+The matrix runner verifies an entire workflow in each selected Jac mode.
+Selecting Off also runs Sequelize, Reformulator and the DBridge reproduction
+against the same seeded graph. Use the full matrix to check all 147 combinations.
 
-    export PG_BIN=/usr/lib/postgresql/18/bin
-    .venv-ft/bin/python -I -B scripts/smoke.py
+```sh
+.venv-ft/bin/python -I -B scripts/matrix.py
+```
 
-Expect 14 checks and a new out/postgres-*.json receipt. No shared server or
-existing database is needed. Leave room for compiler caches and the temporary
-cluster. These checks exercise compiler plans, predictions, waiting and SQL
-semantics separately. They do not run the full HTTP measurement harness.
+Logs and checks.jsonl go to a fresh directory printed on startup. To inspect
+one mode, add e.g. `--apps openmrs_concept_set --modes base-wait`. The CLI
+mode names are off, base-wait (VW Block), adaptive-wait and adaptive-one-wait.
+To check the recorded results of a complete local matrix, substitute its
+printed directory for RUN below. If you split the run by mode, pass all
+four directories to the same command.
 
-## Navigation
+```sh
+python3 -B scripts/collect_checks.py RUN --output out/local-checks.json
+```
 
-* [Source and experiment provenance](docs/PROVENANCE.md)
-* [Paper evaluation map](docs/PAPER.md)
-* [Release status and outstanding work](docs/STATUS.md)
-* [Jac license](jac/LICENSE)
+Each case initializes an isolated loopback PostgreSQL cluster with a random
+password and stops it on exit. The comparison covers the selected component,
+business outputs, logical state and RW resets. Read [the validation notes](docs/STATUS.md)
+for scope, diagnostics and limitations.
 
-The full multi-host deployment is not yet packaged. This local snapshot is
-suitable for offline evaluation and the scoped checks above.
+## 3. Study the full experiment
+
+* [System source and runtime composition](docs/PROVENANCE.md)
+* [Paper crosswalk, statistics and execution protocol](docs/PAPER.md)
+* [Per-application source identities](docs/workload-sources.csv) and [check receipts](docs/checks.json)
+* [Application inputs](workloads/), [generators](datasets/), [JS programs](baselines/)
+* [Frozen DBridge rules](experiments/dbridge/frozen-v1/RULES-zh.md)
+* [Jac license](jac/LICENSE) and upstream notices in the relevant workloads
+
+The archived measurements cover 19 large databases. The local harness
+checks behavior on selected components. Reproducing the original two-host
+timings from newly restored images still requires infrastructure outside
+this checkout. See [release limits](docs/STATUS.md).
