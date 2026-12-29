@@ -15,21 +15,53 @@ def lines(path):
             yield json.loads(line)
 
 
-def check(directory):
-    assert (
-        __debug__ and json.loads((directory / "complete.json").read_bytes())["passed"]
+def check(directory, *, before_seal=False):
+    assert __debug__ and (
+        before_seal or json.loads((directory / "complete.json").read_bytes())["passed"]
     )
     plan = json.loads((directory / "plan.json").read_bytes())
     assert plan["restart"]
     aliases = {}
     if (directory / "reuse.jsonl").exists():
         for a in lines(directory / "reuse.jsonl"):
-            aliases[
-                (a["app"], a["study"], str(a["point"]), str(a["repeat"]), a["mode"])
-            ] = a
+            key = (a["app"], a["study"], str(a["point"]), str(a["repeat"]), a["mode"])
+            assert key not in aliases and a["evaluations"] == [3, 4, 5]
+            assert a["source_mode"] == alias_for(a["app"], a["mode"])
+            assert a["study"] == "main" or a["source_mode"] != a["mode"]
+            aliases[key] = a
+    from fold_live import fold
+
+    diagnostics = fold(directory, True)
+    from diagnostics import KINDS, PRED
+
+    diagnostic_business = 0
+    for app in plan["apps"]:
+        for layer, rep, mode, phases in plan["jobs"]:
+            if layer not in KINDS or layer == "prediction" and app not in PRED:
+                continue
+            cell = directory / f"{app}-main-main-{layer}-{rep}-{mode}"
+            requests = list(lines(cell / "http-raw.jsonl"))
+            assert requests[0]["path"] == "/user/login"
+            for r in requests:
+                assert (
+                    r["http_status"] == 200 and r["post_response_drain"]["pending"] == 0
+                )
+                if r["path"] == "/user/login":
+                    continue
+                ref = r["raw_response"]
+                assert (
+                    sha256((cell / ref["path"]).read_bytes()).hexdigest()
+                    == ref["sha256"]
+                )
+                if r["phase"] != "reset":
+                    assert r["server_generation"] == 2
+                    diagnostic_business += 1
     count = business = 0
     seen = set()
-    with (directory / "processes.csv").open() as f:
+    from contextlib import nullcontext
+
+    file = directory / "processes.csv"
+    with file.open() if file.exists() else nullcontext([]) as f:
         for r in csv.DictReader(f):
             app, study, point, metric, rep, mode = (
                 r[k] for k in ("app", "study", "point", "metric", "repeat", "mode")
@@ -41,6 +73,10 @@ def check(directory):
             alias = aliases.pop((app, study, point, rep, mode), None)
             if alias:
                 source = directory / alias["reference"]
+                assert (
+                    source.parent.name
+                    == f"{app}-{study}-{point}-protocol-{rep}-{alias['source_mode']}"
+                )
                 assert sha256(source.read_bytes()).hexdigest() == alias["sha256"]
                 rows = list(lines(source))[:6]
             else:
@@ -123,6 +159,10 @@ def check(directory):
                                 == q["sha256"]
                             )
                 assert not native
+            if not alias and metric == "protocol" and "server_ms" in rows[0]:
+                from server_time import join
+
+                assert join(path, json.loads(json.dumps(rows))) == rows
             scheduled = [
                 j[3] for j in plan["jobs"] if j[:3] == [metric, int(rep), mode]
             ]
@@ -135,8 +175,32 @@ def check(directory):
             (expected,) = scheduled
             assert [w["phase"] for w in rows] == expected
             for key, value in summarize(rows, metric).items():
-                assert float(r[key]) == value, (name, key)
-    assert seen and not aliases
+                assert (float(r[key]) if r[key] else None) == value, (name, key)
+    assert (seen or diagnostics) and not aliases
+    from requests_vw import recipe_for
+
+    expected = set()
+    for app in plan["apps"]:
+        for study in plan["studies"]:
+            points = (
+                [0, 1, 3]
+                if study == "rtt"
+                else recipe_for(app, study).get("sizes", ["main"])
+                if study == "request"
+                else ["main"]
+            )
+            for point in points:
+                for metric, rep, mode, _ in plan["jobs"]:
+                    if metric in KINDS:
+                        continue
+                    expected.add(f"{app}-{study}-{point}-{metric}-{rep}-{mode}")
+    assert expected == seen, (sorted(expected - seen)[:3], sorted(seen - expected)[:3])
+    print(
+        diagnostics,
+        "diagnostic cells,",
+        diagnostic_business,
+        "diagnostic business responses verified",
+    )
     assert all(
         json.loads(p.read_bytes())["retired"] for p in directory.glob("vw_trial_*.json")
     )
@@ -145,9 +209,16 @@ def check(directory):
         len(seen),
         "rows,",
         count,
-        "fresh cells,",
+        "fresh timing cells,",
         business,
-        "business responses verified",
+        "timed business responses verified",
+    )
+    return dict(
+        diagnostics=diagnostics,
+        timed=len(seen),
+        timed_fresh=count,
+        timed_reused=len(seen) - count,
+        business_responses=business + diagnostic_business,
     )
 
 

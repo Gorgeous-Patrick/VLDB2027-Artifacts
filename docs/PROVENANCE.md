@@ -131,3 +131,35 @@ the upstream deployments or establish performance for those deployments.
 JDrive is an author-developed Jac application. The ten synthetic workloads
 are identified by datasets/deep/catalog.py. They use three operations per
 workflow. The remaining two workloads are read/write extensions.
+
+## Live observer provenance
+
+[Observer manifest](../scripts/observers/sources.json) lists the 20 unchanged
+source files copied from the research workspace. The original relative paths
+are identifiers only. No file outside the checkout is loaded. In addition to
+the native server manifest, the following pieces were extracted or adapted.
+
+* compile_sites.py uses the audited projection from
+  visitweave-full-20261228/graph_current.py. The controller compiles the
+  current business source, including the recursive member map. The grouping
+  function in replay_groups.py is the function from graph-counts/replay.py.
+  The command scripts/check_grouping.py compares these plans against archived
+  events in a separate offline regression.
+* pg_records.py retains the duration parser and signature normalization from
+  visitweave-scale-db-20261215/analyze_cell.py. Its SSH export selects the
+  observed backend PIDs and transmits compressed digests and durations.
+  server_time.py joins these with the local capture. The simple-query path
+  uses the post-render SQL in the protocol event. Batch status and positional
+  SQL come from the driver observer. The match ignores whitespace, trailing
+  semicolons and parameter names, as in the study.
+* exchange_rules.py extracts the statement and exchange rules from
+  visitweave-cyclic-figures-20261213/exchanges/{plot_style,compose}.py.
+  combined_shapes.py extracts the joined-output and entry shape checks from
+  visitweave-full-20261228/{combined_shapes,replay_protocol}.py.
+  view_categories.json keeps just the view names and categories from the
+  scaling registry. The menu page and child views and the frozen DBridge
+  lateral statements have explicit rules in server_time.py.
+* diagnostics.py supplies the isolated server configuration, request identities
+  and capture paths. fold_live.py checks the paired counts, compares forecasts
+  on shared labels and reduces the per-unit usage ledgers. These replace
+  the laboratory archive and machine-specific command wrappers.

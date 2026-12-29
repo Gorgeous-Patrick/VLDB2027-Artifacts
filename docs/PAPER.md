@@ -47,5 +47,20 @@ observations here. Do not count those entries as independent runs. Inspect the
 
 The evidence package identifies archives by digest and includes per-workflow
 and per-process exports. Workload labels are the stable join keys. A digest
-alone cannot reconstruct an absent server log. A new two-host run produces
-no additional data points for these figures.
+alone cannot reconstruct an absent server log. A [new two-host run](TWO-HOST.md#full-run) has a separate
+output tree. To render its figures, use scripts/live_figures.py.
+
+| Paper output | New measurements under the round directory | Computation |
+|---|---|---|
+| Table 2 | main/vw_*.json | figures/populations.csv uses new database receipts. Selected subgraph counts are properties of the unchanged workload fixtures. |
+| Table 3 | baselines/, experiments/dbridge/ | Run scripts/check_dbridge.py to regenerate and check the frozen transformations. The site ledger and source counts are static. |
+| Figure 4 | main/graph-counts/ | Recompile each program, reconcile paired demand traces and replay each grouping. |
+| Figure 5 | main/processes.csv and cell wire and server logs | Group three protocol processes by workload and arm. Plot their means and ranges. |
+| Figure 6 | main/prediction-process.csv | Use the same eligible native observations for the two MSEs. |
+| Figure 7 | main/usage-eval-workflows.csv | Sum U and P within each process before averaging the three U/P ratios. |
+| Figure 8 | supplemental/processes.csv, reuse.jsonl and measured database sizes | Build figures/sensitivity.csv with 162 means and process ranges. |
+| Table 4 | main/processes.csv, metric http | Average process HTTP means in the four Jac modes. |
+
+The live renderer uses the same plotting functions as the offline replay.
+Only the latter verifies exact archived numbers. A repeat run will have its
+own timings, database sizes, predictions and scheduling outcomes.

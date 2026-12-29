@@ -1,0 +1,502 @@
+{
+  "scope": "Development verification. Completed two-host quick runs only. Local digests identify private smoke receipts. No performance claims.",
+  "postgres": "18.6",
+  "counts": {
+    "diagnostics": 32,
+    "timed": 31,
+    "timed_fresh": 31,
+    "timed_reused": 0,
+    "business_responses": 728
+  },
+  "runs": [
+    {
+      "run": "quick-20261229T223252.172090Z",
+      "apps": [
+        "openmrs_concept_set",
+        "contao_navigation"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "counts"
+      ],
+      "modes": [
+        "base",
+        "off"
+      ],
+      "diagnostics": 4,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 16,
+      "local_sha256": {
+        "plan.json": "25eb1c19a83b18b4bb90a2229291cd1ed29aeceb1e16eac320e9af225f375231",
+        "graph-counts/graph-counts.csv": "4996ef78c2eccee965d0549532aa56edc9bba78612a8e738ff65d2f793232a49"
+      }
+    },
+    {
+      "run": "quick-20261229T223349.289464Z",
+      "apps": [
+        "openmrs_concept_set",
+        "contao_navigation"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "prediction"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 2,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 32,
+      "local_sha256": {
+        "plan.json": "90b7af510c552c4c757f45d2a9358aed8bfdedbd738f7911cbfb4cfef32cba84",
+        "prediction.csv": "88f3af279da3435d4c16549fe0d5409ea2612ee595f41259cd373180d40943b7"
+      }
+    },
+    {
+      "run": "quick-20261229T223415.391950Z",
+      "apps": [
+        "openmrs_concept_set",
+        "contao_navigation",
+        "jdrive_rw"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "utilization"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 3,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 36,
+      "local_sha256": {
+        "plan.json": "e58175b91599de57720f70ce6ceda191c85fe9db60d9373758bac17df31da6e7",
+        "usage.csv": "f4e1f3e5177baedbb4c3f80b68aa86006edb94e5c1559401769336cbeb1497e1"
+      }
+    },
+    {
+      "run": "quick-20261229T223542.615318Z",
+      "apps": [
+        "openfga_check",
+        "keycloak_attribute_inheritance",
+        "typo3_menu"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "prediction"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 3,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 56,
+      "local_sha256": {
+        "plan.json": "ddbe16b8f64034e2e933f39e42eb3d36469362b67770d2104c4045d752c91cea",
+        "prediction.csv": "f8c8cf26abe7d2498b4f4aab2784cb825cb2d7bce0d3779951d1ccc59243974a"
+      }
+    },
+    {
+      "run": "quick-20261229T223623.029464Z",
+      "apps": [
+        "jdrive_rw",
+        "assembly_bom",
+        "openfga_rw"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "counts"
+      ],
+      "modes": [
+        "base",
+        "off"
+      ],
+      "diagnostics": 6,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 10,
+      "local_sha256": {
+        "plan.json": "7f3ef91ca9b79a92dd588a9f7e5a7363e12a575d5715582d5dd750524907275e",
+        "graph-counts/graph-counts.csv": "b2dc7963884fde8207d95f3a3a6f2297163333d5bf95dd5f9ef98fefb5ed7a05"
+      }
+    },
+    {
+      "run": "quick-20261229T223803.740515Z",
+      "apps": [
+        "typo3_menu"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "utilization"
+      ],
+      "modes": [
+        "adaptive",
+        "assume_one",
+        "base",
+        "off"
+      ],
+      "diagnostics": 4,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 80,
+      "local_sha256": {
+        "plan.json": "5689272ee04c3909853ae68a86127cb8ef149a0e8256303001056f74230a7bb7",
+        "usage.csv": "012f78d42a2ef0b97bf01161d4800a59b848e54e4ed6d905f3c22180218f1f21"
+      }
+    },
+    {
+      "run": "quick-20261229T223856.124737Z",
+      "apps": [
+        "openmrs_concept_set"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "adaptive",
+        "base"
+      ],
+      "diagnostics": 0,
+      "timed": 2,
+      "timed_fresh": 2,
+      "timed_reused": 0,
+      "business_responses": 24,
+      "local_sha256": {
+        "plan.json": "50fdb5c780ae3c4a6d0abb44e6cbbdca14b33d697646ae96b91d7b182417898f",
+        "processes.csv": "bf048b9b370a23a69cf6c0ec114fe9e6475744ada3abbfa299ca27c6bce17df8"
+      }
+    },
+    {
+      "run": "quick-20261229T223926.312537Z",
+      "apps": [
+        "jdrive"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "dbridge",
+        "reformulator",
+        "sequelize"
+      ],
+      "diagnostics": 0,
+      "timed": 3,
+      "timed_fresh": 3,
+      "timed_reused": 0,
+      "business_responses": 12,
+      "local_sha256": {
+        "plan.json": "84988cc60963f525cc759f0743f8b3e487e25df0770b4c7bae611b81b0e92c51",
+        "processes.csv": "d3a5bdac140cb2fa6bcf460b5edbf9802e84e937e9de2ac089480c3b81de8297"
+      }
+    },
+    {
+      "run": "quick-20261229T224211.100028Z",
+      "apps": [
+        "openfga_rw"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "adaptive",
+        "sequelize"
+      ],
+      "diagnostics": 0,
+      "timed": 2,
+      "timed_fresh": 2,
+      "timed_reused": 0,
+      "business_responses": 8,
+      "local_sha256": {
+        "plan.json": "2be46a3f33cbdcbe840b4033db94569b01d6ed1b88774708c65859e8835e4244",
+        "processes.csv": "ffd1ff4c2190303748b969f46471f6fb57f529098fc0ded65161b33a4360bea4"
+      }
+    },
+    {
+      "run": "quick-20261229T224253.918930Z",
+      "apps": [
+        "contao_navigation"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "counts",
+        "http",
+        "prediction",
+        "protocol",
+        "utilization"
+      ],
+      "modes": [
+        "adaptive",
+        "assume_one",
+        "base",
+        "dbridge",
+        "off",
+        "reformulator",
+        "sequelize"
+      ],
+      "diagnostics": 7,
+      "timed": 11,
+      "timed_fresh": 11,
+      "timed_reused": 0,
+      "business_responses": 330,
+      "local_sha256": {
+        "plan.json": "255e48ee99594c27e124b38491d7320752304ab04ead03b45b4ea47015868d3d",
+        "processes.csv": "f110a20aafece363ed25993893bbba532f0a36a68132f3d22fa823b2ed863607",
+        "graph-counts/graph-counts.csv": "7cd714b6925a0ac324daa004d9e5913af1028a9c2e8897dd7e2ae6143488e677",
+        "prediction.csv": "1158404a8aec0e5b6a2b5d9b3c74841c97c2904405986d176e0c093ee9be1192",
+        "usage.csv": "836aad9e6a29776d0493727a7d8bd16758a7a7a6e652d54f52e81e54bc452f4d"
+      }
+    },
+    {
+      "run": "quick-20261229T224618.078730Z",
+      "apps": [
+        "jdrive"
+      ],
+      "studies": [
+        "rtt"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 0,
+      "timed": 3,
+      "timed_fresh": 3,
+      "timed_reused": 0,
+      "business_responses": 12,
+      "local_sha256": {
+        "plan.json": "d9344b643b838e22e0fc00d95cd16260c4b6567ca4f4f3d20065b18867c70850",
+        "processes.csv": "336349e164ba540675f4bf499601dc200a195fe062d4a05eeab36b7ad604fcb1"
+      }
+    },
+    {
+      "run": "quick-20261229T224903.937955Z",
+      "apps": [
+        "openmrs_concept_set"
+      ],
+      "studies": [
+        "request"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "base"
+      ],
+      "diagnostics": 0,
+      "timed": 3,
+      "timed_fresh": 3,
+      "timed_reused": 0,
+      "business_responses": 36,
+      "local_sha256": {
+        "plan.json": "027a53c75948ae4bcc708e222e16fda0bd85ba918682ab4982f212580d4c7781",
+        "processes.csv": "4d60533b095e16cb14f77530e85e2feb98a62db214d4dd16fc8471281e0b3c4b"
+      }
+    },
+    {
+      "run": "quick-20261229T225017.716836Z",
+      "apps": [
+        "daytrader"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "dbridge"
+      ],
+      "diagnostics": 0,
+      "timed": 1,
+      "timed_fresh": 1,
+      "timed_reused": 0,
+      "business_responses": 4,
+      "local_sha256": {
+        "plan.json": "aa9602506ed711db3c62b2297c057bbe067354391ac7ff841cec98871338da4f",
+        "processes.csv": "02da37967b2c86dad4cc2b518e173f9c956ccfe6a886a8d2d762fae81db3f007"
+      }
+    },
+    {
+      "run": "quick-20261229T225025.251106Z",
+      "apps": [
+        "atlas_lineage"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "utilization"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 1,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 12,
+      "local_sha256": {
+        "plan.json": "71ad07cf7fce5d3460d19d8f11388cb8ccb7081af453e58c293b49ce114323fd",
+        "usage.csv": "78b1c320bb200ce42772d90e678a6b377ae4a5cb440e7b7aeabc84e94927815c"
+      }
+    },
+    {
+      "run": "quick-20261229T225034.793031Z",
+      "apps": [
+        "openfga_check"
+      ],
+      "studies": [
+        "db525"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "adaptive"
+      ],
+      "diagnostics": 0,
+      "timed": 1,
+      "timed_fresh": 1,
+      "timed_reused": 0,
+      "business_responses": 16,
+      "local_sha256": {
+        "plan.json": "75f08bc7d81b5509139678fbed0ad8473875d45a8346e6bd9f2e7a7f342e7f8f",
+        "processes.csv": "4052616adc61a6b339566c993a917ca72a8b4fe44709b5ada19369e99e5941b1"
+      }
+    },
+    {
+      "run": "quick-20261229T225110.356777Z",
+      "apps": [
+        "jdrive"
+      ],
+      "studies": [
+        "db950"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "sequelize"
+      ],
+      "diagnostics": 0,
+      "timed": 1,
+      "timed_fresh": 1,
+      "timed_reused": 0,
+      "business_responses": 4,
+      "local_sha256": {
+        "plan.json": "ba34669d02d3795169acf9f269e5be74ed42de5220e83a70070af8b7c02505bd",
+        "processes.csv": "74ee231a5711360255bf5b2339dd3c165d9b5c5545842466675add7b0261992c"
+      }
+    },
+    {
+      "run": "quick-20261229T225123.861939Z",
+      "apps": [
+        "jdrive_rw"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "base",
+        "dbridge"
+      ],
+      "diagnostics": 0,
+      "timed": 2,
+      "timed_fresh": 2,
+      "timed_reused": 0,
+      "business_responses": 8,
+      "local_sha256": {
+        "plan.json": "3791bb2938d069d1c3c0178a3c9c50d6aa7a557fd3db9b16704630a7dab2c612",
+        "processes.csv": "9ffd824b59ee5643473de509039289d21c44ff8b40d1faa8e452bf626829c28c"
+      }
+    },
+    {
+      "run": "quick-20261229T225213.936622Z",
+      "apps": [
+        "assembly_bom"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "protocol"
+      ],
+      "modes": [
+        "adaptive",
+        "reformulator"
+      ],
+      "diagnostics": 0,
+      "timed": 2,
+      "timed_fresh": 2,
+      "timed_reused": 0,
+      "business_responses": 24,
+      "local_sha256": {
+        "plan.json": "477e8e6791b2793f2aeca231a73ca1e11a72f901c7622dbe49eabbfe3b1bd4ff",
+        "processes.csv": "97ecfc288459e89c34400808b2f249d71960f954f975780f4f95309e43fd8fcf"
+      }
+    },
+    {
+      "run": "quick-20261229T225236.024609Z",
+      "apps": [
+        "openfga_rw"
+      ],
+      "studies": [
+        "main"
+      ],
+      "campaigns": [
+        "utilization"
+      ],
+      "modes": [
+        "adaptive",
+        "base"
+      ],
+      "diagnostics": 2,
+      "timed": 0,
+      "timed_fresh": 0,
+      "timed_reused": 0,
+      "business_responses": 8,
+      "local_sha256": {
+        "plan.json": "9e75429416338efeb4e9451a90070dd9ae5f6cfc4902abb5b3da10d37fcbd27b",
+        "usage.csv": "1f73f2270874e0e5aa0e6697b4676bd39f25aeebfaa027c165475376e647842d"
+      }
+    }
+  ]
+}

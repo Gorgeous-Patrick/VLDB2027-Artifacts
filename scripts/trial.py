@@ -12,6 +12,7 @@ import secrets
 import shutil
 import signal
 from cluster import cycle
+from diagnostics import KINDS
 import statistics
 import subprocess
 import sys
@@ -189,6 +190,9 @@ def run_cell(task, mode, metric, phases, db, env, result, credentials, state):
         finally:
             for name in (
                 "rows.jsonl",
+                "ledger.jsonl.gz",
+                "diagnostic.json.gz",
+                "wire.jsonl.gz",
                 "*-proof.json",
                 "e2e-overlay.json",
                 "restart.jsonl",
@@ -198,6 +202,13 @@ def run_cell(task, mode, metric, phases, db, env, result, credentials, state):
                 for f in Path(tmp).glob(name):
                     shutil.move(f, result / f.name)
             archive_http(tmp, result)
+    if metric in KINDS:
+        assert json.loads((result / "post-proof.json").read_bytes())["verified"]
+        assert all(
+            (result / n).stat().st_size > 0
+            for n in ("diagnostic.json.gz", "ledger.jsonl.gz")
+        )
+        return {"captured": metric}
     rows = [
         json.loads(line) for line in (result / "rows.jsonl").read_text().splitlines()
     ]
@@ -247,13 +258,44 @@ def run_cell(task, mode, metric, phases, db, env, result, credentials, state):
     return summarize(rows, metric)
 
 
+EXTRA = [
+    "server_ms",
+    "missing_durations",
+    "statements",
+    "id",
+    "payload",
+    "combined",
+    "control",
+    "write",
+    "unknown",
+]
+
+
 def summarize(rows, metric):
     samples = [r for r in rows if r["phase"] == "evaluation"]
     if metric == "http":
         assert all(r["http_ns"] > 0 and not r["events"] for r in rows)
         return {"http_ms": statistics.mean(r["http_ns"] for r in samples) / 1e6}
     assert all(r["events"] and not r["http_ns"] for r in rows)
+    extra = {}
+    if "server_ms" in samples[0]:
+        extra["missing_durations"] = sum(w["missing_durations"] for w in samples)
+        extra["server_ms"] = (
+            None
+            if extra["missing_durations"]
+            else statistics.mean(w["server_ms"] for w in samples)
+        )
+        extra["statements"] = statistics.mean(
+            sum(q["statement_slots"] for q in w["requests"]) for w in samples
+        )
+        for k in EXTRA[3:]:
+            extra[k] = statistics.mean(w["categories"].get(k, 0) for w in samples)
+        assert all(
+            sum(w["categories"].get(k, 0) for k in EXTRA[3:]) == len(w["events"])
+            for w in samples
+        )
     return dict(
+        **extra,
         protocol_ms=statistics.mean(union_ms(r["events"]) for r in samples),
         exchanges=statistics.mean(len(r["events"]) for r in samples),
         background=statistics.mean(sum(e[2] for e in r["events"]) for r in samples),
@@ -337,7 +379,21 @@ def measure(task, study, point, jobs, trial, state, env, out):
             check=True,
             timeout=240,
         )
+        if layer == "protocol":
+            from server_time import join
+
+            records = path / "rows.jsonl"
+            rows = join(
+                path,
+                list(map(json.loads, records.read_text().splitlines())),
+                control,
+                trial,
+            )
+            records.write_text("".join(json.dumps(w) + "\n" for w in rows))
+            values = summarize(rows, layer)
         print(values, flush=True)
+        if layer in KINDS:
+            continue
         write_result(out, app, study, point, layer, repeat, mode, values)
 
 
@@ -365,6 +421,7 @@ def write_result(out, app, study, point, layer, repeat, mode, values):
                 "exchanges",
                 "background",
                 "http_ms",
+                *EXTRA,
             ],
         )
         if not f.tell():

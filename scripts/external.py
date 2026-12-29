@@ -89,6 +89,9 @@ def run_external(job, token, secret, login_pid, before, check):
                 )
     finally:
         js.stop()
+    from server_time import js_wire
+
+    js_wire(js.requests)
     Path("js-proof.json").write_text(
         json.dumps(
             dict(

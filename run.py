@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent
 SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 from database import STUDIES
+from diagnostics import KINDS, PRED
 from requests_vw import GENERATORS, recipe_for, seed_rows, workload
 from trial import (
     APPS,
@@ -34,7 +35,22 @@ def schedule(action, modes, metric):
         + ["warmup"] * (1 if action == "quick" else 2)
         + ["evaluation"] * dict(quick=2, main=8, supplemental=3)[action]
     )
-    for layer in ["protocol", "http"] if metric == "both" else [metric]:
+    layers = (
+        ["protocol", "http", *KINDS]
+        if metric == "all"
+        else ["protocol", "http"]
+        if metric == "both"
+        else [metric]
+    )
+    for layer in layers:
+        if layer == "counts":
+            for m in ("off", "base"):
+                yield layer, 0, m, ["evaluation"]
+            continue
+        if layer == "prediction":
+            for r in range(repeats):
+                yield layer, r, "adaptive", phases
+            continue
         arms = [m for m in modes if layer == "protocol" or m in JAC]
         for repeat in range(repeats):
             shift = repeat % max(1, len(arms))
@@ -50,7 +66,7 @@ def execute(args, out, env):
     modes = args.modes or [
         m for m in MODES if args.action != "supplemental" or m != "base"
     ]
-    metric = args.metric or ("both" if args.action == "main" else "protocol")
+    metric = args.metric or ("all" if args.action == "main" else "protocol")
     if args.action == "supplemental" and not args.study_selected:
         studies = (*STUDIES, "rtt")
     else:
@@ -63,6 +79,16 @@ def execute(args, out, env):
         raise ValueError("HTTP measures Jac modes only")
     if len(set(modes)) != len(modes) or len(set(apps)) != len(apps):
         raise ValueError("Duplicate app or mode")
+    if metric in ("counts", "prediction", "all") and args.modes:
+        raise ValueError("Use the fixed mode sets for counts, prediction and all")
+    if metric in (*KINDS, "all") and (
+        args.action == "supplemental" or args.study != "main"
+    ):
+        raise ValueError("Diagnostics use primary workload inputs")
+    if metric == "prediction" and not PRED.intersection(apps):
+        raise ValueError("No prediction workload selected")
+    if metric == "utilization" and not set(modes).intersection(JAC):
+        raise ValueError("Utilization needs Jac modes")
     jobs = (
         [] if args.action == "prepare" else list(schedule(args.action, modes, metric))
     )
@@ -88,7 +114,7 @@ def execute(args, out, env):
     prepared = {}
     # Keep the protocol and HTTP campaigns in distinct working databases.
     campaigns = (
-        [[j for j in jobs if j[0] == layer] for layer in ("protocol", "http")]
+        [[j for j in jobs if j[0] == layer] for layer in ("protocol", "http", *KINDS)]
         if jobs
         else [[]]
     )
@@ -98,6 +124,8 @@ def execute(args, out, env):
         for study in studies:
             layout = "main" if study == "rtt" else study
             for app in apps:
+                if campaign and campaign[0][0] == "prediction" and app not in PRED:
+                    continue
                 if paper_supp and study == "main":
                     reuse(out, args.primary, app, study, "main", campaign)
                     continue
@@ -125,10 +153,22 @@ def execute(args, out, env):
                         task = workload(
                             app, layout, str(point) if study == "request" else "main"
                         )
+                        task["scale"] = scale
                         measure(task, study, point, local, trial, state, env, out)
                         if paper_supp:
                             reuse(out, args.primary, app, study, point, campaign)
-    (out / "complete.json").write_text(json.dumps({"passed": True}))
+    from fold_live import fold
+
+    if jobs:
+        fold(out)
+        from check_receipts import check
+
+        summary = check(out, before_seal=True)
+    else:
+        summary = {"prepared": list(prepared.values())}
+    (out / "complete.json").write_text(
+        json.dumps({"passed": True, **summary}, indent=2)
+    )
 
 
 def main():
@@ -186,7 +226,9 @@ def main():
                 metavar="MODE",
                 help=", ".join(MODES),
             )
-            c.add_argument("--metric", choices=["protocol", "http", "both"])
+            c.add_argument(
+                "--metric", choices=["protocol", "http", "both", *KINDS, "all"]
+            )
         else:
             c.set_defaults(metric=None, modes=None)
     plot = sub.add_parser("plot", help="Summarize a completed run and draw SVG charts")

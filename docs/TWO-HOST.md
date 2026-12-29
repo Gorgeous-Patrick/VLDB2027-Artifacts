@@ -83,7 +83,7 @@ use much less space. Check free space and WAL retention before a full build.
 
 Tested on Linux x86-64 with Python 3.12, free-threaded CPython 3.14.6,
 Node.js 18.20.8 and npm 10. Use the free-threaded executable for the Jac venv.
-The ordinary Python interpreter runs the controller. It needs no pip packages.
+The ordinary Python interpreter runs the controller. Only paper rendering and the full driver need the plotting environment.
 
 ```sh
 unset PYTHONPATH JAC_DB_URL JAC_ACCESS_POLICY JAC_BIND_LOGIN_ROOT VW_DIAG_BOUND_LOGIN
@@ -177,8 +177,9 @@ No automatic removal of existing databases occurs on the next launch.
 * Protocol modes are sequelize, reformulator, dbridge, off, base, adaptive
   and assume_one. The Jac selectors include the [recorded runtime hooks](PROVENANCE.md).
   The baseline programs are the shipped versions, including the DBridge reproduction.
-* Main defaults to both protocol and HTTP. Quick and supplemental default
-  to protocol. Use --metric http for Jac alone. Each metric uses a new process.
+* Main defaults to all five campaigns. Quick and supplemental default
+  to protocol. Use --metric both for just protocol and HTTP. Use --metric
+  http for Jac alone. Each measurement uses a new business process.
 * Supplemental covers JDrive, OpenMRS and OpenFGA with six modes, omitting Base.
   With no --study it runs the three population settings (db525, main, db950),
   three request sizes (request) and three delays (rtt). The relay runs even
@@ -192,6 +193,78 @@ No automatic removal of existing databases occurs on the next launch.
   process, file digest and workflow indices. Use all six arms together.
   Only fresh points are needed when selecting --study rtt alone.
   The quick-scale schedule runs each requested arm independently.
+
+## Full run
+
+The complete driver performs the following stages in order. Use the ordinary
+plotting venv on the application host and a separate free-threaded Jac venv.
+Reserve a new directory for each run. Keep the config and PostgreSQL password
+outside that directory.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements.txt
+.venv/bin/python -B scripts/full.py --output out/round
+```
+
+The corresponding individual commands, for use instead of the driver, are
+
+```sh
+python3 -B run.py main --all --output out/main
+python3 -B run.py plot out/main
+python3 -B run.py supplemental --all --primary out/main --output out/sensitivity
+python3 -B run.py plot out/sensitivity
+.venv/bin/python -B scripts/live_figures.py out/main out/figures --supplemental out/sensitivity
+```
+
+Omit --supplemental from the last command to render the primary results alone.
+The renderer requires complete paper-scale inputs. Partial and quick campaigns
+use run.py plot and their diagnostic CSV files. The live pipeline reads frozen
+programs, workload metadata, generator recipes and validation contracts.
+It never substitutes archived observations for unmeasured points.
+
+| Primary campaign | Selector | Independent cells | Output |
+|---|---|---:|---|
+| Client protocol time, durations and exchanges | protocol | 21 × 7 × 3 = 441 | processes.csv with metric protocol |
+| HTTP workflow latency | http | 21 × 4 × 3 = 252 | processes.csv with metric http |
+| Logical reads and dynamic groups | counts | 21 × 2 = 42 | graph-counts/graph-counts.csv |
+| Access-count prediction accuracy | prediction | 5 × 3 = 15 | prediction.csv |
+| Prefetch usage | utilization | 21 × 4 × 3 = 252 | usage.csv and usage-eval-workflows.csv |
+
+To exercise every campaign on one small database, run
+
+```sh
+python3 -B run.py quick --app contao_navigation --metric all --output out/check
+python3 -B scripts/check_receipts.py out/check
+python3 -B run.py plot out/check
+```
+
+The quick command schedules 18 cells for a prediction workload and 17 for
+other workloads. The counts campaign executes exactly one complete demand
+workflow in each of Off and Base with no warmup. The graph projection
+requires matching invocation and source sequences, or matching menu demand
+sites and ordered origins. Each Access retains its group IDs in
+graph-counts/assignments.jsonl.gz. An uncovered site must be an audited
+singleton. One block may form one region. Backend launches do not define
+these counts.
+
+Prediction runs use Adaptive on OpenMRS, OpenFGA, Keycloak, TYPO3 and Contao.
+Each learned prediction must precede native entry. Compare its squared error
+with constant one on the same labels. Preserve missing, cold and censored
+observations with reasons. Utilization runs use all four Jac modes with
+separate relationship and payload units. Sum counts over evaluation workflows
+per process. For prefetched P, demanded D, matched intersection I and actual
+use U, accuracy = I/P, coverage = I/D, effective utilization = U/D, unused =
+P − U. Figure 7 plots U/P. Undefined or incomplete ratios stay empty.
+Scalar-only projections are recorded separately when present. Diagnostics
+keep the raw ledgers and per-process reductions in compressed files and
+never contribute observations to either latency campaign.
+
+At paper scale the supplementary matrix contains 3 applications × 9 settings
+× 6 arms × 3 repeats. The controller records 384 new processes, 54 references
+to primary evaluations and 48 additional references to identical Sequelize
+programs. There are 486 timing entries in total. Keep both directories
+together to preserve the relative paths in reuse.jsonl.
 
 ## Measurement boundaries
 
@@ -243,15 +316,22 @@ files and excerpts. Deployment changes include generating test credentials,
 cloning rebuilt databases, checking graph rows from Node and passing paths
 through the two-host config. Keep the server log directory private. It may
 contain SQL values. The launcher retains these logs on the database host
-and does not aggregate PostgreSQL statement durations into summary.csv.
-The launcher does not reproduce the lab's pilot watchdog, archive transfer
-or full set of auxiliary observer studies.
+and retrieves only per-statement fingerprints, status and timing components
+via SSH after the business process and log interval close. PostgreSQL uses
+a per-backend prefix and C messages. The receiver checks database, PID,
+statement order, normalized SQL and status. It matches reset operations on
+pooled connections before excluding them. Server time sums parse, bind and
+execute durations or a simple statement duration. Missing execution time
+leaves the exact sum empty. Session startup Ready messages stay outside the
+exchange count. Multiple statements may share a Ready boundary. Unknown SQL
+shapes stay explicit in the unknown column. The launcher omits the original
+lab pilot watchdog and cold-storage archive transfer.
 
 ## Inspect a result
 
 * plan.json identifies the studies, processes, selected modes and phases.
   Database receipts include measured size, row counts and actor IDs.
-* Each directory contains worker.log and rows.jsonl with individual phases.
+* Each timing directory contains worker.log and rows.jsonl with individual phases.
   Each protocol event contains start ns, end ns and a background flag.
   Native login and service evidence is in http-raw.jsonl, native-proof.json
   or js-proof.json, and post-proof.json. Response files are relative to the
@@ -259,11 +339,11 @@ or full set of auxiliary observer studies.
   RTT runs include proxy.json and before.json/after.json.
 * processes.csv contains one mean per process or declared reference, excluding cold and
   warmup workflows. complete.json appears only after all checks and cleanup.
-  The plot command generates summary.csv and protocol.svg and/or http.svg.
+  The plot command generates summary.csv and SVGs for available protocol,
+  exchange, server and HTTP metrics. Diagnostic-only runs verify their CSVs.
   It averages process means and displays their range.
-* Use scripts/replay.py for the archived paper figures. The live runner
-  does not fold server log durations, dynamic graph grouping, prediction
-  events or utilization traces. It never updates evidence/.
+* Use scripts/replay.py for the archived paper figures. Use scripts/live_figures.py
+  for the new measurement set. Neither writes to evidence/.
 
 ## Scope of the two-host validation
 

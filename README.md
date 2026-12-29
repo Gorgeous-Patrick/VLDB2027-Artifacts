@@ -40,8 +40,8 @@ PostgreSQL instance. Database traffic goes directly over TCP.
 After setup, run these commands on the application host from the repository root.
 
 ```sh
-python3 -B run.py prepare --app daytrader
-python3 -B run.py quick --app daytrader --metric both --output out/first
+python3 -B run.py prepare --app contao_navigation
+python3 -B run.py quick --app contao_navigation --metric all --output out/first
 python3 -B scripts/check_receipts.py out/first
 python3 -B run.py plot out/first
 ```
@@ -51,21 +51,28 @@ Look for `complete.json`, `summary.csv`, `protocol.svg` and `http.svg` in
 additional background components. The launcher checks existing images or
 builds missing ones. Each app uses a disposable copy on the database host.
 
-## 3. Run at paper scale
+## 3. Run the full study on two hosts
+
+Follow the [two-host installation](docs/TWO-HOST.md) first. From the checkout
+on the application host, install the plotting environment and use a fresh path.
 
 ```sh
-python3 -B run.py main --all --output out/main
-python3 -B run.py plot out/main
-python3 -B run.py supplemental --all --primary out/main --output out/sensitivity
-python3 -B run.py plot out/sensitivity
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements.txt
+.venv/bin/python -B scripts/full.py --output out/round
 ```
 
-Reserve space for the [database populations](docs/DATABASES.md), a working
-copy and WAL. Check [measurement differences](docs/TWO-HOST.md#measurement-boundaries)
-before comparing new results with the paper. The live runner measures protocol
-time and exchanges, then runs a separate native Jac HTTP campaign. Each
-cell uses the original login, JWT, service and measurement client. The archived replay also covers
-graph counts, prediction and utilization.
+The driver prepares the databases, runs all 21 workloads, verifies the
+measurement records and runs all three sensitivity sweeps. It uses the bundled
+Jac in the separate free-threaded environment. Expect 1,002 primary cells
+and 486 sensitivity entries, including 102 documented references. Inspect
+`out/round/complete.json` and `out/round/figures/`. Each experiment writes
+new measurements under the output directory. Keep that directory private.
+
+For individual stages, commands, counts and validation limits, see the
+[live measurement guide](docs/TWO-HOST.md#full-run). Reserve space for
+[database populations](docs/DATABASES.md), working copies, WAL, raw
+responses and server logs before launching. Allow a long uninterrupted run.
 
 ## 4. Study the full experiment
 

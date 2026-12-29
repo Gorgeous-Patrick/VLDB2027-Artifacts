@@ -8,6 +8,51 @@ mentioned in the earlier checks below was retired after revision
 for the authenticated two-host checks and the distinction between historical
 direct invocation tests and the native HTTP path used by the current runner.
 
+## Live campaign checks, December 29
+
+The [development check log](live-checks.json) identifies 19 completed
+two-host smoke runs across 11 workloads with PostgreSQL 18.6. The runs
+cover 31 timing cells, 32 diagnostic cells and 728 business responses.
+The log records digests of private local outputs. It is separate from the
+published measurement data. Some early diagnostic folds were invoked
+separately during development. All listed directories passed the receipt
+checker after integration.
+
+* Contao completed the integrated quick schedule, including 7 protocol,
+  4 HTTP, 2 grouping, 1 prediction and 4 usage cells. The 330 responses
+  passed the oracles. The fresh count vector was 363 / 363 / 363 / 186.
+  OpenMRS produced 1,531 / 384 / 384 / 3. Both match the archived vectors.
+* All five prediction workloads returned scored and unscored observations.
+  Tested both write variants and representative applications including
+  Assembly BOM, Atlas and DayTrader. Only Contao ran all five campaigns in
+  a single smoke invocation.
+* Tested JDrive at all three injected RTTs, OpenMRS at 63, 255 and 1,023
+  request sizes, and the db525 and db950 recipe paths with two extra copies.
+  These are small databases. No 5.25 or 9.5 GB image was built for this check.
+* Earlier diagnostic failures exposed a hidden .jac directory, reset SQL on
+  reused connections, and a difference between named templates and rendered
+  simple SQL. The corrected checks use regular files and match complete
+  backend streams with the actual transmitted SQL. A temporary host session
+  terminated mid-sweep. An alternate port timed out. The interrupted sweep
+  was rerun from the first setting on a fresh instance on the reachable
+  port. Only complete runs are listed.
+* Recompiled all 21 programs and replayed their archived assignments. Tested
+  the paper plot adapters separately on archived process records, including
+  all 162 sensitivity means and ranges. These offline checks do not establish
+  end-to-end performance or live data at full scale.
+* The full dispatch test replaces the services and checks the unique job and
+  reference keys. The complete 1,386-process study, including all 21 large
+  workload runs, has not been rerun with this launcher. Reserve dedicated
+  storage and keep long runs independent of interactive terminal lifetimes.
+
+Recheck the controller and the archived grouping evidence from the checkout.
+
+```sh
+python3 -B scripts/test_trial.py
+python3 -B scripts/test_live.py
+.venv-ft/bin/python -I -B scripts/check_grouping.py
+```
+
 ## Earlier checks
 
 The December 29 local verification used the selected components of the

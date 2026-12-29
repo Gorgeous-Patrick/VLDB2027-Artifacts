@@ -25,6 +25,7 @@ from cluster import cycle
 from measurement_client import Client
 from workflow import login, run_workflows
 import runtime
+import diagnostics
 
 P = Path.cwd()
 assert P.parent == ROOT / "out" and __debug__
@@ -176,11 +177,16 @@ def service(client, mode):
     config(mode)
     cfg = P / f"service-config-{n}.json"
     plan = P / "launch.json"
+    entry, observers = (
+        diagnostics.configure(JOB, OBSERVERS)
+        if n == 2
+        else (NATIVE / "serve.py", OBSERVERS)
+    )
     plan.write_text(
         json.dumps(
             dict(
-                python_paths=[str(NATIVE), str(SCRIPTS), str(P)],
-                observer_installers=[dict(module=m) for m in OBSERVERS],
+                python_paths=[str(NATIVE), str(SCRIPTS), str(P), str(diagnostics.OBS)],
+                observer_installers=[dict(module=m) for m in observers],
                 control_module="control_server",
             )
         )
@@ -211,10 +217,14 @@ def service(client, mode):
         VW_PROFILE=mode,
         VW_WRITE=str(int(bool(WRITE))),
     )
+    if n == 2 and JOB["metric"] == "utilization":
+        env.update(
+            VW_UTILIZATION_DIAGNOSTIC="1", VW_UTIL_DISPATCH_DIR=str(P / "dispatch")
+        )
     log = P / f"service-{n}.log"
     with log.open("x") as stream:
         child = subprocess.Popen(
-            [sys.executable, "-I", "-B", NATIVE / "serve.py"],
+            [sys.executable, "-I", "-B", entry],
             env=env,
             stdin=subprocess.DEVNULL,
             stdout=stream,
@@ -265,7 +275,12 @@ def business_fields(value):
 class Prepared:
     operations = [dict(r, op_id=r["id"]) for r in JOB["requests"]]
 
+    ordinal = 0
+
     def invoke(self, client, op, ctx, phase):
+        if JOB["metric"] in diagnostics.KINDS:
+            diagnostics.dispatch(JOB, client, op, self.pid, self.ordinal, phase)
+            self.ordinal += 1
         return client.walker(op["walker"], op["body"], target=op["target"], phase=phase)
 
     def compare(self, client, op, envelope, ctx):
@@ -386,6 +401,15 @@ def record(client, workflows, login_pid, business_pid):
                 ),
                 file=out,
             )
+    if JOB["metric"] == "protocol":
+        from server_time import jac_wire
+
+        jac_wire(
+            units,
+            statements,
+            {r["request_id"] for w in workflows for r in w["business_requests"]},
+            {r["request"] for r in client.requests if r["phase"] == "reset"},
+        )
     (P / "native-proof.json").write_text(
         json.dumps(
             dict(
@@ -450,6 +474,7 @@ def main():
             evaluation=phases.count("evaluation"),
         )
         with service(client, JOB["mode"]) as pid:
+            Prepared.pid = pid
             assert login_pid != pid
             args = (SimpleNamespace(client=client), Prepared(), None)
             if WRITE:
@@ -467,7 +492,10 @@ def main():
                 )
             else:
                 workflows = run_workflows(*args, **counts)
-        record(client, workflows, login_pid, pid)
+        if JOB["metric"] in diagnostics.KINDS:
+            diagnostics.capture(JOB, workflows, pid)
+        else:
+            record(client, workflows, login_pid, pid)
     with service(client, "off") as post_pid:
         if WRITE:
             login(client, AUTH)

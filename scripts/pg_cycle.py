@@ -45,7 +45,16 @@ def main():
     subprocess.run(ctl + ["-m", "fast", "stop"], check=True, stdout=subprocess.DEVNULL)
     assert not (data / "postmaster.pid").exists()
     subprocess.run(
-        ctl + ["-l", str(log), "-o", "-c log_min_duration_statement=" + level, "start"],
+        ctl
+        + [
+            "-l",
+            str(log),
+            "-o",
+            "-c log_min_duration_statement="
+            + level
+            + " -c log_line_prefix='VW|%m|%p|%d|' -c lc_messages=C -c log_destination=stderr -c logging_collector=off -c log_statement=none -c log_parameter_max_length=0",
+            "start",
+        ],
         check=True,
         stdout=subprocess.DEVNULL,
     )

@@ -1,0 +1,197 @@
+{
+  "vw_rf_om_concept": {
+    "category": "payload"
+  },
+  "vw_rf_om_membership": {
+    "category": "combined"
+  },
+  "vw_rf_om_member_concept": {
+    "category": "combined"
+  },
+  "vw_erp_bom": {
+    "category": "payload"
+  },
+  "vw_erp_item": {
+    "category": "combined"
+  },
+  "vw_erp_child": {
+    "category": "combined"
+  },
+  "vw_rf_kc_user": {
+    "category": "payload"
+  },
+  "vw_rf_kc_attribute": {
+    "category": "combined"
+  },
+  "vw_rf_kc_group": {
+    "category": "payload"
+  },
+  "vw_rf_kc_member_group": {
+    "category": "combined"
+  },
+  "vw_rf_kc_parent_group": {
+    "category": "combined"
+  },
+  "vw_fga_object": {
+    "category": "payload"
+  },
+  "vw_fga_grant": {
+    "category": "combined"
+  },
+  "vw_fga_tuple": {
+    "category": "combined"
+  },
+  "vw_fga_target": {
+    "category": "combined"
+  },
+  "vw_ext_assembly_bom_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_assembly_bom_subassemblychildren": {
+    "category": "combined"
+  },
+  "vw_ext_assembly_bom_consumeschildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_haswardchildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_subwardchildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_hasroomchildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_houseschildren": {
+    "category": "combined"
+  },
+  "vw_ext_clinical_rounds_hastestchildren": {
+    "category": "combined"
+  },
+  "vw_ext_curriculum_modules_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_curriculum_modules_submodulechildren": {
+    "category": "combined"
+  },
+  "vw_ext_curriculum_modules_teacheschildren": {
+    "category": "combined"
+  },
+  "vw_ext_curriculum_modules_practiceschildren": {
+    "category": "combined"
+  },
+  "vw_ext_energy_distribution_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_energy_distribution_feedslinechildren": {
+    "category": "combined"
+  },
+  "vw_ext_energy_distribution_supplieschildren": {
+    "category": "combined"
+  },
+  "vw_ext_energy_distribution_measureschildren": {
+    "category": "combined"
+  },
+  "vw_ext_escalation_org_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_escalation_org_delegateschildren": {
+    "category": "combined"
+  },
+  "vw_ext_escalation_org_employschildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_requireschildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_subtaskchildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_checkschildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_recordschildren": {
+    "category": "combined"
+  },
+  "vw_ext_incident_causality_correctivechildren": {
+    "category": "combined"
+  },
+  "vw_ext_legal_evidence_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_legal_evidence_scheduleschildren": {
+    "category": "combined"
+  },
+  "vw_ext_legal_evidence_presentschildren": {
+    "category": "combined"
+  },
+  "vw_ext_legal_evidence_supportedbychildren": {
+    "category": "combined"
+  },
+  "vw_ext_legal_evidence_citescasechildren": {
+    "category": "combined"
+  },
+  "vw_ext_network_faults_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_network_faults_hasrackchildren": {
+    "category": "combined"
+  },
+  "vw_ext_network_faults_hasdevicechildren": {
+    "category": "combined"
+  },
+  "vw_ext_network_faults_uplinkchildren": {
+    "category": "combined"
+  },
+  "vw_ext_network_faults_reacheschildren": {
+    "category": "combined"
+  },
+  "vw_ext_supply_provenance_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_supply_provenance_producedbychildren": {
+    "category": "combined"
+  },
+  "vw_ext_supply_provenance_certifiedbychildren": {
+    "category": "combined"
+  },
+  "vw_ext_supply_provenance_usesinputchildren": {
+    "category": "combined"
+  },
+  "vw_ext_supply_provenance_frombatchchildren": {
+    "category": "combined"
+  },
+  "vw_ext_watershed_reaches_rootchildren": {
+    "category": "combined"
+  },
+  "vw_ext_watershed_reaches_feedschildren": {
+    "category": "combined"
+  },
+  "vw_holding": {
+    "category": "combined"
+  },
+  "vw_quote_for_holding": {
+    "category": "combined"
+  },
+  "vw_folder": {
+    "category": "payload"
+  },
+  "vw_child_folder": {
+    "category": "combined"
+  },
+  "vw_atlas_dataset": {
+    "category": "payload"
+  },
+  "vw_atlas_input": {
+    "category": "combined"
+  },
+  "vw_atlas_output": {
+    "category": "combined"
+  }
+}
