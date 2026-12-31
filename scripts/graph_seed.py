@@ -11,8 +11,16 @@ RUNTIME = "jaclang.runtime.archetype"
 LAYOUTS = ROOT / "datasets/layouts"
 
 
-def digest(value):
+def digest(value, *, app=None):
     encoded = json.dumps(value, sort_keys=True, separators=(",", ":")).encode()
+    if app == "erpnext_cost_rollup":
+        # The archived export normalized integral floats. Reproduce that
+        # encoding for the checksum only, never for the database payload.
+        def exported_number(token):
+            number = float(token)
+            return int(number) if number.is_integer() else number
+
+        return digest(json.loads(encoded, parse_float=exported_number))
     return hashlib.sha256(encoded).hexdigest()
 
 
@@ -86,13 +94,6 @@ def seed_rows(app, recipe):
         keys = {"@actor": actor}
         for node in fixture["nodes"]:
             keys[node["id"]] = ids[len(rows)]
-            # Integral ERP quantities went through JSON numbers in the seed export.
-            if app == "erpnext_cost_rollup":
-                fields = {
-                    k: int(v) if isinstance(v, float) and v.is_integer() else v
-                    for k, v in node["fields"].items()
-                }
-                node = dict(node, fields=fields)
             append(node, timestamp, owner=actor)
         edges = list(fixture["edges"])
         if app in CATALOG:
@@ -113,6 +114,6 @@ def seed_rows(app, recipe):
         }
 
     assert len(ids) == len(set(ids)) == len(rows)
-    if digest(rows) != recipe["seed_sha256"]:
+    if digest(rows, app=app) != recipe["seed_sha256"]:
         raise ValueError(f"{app}: seed differs from the recorded PostgreSQL snapshot")
     return rows, bindings

@@ -9,7 +9,10 @@ const { Client } = require('../baselines/node_modules/pg');
 
 const root = path.resolve(__dirname, '..');
 const read = name => fs.readFileSync(path.join(root, 'datasets', name), 'utf8');
-const spec = JSON.parse(fs.readFileSync(0, 'utf8'));
+const raw = JSON.parse(fs.readFileSync(0, 'utf8'));
+// Use parsed rows for metadata only. Re-encoding them would erase float scale.
+const spec = {...raw, seed: JSON.parse(raw.seed), component: JSON.parse(raw.component),
+    samples: JSON.parse(raw.samples)};
 const action = process.argv[2];
 assert(['build', 'verify'].includes(action));
 assert(/^vw_[a-z0-9_]+$/.test(spec.database) && spec.database.length < 64);
@@ -30,7 +33,7 @@ async function prepareSession(db) {
     await db.query("SELECT set_config('vw.namespace', $1, false)", [spec.namespace]);
     await db.query(`
         INSERT INTO pg_temp.seed
-        SELECT (r->>'seq')::int, r FROM jsonb_array_elements($1::jsonb) r`, [JSON.stringify(spec.component)]);
+        SELECT (r->>'seq')::int, r FROM jsonb_array_elements($1::jsonb) r`, [raw.component]);
     await db.query('ANALYZE pg_temp.seed');
 }
 
@@ -39,7 +42,7 @@ async function populate(db) {
     await db.query(`
         INSERT INTO anchors
         SELECT * FROM jsonb_populate_recordset(NULL::anchors, $1::jsonb)
-        ORDER BY seq`, [JSON.stringify(spec.seed)]);
+        ORDER BY seq`, [raw.seed]);
     await db.query("SELECT setval('anchors_seq_seq', $1)", [spec.seed.length]);
     // These workloads declare direct node/edge types without custom inheritance.
     await db.query('INSERT INTO graph_types SELECT DISTINCT arch_type, arch_type FROM anchors');
@@ -93,9 +96,11 @@ async function verify(db) {
     // Check every column, including seq and timestamps, against Python-generated rows.
     const reference = spec.seed.concat(spec.samples);
     const differences = await db.query(`
-        SELECT expected.seq FROM jsonb_populate_recordset(NULL::anchors, $1::jsonb) expected
+        SELECT expected.seq FROM jsonb_populate_recordset(NULL::anchors, $1::jsonb || $2::jsonb) expected
         LEFT JOIN anchors actual ON actual.id = expected.id
-        WHERE actual IS DISTINCT FROM expected LIMIT 5`, [JSON.stringify(reference)]);
+        WHERE actual IS DISTINCT FROM expected
+           OR actual.props::text IS DISTINCT FROM expected.props::text
+        LIMIT 5`, [raw.seed, raw.samples]);
     assert.deepEqual(differences.rows, []);
     const copies = await db.query(read('verify_copies.sql'), [
         spec.seed.length, spec.component.length, counts.anchors_rows,

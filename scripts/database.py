@@ -20,6 +20,8 @@ def catalog():
 
 def database_name(app, scale="quick", study="main"):
     suffix = "" if study == "main" else "_" + study
+    if app == "erpnext_cost_rollup":
+        suffix += "_typed"
     return f"vw_{app}{suffix}_{scale}"
 
 
@@ -41,7 +43,7 @@ def counts(rows, component, copies):
 def check_population(record, study, recipe, rows, component):
     ends = recipe["batch_ends"]
     inputs = dict(namespace=recipe["namespace"], batch_ends=ends, layout=component)
-    if digest(inputs) != recipe["clone_sha256"]:
+    if digest(inputs, app=record["database_id"]) != recipe["clone_sha256"]:
         raise ValueError(
             f"{record['app']}: clone inputs differ from the recorded build"
         )
@@ -104,6 +106,14 @@ def plan(record, scale, study="main"):
         expected=counts(rows, component, ends[-1]),
         recorded_bytes=recorded if scale == "paper" else None,
     )
+
+
+def encode_plan(spec):
+    """Keep row JSON opaque to Node so 1.0 reaches PostgreSQL as 1.0."""
+    message = dict(spec)
+    for key in ("seed", "component", "samples"):
+        message[key] = json.dumps(spec[key], separators=(",", ":"), allow_nan=False)
+    return json.dumps(message)
 
 
 def check_all(records):
@@ -177,7 +187,7 @@ def main():
         )
     result = subprocess.run(
         ["node", ROOT / "scripts/load_graph.js", args.action],
-        input=json.dumps(spec),
+        input=encode_plan(spec),
         text=True,
     )
     raise SystemExit(result.returncode)

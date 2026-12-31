@@ -105,6 +105,16 @@ for each. For write trials, use an isolated working copy, for example
 is connected to the template. A business reset may leave different versions
 or timestamps. Verify the pristine image before a run.
 
+ERPNext uses `vw_erpnext_cost_rollup_typed_quick` and
+`vw_erpnext_cost_rollup_typed_paper`. The launcher leaves earlier images
+without the `_typed` suffix untouched. Those images could store a fixture
+value such as `2.0` as `2`. PostgreSQL considers the two JSONB numbers
+equal, but the Jac prefetch validator distinguishes their decoded types.
+The builder retains the fixture's numeric representation through the Node
+transport and compares JSONB text for the seed and reference copies. Only
+the archived seed and layout checksum calculation uses the historical
+normalization of integral floats.
+
 Building all primary databases requires about 123.5 GB of stored data.
 The nine additional databases account for another 63.8 GB. Budget extra
 space for WAL, temporary files, working copies and backups. It is fine to

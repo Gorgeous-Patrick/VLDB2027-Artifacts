@@ -12,8 +12,27 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import run
+import database
 from trial import union_ms
 from requests_vw import workload, recipe_for, GENERATORS
+
+
+class TestTypedSeed(unittest.TestCase):
+    def test_erp_fixture_and_wire_types(self):
+        app = "erpnext_cost_rollup"
+        spec = database.plan(database.catalog()[app], "paper")
+        self.assertEqual(spec["database"], "vw_erpnext_cost_rollup_typed_paper")
+        # JSONB numeric equality cannot detect a lost decimal point.
+        message = json.loads(database.encode_plan(spec))
+        for key, copies in (("seed", 1), ("component", 1), ("samples", 2)):
+            rows = json.loads(message[key])
+            fields = [r["props"]["archetype"] for r in rows]
+            for name, count in (("operating_cost", 255), ("quantity", 255), ("stock_qty", 634)):
+                values = [f[name] for f in fields if name in f]
+                self.assertEqual(len(values), count * copies)
+                self.assertTrue(all(type(v) is float for v in values))
+            self.assertTrue(all(type(f["position"]) is int for f in fields if "position" in f))
+
 
 
 class TrialTests(unittest.TestCase):
