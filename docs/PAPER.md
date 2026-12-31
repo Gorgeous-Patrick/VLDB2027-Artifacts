@@ -1,21 +1,34 @@
 # Evaluation crosswalk
 
-Paper revision `0e2aaf64b960eff3c7047f5d4c907968c05155fc`. All archive
+This map follows the December 30 manuscript working copy based on
+`670c467dee565c51cbcd18fa7720f1b816fcf653`, including the revised
+protocol plot and combined RQ3 figure present locally after that commit.
+The measurements are still from December 28. All archive
 paths below are relative to [the current round](../evidence/2026-12-28-full/).
 Run `python3 -B scripts/verify.py` and then
 `.venv/bin/python -B scripts/replay.py out/replay` from the repository root.
 The latter builds all the items below into a fresh destination.
+To compare the archived replay with the manuscript files on Linux, run
+`(cd out/replay && sha256sum -c ../../docs/paper-outputs.sha256)`.
+These checksums cover the four manuscript PNGs and the LaTeX table.
+Font and rendering library versions can affect PNG hashes. PDF metadata
+and SVG identifiers can vary. Live measurements have their own values
+and should not be checked against these hashes.
 
 | Item | Scope | Source and archived input | Output |
 |---|---|---|---|
 | Table 2, workloads | 21 workflows on 19 databases | scripts/tables.py, workloads.csv, [database reconstruction](DATABASES.md) | workloads.csv |
 | Table 3, rewrites | 21 original and 42 comparison programs | scripts/check_dbridge.py, scripts/tables.py, baselines/, dbridge/programs.json, dbridge/sites.csv | workloads.csv and the reviewed site ledger |
 | Figure 4, RQ1 | One dynamic workflow for each application | graph-counts/replay.py, graph-counts/graph-counts.csv, scripts/plot_read_grouping.py | access-fusion |
-| Figure 5, RQ2 | 21 workflows, seven series | measurements/protocol-workflows.csv, dbridge/main-7.csv, scripts/plot_protocol_comparison.py | protocol-comparison, client-protocol-time, database-exchanges |
-| Figure 6, RQ3 | Five conditional workloads | measurements/prediction-events.jsonl.gz, results/prediction.csv, scripts/plot_current_results.py | recursive-call-prediction |
-| Figure 7, RQ3 | Same five workloads, two result types | results/usage-eval-workflows.csv, scripts/plot_prefetch_utilization.py | prefetch-utilization |
-| Figure 8, sensitivity | Three applications × three axes × three settings × six series | dbridge/supplemental-6.csv, supplemental/process.csv, supplemental/probes.csv, scripts/plot_large_db_sensitivity.py | sensitivity-combined |
-| Table 4, HTTP | 21 workflows, four Jac modes | results/operations.csv, results/e2e.csv, scripts/generate_e2e_table.py | e2e-workflows-table.tex |
+| Figure 5, RQ2 | 21 workflows, seven series | measurements/protocol-workflows.csv, dbridge/main-7.csv, graph-counts/graph-counts.csv, scripts/plot_protocol_comparison.py | protocol-comparison, client-protocol-time, database-exchanges |
+| Figure 6, sensitivity | Three applications × three axes × three settings × six series | dbridge/supplemental-6.csv, supplemental/process.csv, supplemental/probes.csv, scripts/plot_large_db_sensitivity.py | sensitivity-combined |
+| Figure 7, RQ3 | Five conditional workloads, count MSE and two consumption fractions | measurements/prediction-events.jsonl.gz, results/prediction.csv, results/usage-eval-workflows.csv, scripts/plot_rq3.py | rq3-prediction-utilization |
+| Table 4, HTTP | 21 workflows, four Jac modes | results/operations.csv, results/e2e.csv, graph-counts/graph-counts.csv, scripts/generate_e2e_table.py | e2e-workflows-table.tex |
+
+The individual plots `client-protocol-time`, `database-exchanges`,
+`recursive-call-prediction` and `prefetch-utilization` remain available
+for inspection. Use `scripts/replay.py` for the full set. The checksummed
+December 28 rebuild script predates the combined RQ3 figure.
 
 ## Population and metrics
 
@@ -55,11 +68,10 @@ output tree. To render its figures, use scripts/live_figures.py.
 | Table 2 | main/vw_*.json | figures/populations.csv uses new database receipts. Selected subgraph counts are properties of the unchanged workload fixtures. |
 | Table 3 | baselines/, experiments/dbridge/ | Run scripts/check_dbridge.py to regenerate and check the frozen transformations. The site ledger and source counts are static. |
 | Figure 4 | main/graph-counts/ | Recompile each program, reconcile paired demand traces and replay each grouping. |
-| Figure 5 | main/processes.csv and cell wire and server logs | Group three protocol processes by workload and arm. Plot their means and ranges. |
-| Figure 6 | main/prediction-process.csv | Use the same eligible native observations for the two MSEs. |
-| Figure 7 | main/usage-eval-workflows.csv | Sum U and P within each process before averaging the three U/P ratios. |
-| Figure 8 | supplemental/processes.csv, reuse.jsonl and measured database sizes | Build figures/sensitivity.csv with 162 means and process ranges. |
-| Table 4 | main/processes.csv, metric http | Average process HTTP means in the four Jac modes. |
+| Figure 5 | main/processes.csv, main/graph-counts/ and cell wire and server logs | Group three protocol processes by workload and arm. Plot means and ranges in Figure 4 group order. |
+| Figure 6 | supplemental/processes.csv, reuse.jsonl and measured database sizes | Build figures/sensitivity.csv with 162 means and process ranges. |
+| Figure 7 | main/prediction-process.csv, main/prediction.csv, main/usage-eval-workflows.csv | Use the same eligible native observations for both MSEs. Sum U and P within each process before averaging the three U/P ratios. |
+| Table 4 | main/processes.csv, metric http, and main/graph-counts/ | Divide the Off mean by each mode mean. Group by whether SQL blocks outnumber region entries. Compute geometric means from unrounded speedups with equal workload weights. |
 
 The live renderer uses the same plotting functions as the offline replay.
 Only the latter verifies exact archived numbers. A repeat run will have its

@@ -12,7 +12,10 @@ if __name__ == "__main__":
         [sys.executable, "-B", DATA / "rebuild.py", target.resolve()], check=True
     )
     sys.path.insert(0, str(ROOT / "scripts"))
+    import plot_rq3
     import tables
 
+    # Keep the checksummed round intact. The current manuscript combines RQ3.
+    plot_rq3.draw(DATA / "results", target)
     tables.export(target)
     print("Replayed into", target)

@@ -5,7 +5,9 @@ import argparse
 import csv
 import json
 from pathlib import Path
+from shutil import copyfile
 from statistics import mean
+from tempfile import TemporaryDirectory
 from check_receipts import check
 from database import VOLUMES, database_name
 from fold_live import table
@@ -38,6 +40,7 @@ def primary(d, out):
     import plot_protocol_comparison as protocol
     import plot_current_results as prediction
     import plot_prefetch_utilization as prefetch
+    import plot_rq3
 
     rows = measured(d, "main")
     assert len(rows) == 21 * 3 * 11
@@ -54,13 +57,23 @@ def primary(d, out):
         if r["metric"] == "protocol"
     ]
     table(out / "protocol-process.csv", data)
-    protocol.draw_combined(out, directory=out)
+    # The paper renderer reads sibling protocol/ and graph-counts/ inputs.
+    # Stage only the two live CSVs, without falling back to archived counts.
+    with TemporaryDirectory() as scratch:
+        root = Path(scratch)
+        (root / "protocol").mkdir()
+        (root / "graph-counts").mkdir()
+        copyfile(out / "protocol-process.csv", root / "protocol/protocol-process.csv")
+        copyfile(d / "graph-counts/graph-counts.csv", root / "graph-counts/graph-counts.csv")
+        protocol.draw_combined(out, directory=root / "protocol")
     for exchanges in (True, False):
         protocol.draw(out, exchanges=exchanges, directory=out)
     grouping.plot(d, out, graph_rows=read(d / "graph-counts/graph-counts.csv"))
     prediction.plot_count_error(out, d / "prediction.csv")
     usage = [dict(r, arm=ARM[r["mode"]]) for r in read(d / "usage-eval-workflows.csv")]
     table(out / "usage-eval-workflows.csv", usage)
+    copyfile(d / "prediction.csv", out / "prediction.csv")
+    plot_rq3.draw(out, out)
     prefetch.draw(prefetch.workflow_means(out / "usage-eval-workflows.csv"), out)
     cells = defaultdict(list)
     for r in rows:
@@ -70,7 +83,7 @@ def primary(d, out):
             )
     assert all(len(v) == 3 for v in cells.values())
     (out / "e2e-workflows-table.tex").write_text(
-        e2e.render_cells({k: mean(v) for k, v in cells.items()})
+        e2e.render_cells({k: mean(v) for k, v in cells.items()}, graph_dir=d)
     )
     images = []
     for app, ref in APPS.items():
@@ -145,10 +158,11 @@ def sweep(main, d, out):
         )
     assert len(points) == 162
     table(out / "sensitivity.csv", points)
-    sensitivity.plt.rcParams.update(
-        {"font.size": 7, "pdf.fonttype": 42, "svg.fonttype": "none"}
-    )
-    sensitivity.draw(points, out / "sensitivity-combined")
+    with sensitivity.plt.rc_context(
+        {"font.size": 7, "pdf.fonttype": 42, "svg.fonttype": "none",
+         "axes.linewidth": .55, "xtick.major.size": 2.5, "ytick.major.size": 2.5}
+    ):
+        sensitivity.draw(points, out / "sensitivity-combined")
 
 
 def main():

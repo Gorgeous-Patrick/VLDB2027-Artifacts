@@ -103,10 +103,9 @@ the paper exports and checksum list.
   modes were run from scratch with that harness. This does not change the
   archived measurements or add an index.
 * Replayed 1,711 archived receipts, including 147 primary protocol groups
-  and 162 sensitivity groups. With Matplotlib 3.10.5 the seven PNG files
-  and the generated E2E LaTeX table match paper revision
-  `0e2aaf64b960eff3c7047f5d4c907968c05155fc` byte for byte.
-  Later manuscript layouts can differ.
+  and 162 sensitivity groups. With Matplotlib 3.10.5 the four manuscript
+  PNGs and Table 4 match the December 30 paper working copy byte for byte.
+  See [the evaluation map](PAPER.md) for the revision and hash check.
   PDF metadata and SVG element identifiers can vary across runs.
 
 ## Reconstructed database checks

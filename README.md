@@ -24,9 +24,10 @@ python3 -m venv .venv
 .venv/bin/python -B scripts/replay.py out/replay
 ```
 
-The last step needs a new output path. Expect seven plots (five manuscript
-figures plus two separate protocol panels) in PDF, SVG and PNG, a LaTeX
-workflow table, and workloads.csv. No database or network is needed after
+The last step needs a new output path. Expect Figures 4–7 in PDF, SVG and PNG,
+Table 4 in LaTeX, and workloads.csv. Four additional plots expose the
+individual protocol, prediction and utilization results. See the
+[evaluation map](docs/PAPER.md) for filenames and reference checksums. No database or network is needed after
 installation. The main and sensitivity inputs both come from this round.
 
 ## 2. Run a two-host experiment
