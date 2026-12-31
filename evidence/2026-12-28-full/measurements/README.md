@@ -1,22 +1,23 @@
-# 大库主实验明细 · 2026-12-28
+# Primary measurements, December 28, 2026
 
-运行 `python3 -B measurements/verify.py`（从上一级目录）。只需要 Python 标准库。文件中的时间均以列名标注单位。下表按数据用途列出入口。
+From the parent directory, run `python3 -B measurements/verify.py`. This check
+uses only the Python standard library. Timing column names include the units.
 
-|数据|文件|粒度与范围|
+| Measurement | File | Unit and scope |
 |---|---|---|
-|七组协议时间、服务端时间、交换与语句数|[protocol-workflows.csv](protocol-workflows.csv)|21 应用 × 7 模式 × 3 进程 × 11 次工作流，共 4,851 行|
-|11 个非 Deep 应用的协议细项|[external-workflows.jsonl.gz](external-workflows.jsonl.gz) 和 [external-requests.jsonl.gz](external-requests.jsonl.gz)|6 个非 DBridge 对照，198 个进程，2,178 个业务工作流、6,336 个业务请求，另有 264 个 Jac RW 重置请求|
-|Deep10 六组专项|[deep/workflows.csv](../deep/workflows.csv)|180 进程，1,980 次工作流。helper 为辅助重构后的 Sequelize，reformulator 为其配对重写|
-|DBridge 规则复现|[dbridge/workflows.csv](../dbridge/workflows.csv)|63 进程，693 次工作流。只使用此次手工复现，不代表官方工具实测|
-|单独的 HTTP E2E 测量|[results/operations.csv](../results/operations.csv)|四种 Jac 模式，252 个进程，8,184 个请求，含冷启动与预热|
-|访问次数预测|[prediction-events.jsonl.gz](prediction-events.jsonl.gz)|5 应用、15 进程，213,213 条原始观测。按 app、repeat 和请求定位，保留所有阶段、未评分原因与实际计数|
-|预取数据使用|[usage-workflows.csv](usage-workflows.csv)|每个 workflow 分 relationship 与 payload 记录，两种单位分开统计。含冷启动与预热的 5,544 行，评估阶段 4,032 行|
-|动态分组|[输入](../graph-counts/input.jsonl.gz) 和 [逐次归属](../graph-counts/assignments.jsonl.gz)|按动态 Access 回放，21 个工作流共 22,784 次读取|
-|来源|[sources.csv](sources.csv) 与 [主清单](../audit.csv)|411 个用于追加明细的原始成员及所属压缩归档的 SHA-256。成员摘要对应原文件，导出表经标准化，包内文件摘要另见根目录 SHA256SUMS|
+| Client protocol time, server time, exchanges and statements | [protocol-workflows.csv](protocol-workflows.csv) | 21 workloads × 7 configurations × 3 processes × 11 workflows = 4,851 rows |
+| Protocol details for the 11 workloads outside Deep10 | [Workflows](external-workflows.jsonl.gz) and [requests](external-requests.jsonl.gz) | Six configurations excluding DBridge, 198 processes, 2,178 business workflows, 6,336 business requests and 264 separate Jac read/write reset requests |
+| Six configurations for Deep10 | [deep/workflows.csv](../deep/workflows.csv) | 180 processes and 1,980 workflows. The helper variant is the refactored Sequelize input. Reformulator uses the corresponding rewrite. |
+| DBridge manual reproduction | [dbridge/workflows.csv](../dbridge/workflows.csv) | 63 processes and 693 workflows. We applied the rules manually and did not run the official tool. |
+| Separate HTTP end-to-end measurements | [results/operations.csv](../results/operations.csv) | Four Jac modes, 252 processes and 8,184 requests including cold and warmup phases |
+| Access-count predictions | [prediction-events.jsonl.gz](prediction-events.jsonl.gz) | 5 workloads, 15 processes and 213,213 observations across all phases. Use the application, repeat and request to locate a record. Each record includes the actual count and any reason for exclusion. |
+| Prefetch use | [usage-workflows.csv](usage-workflows.csv) | Separate relationship and payload records for each workflow. There are 5,544 rows across all phases and 4,032 evaluation rows. |
+| Dynamic groups | [Input](../graph-counts/input.jsonl.gz) and [assignments](../graph-counts/assignments.jsonl.gz) | Replay the assignments of 22,784 dynamic reads in 21 workflows. |
+| Provenance | [sources.csv](sources.csv) and [archive inventory](../audit.csv) | SHA-256 digests for 411 source members used to export details and their containing archives. Member hashes cover the original files. The [round manifest](../SHA256SUMS) covers the normalized exports. |
 
-## 取数规则
+## How to interpret the records
 
-- `workflow_index` 从 0 开始。业务工作流 0 为冷启动，1–2 为预热，3–10 为评估。比较时只取 `phase=evaluation`，先按进程平均，再按三个进程等权平均。重置阶段会复用序号，不能只用序号连接。
-- 七组表中 `cpt_ms` 是应用端协议时间，`pg_ms` 是服务端日志时间之和。不要把背景、前台、等待、服务端或 HTTP 时间相加。请求级文件保留标量测量和请求标识，省略嵌套跟踪与初步分类。最终分类以 [exchanges-process](../results/exchanges-process.csv) 和 [DBridge 交换](../dbridge/exchanges-process.csv) 为准。
-- 预测以实际评分集合计算均方误差，常数 1 和学习估计使用相同观测。519 条评估观测因无可用预测不计入误差，不补零。访问次数的准确性不能直接替代延迟或利用率。
-- 本目录提供论文分析所需的测量明细。原始数据库镜像、现场日志、带认证上下文的运行目录保留在实验存储，未推送。失败启动及预跑不作为正式重复，审计清单单列预跑。
+- Business workflows use a zero-based `workflow_index`. Index 0 is cold, 1–2 are warmups and 3–10 are evaluations. Filter on `phase=evaluation`, average within each process, then average the three process means with equal weights. Reset records can reuse indices, so include the phase in joins.
+- In the seven-configuration table, `cpt_ms` measures client protocol time and `pg_ms` sums the server log durations. Foreground, background, wait, server and HTTP intervals can overlap. Do not add them. Request exports retain scalar measurements and identifiers but omit nested traces and preliminary classifications. See the final exchange classifications for [six configurations](../results/exchanges-process.csv) and [DBridge](../dbridge/exchanges-process.csv).
+- Both the learned estimator and the constant-one estimator use the same eligible observations for mean squared error. The 519 evaluation observations with no available prediction remain unscored. Do not replace them with zero. Count accuracy alone cannot establish latency or utilization.
+- The release includes the measurements used in the analysis. Database images, host logs and run directories containing authentication context remain in experiment storage. Failed launches and pilots do not count as formal repeats. The inventory identifies pilots separately.

@@ -48,7 +48,7 @@
     "wire_record.py": "33bd3ff0de8070e3bd2989303716f4607d6250fbff26f61379c7b49afd434928"
   },
   "paper_revision": "0e2aaf64b960eff3c7047f5d4c907968c05155fc",
-  "round_sha256": "9a4f982bbdbfffd49b1e10910e1a4cd19c4c8d49ee1fe59ebb3e0816d5088f2a",
+  "round_sha256": "3a90cc13daac1ee09e6411b11a0b8d6677ad29b7d0e1e0d7a5c92d7e485aedfb",
   "snapshot_manifest_sha256": "ac94e56a7b44c01809ef97f58591aad6161793d78c01dc800b609d9ef3f297b2",
   "source_commit": "c470832bff05c1cea1294c201362fc83bbcf8a65",
   "status": "closed"

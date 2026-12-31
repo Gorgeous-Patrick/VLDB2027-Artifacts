@@ -1,40 +1,95 @@
-# VisitWeave · 2026-12-28 · 主实验与扩展实验
+# VisitWeave primary and sensitivity experiments, December 28, 2026
 
-本轮共 1,711 份独立归档。主实验与扩展实验使用相同的运行时快照。未混入其他轮次的观测。
+The two studies use the same runtime snapshot. All 1,711 distinct archives
+come from this round.
 
-**[全量测量明细与字段说明](measurements/README.md)** · [七组逐工作流协议时间和交换](measurements/protocol-workflows.csv) · [预测观测](measurements/prediction-events.jsonl.gz) · [预取利用率逐工作流](measurements/usage-workflows.csv) · [HTTP 逐请求](results/operations.csv)
+- [Detailed measurements and field definitions](measurements/README.md) · [Protocol time and exchanges by workflow](measurements/protocol-workflows.csv) · [Prediction observations](measurements/prediction-events.jsonl.gz) · [Prefetch use](measurements/usage-workflows.csv) · [HTTP requests](results/operations.csv)
+- [Sensitivity methods and results](supplemental/README.md) · [Six series](dbridge/supplemental-6.csv) · [Process records](supplemental/process.csv) · [DBridge sources](dbridge/supplemental-process.csv) · [RTT probes](supplemental/probes.csv)
+- [Protocol time](summary/protocol-ms.csv) · [Exchanges](summary/ready.csv) · [Summed PostgreSQL processing time](summary/pg-ms.csv) · [SQL statements](summary/sql.csv)
+- [Process measurements](protocol/protocol-process.csv) · [Foreground exchanges](protocol/protocol-fg.csv) · [Background exchanges](protocol/protocol-bg.csv) · [Database populations](workloads.csv)
+- [HTTP latency](summary/e2e-ms.csv) · [Exchange categories](dbridge/main-7.csv) · [Block versus Sequelize](summary/base-vs-sequelize.csv) · [Read groups](graph-counts/graph-counts.csv) · [Prediction](results/prediction.csv) · [Prefetching](results/usage.csv) · [DBridge rules](dbridge/RULES.md)
 
-**[扩展实验方法和结果](supplemental/README.md)** · [六组对照](dbridge/supplemental-6.csv) · [逐进程](supplemental/process.csv) · [DBridge 来源](dbridge/supplemental-process.csv) · [RTT 探针](supplemental/probes.csv)
+## Design and configuration
 
-主实验含 1,279 份独立归档，含预跑 247 份。剩余 1,032 份包括协议主测 441、Deep 原始 JS 交叉核对 30、独立 HTTP 252、动态计数 42、预测 15 和利用率 252 份。
+The primary study has 1,279 archives, including 247 pilots. The other 1,032
+cover 441 protocol processes, 30 original Deep10 JavaScript cross-checks,
+252 separate HTTP processes, 42 dynamic grouping runs, 15 prediction runs
+and 252 prefetch utilization runs.
 
-- [协议时间](summary/protocol-ms.csv) · [协议交换](summary/ready.csv) · [PostgreSQL 日志处理时间之和](summary/pg-ms.csv) · [SQL 条数](summary/sql.csv)
+The 21 workloads use 19 databases of approximately 6.5 GB each. Each
+read/write variant shares its parent's image. Each configuration uses three
+independent processes. Each process runs one cold workflow, two warmups
+and eight evaluation workflows. We average the evaluations within each
+process and then weight the three means equally. Each table entry covers
+a complete workflow, which may contain multiple HTTP requests.
 
-- [逐进程数据](protocol/protocol-process.csv) · [前台交换](protocol/protocol-fg.csv) · [后台交换](protocol/protocol-bg.csv) · [数据库规模](workloads.csv)
+The 441 protocol measurements exclude the pilots and the 30 extra Deep10
+cross-checks. For Deep10, Sequelize and Reformulator use the paired inputs
+after helper extraction. DBridge is a manual reproduction of selected
+published rules. We did not run the official compiler. In the tables, Seq
+means Sequelize, Reform means Reformulator, Base means VW Block and One
+means VW Assume One.
 
-21 个 workload，19 份约 6.5 GB 的数据库，RW 变体共用母应用镜像。每组 3 个独立进程，每进程 1 次冷启动、2 次预热和 8 次评估。表中每行对应完整 workflow 的均值，先取进程内评估均值，再等权平均 3 个进程。441 条结果不含预跑和额外 30 条原始 Deep JS 交叉校验。Deep10 的 Seq 与 Reform 使用辅助重构后的配对输入。DBridge 为已发表规则的手工复现，未运行官方编译器。各阶段分时测量。One 为 Assume One。
+The implementation starts from jac-ttg revision
+`c470832bff05c1cea1294c201362fc83bbcf8a65` with the frozen runtime, post4,
+the Atlas fix, native execution for single-read Base blocks, two-hop support
+and compact projection. The wait point is enabled and capacity is 16,384.
+Prepared statements and origin-based reuse are disabled. Native caching
+remains enabled. Read-only Jac workloads use a fixed identity and owner-only
+access with no concurrent writes. Entry-root loading, type mapping and
+transaction control are combined. Read/write workloads retain native
+transactions. Contao and TYPO3 project sets of `parent_id` values. The study
+does not establish snapshot equivalence under concurrent writes.
 
-Client Protocol Time (cpt) 单位为毫秒，合并客户端前后台发送到 PostgreSQL Ready 的重叠区间。pg 为 PostgreSQL 记录的处理时长之和。exchanges 按 Ready 计数，等于前台 fg 与后台 bg 之和。sql 为成功执行语句数。同一次交换可含多条 SQL。以上列均为每 workflow 数值。
+## Verification and retries
 
-版本采用 jac-ttg c470832bff05c1cea1294c201362fc83bbcf8a65 加冻结运行时与 post4、Atlas、单读取 Base 原生回退、两跳适配和压缩投影，等待点开启，容量 16384。关闭 prepared statements 和按 origin 复用，保留原生缓存。只读 Jac 固定身份、owner-only、无并发写，入口根对象、类型映射和事务控制合并，RW 保留原生事务。Contao、TYPO3 使用 parent_id 字段集合投影。此设置不验证并发写时提前取得业务快照的等价性。
+Run `python3 -B verify.py` in this directory to check digests, protocol phases,
+HTTP timing, dynamic grouping replay and process means. To regenerate all
+current manuscript figures with the plotting environment, run
+`.venv/bin/python -B scripts/replay.py out/replay` from the repository root
+with a fresh destination. The original command `python3 -B rebuild.py NEW_OUTPUT_DIR`
+in this directory reproduces the archived round.
 
-[独立 E2E](summary/e2e-ms.csv) · [七组协议分类](dbridge/main-7.csv) · [Base 与 Sequelize](summary/base-vs-sequelize.csv) · [动态分组](graph-counts/graph-counts.csv) · [预测](results/prediction.csv) · [预取](results/usage.csv) · [DBridge 规则](dbridge/RULES-zh.md)
+A local port conflict ended a JDrive RW precheck before any business request.
+After confirming database shutdown, we retried that cell with the same
+configuration. A read-only JDrive counting precheck encountered a copy
+previously used by the write variant. No business measurement had started.
+We isolated the JDrive and OpenFGA read-only diagnostics from the write
+variants, restored separate copies of the original images and repeated the
+failed cell. Protocol and HTTP results were unchanged. Archive counts include
+only successful cells.
 
-本目录运行 `python3 -B verify.py` 检查归档摘要、协议阶段一致性、HTTP 计时、动态分组重放和进程均值。使用论文绘图环境运行 `python3 -B rebuild.py NEW_OUTPUT_DIR` 可在新目录生成主实验图表。JDrive RW 的一次预校验因本机端口占用退出，业务请求数为零。确认数据库已停后按相同配置从该单元重试。归档数仅计成功单元。时间均为 ms/workflow。点估计不代表统计显著性。
+## Metrics
 
-只读 JDrive 计数首次预校验遇到已用于 RW 的副本，未进入业务测量。续跑将 JDrive、OpenFGA 的只读诊断与 RW 隔离，按原镜像恢复独立副本，重做该失败单元。协议与 E2E 测量值未变。
+Protocol, HTTP and utilization measurements came from separate runs. All
+times below are in milliseconds per workflow. Client protocol time (`cpt`)
+is the union of foreground and background intervals from client send to
+PostgreSQL ReadyForQuery. Server time (`pg`) sums PostgreSQL log durations.
+Exchange counts equal foreground plus background ReadyForQuery counts.
+One exchange can carry several successful SQL statements (`sql`).
 
-## 统计口径与复核
+The [protocol data](protocol/) cover seven configurations. The HTTP study
+covers four Jac modes. Dynamic grouping uses paired Off and Base logical
+events for the same workflow. It retains unmerged reads as singletons and
+allows a single SQL block to form a region. Background launches and
+protocol exchanges have separate counters.
 
-协议、E2E 与利用率取自各自的独立采集。协议图用 protocol/ 下的七组数据。E2E 只包含四种 Jac 模式。动态计数使用同一工作流的 Off 与 Base 逻辑事件，保留未合并的单次读取，单个 SQLBlock 也可以自成 SQLRegion。后台启动次数和协议交换数单独统计。
+Prediction results cover five conditional workloads. Both estimators use
+the same scored observations. Unscored observations remain separate.
+The [workflow utilization records](results/usage-eval-workflows.csv)
+distinguish relationships from payloads. Let P denote prefetched units, D
+demanded units and U units actually consumed from prefetch. Accuracy is
+|P ∩ D| / |P|, coverage is |P ∩ D| / |D|, effective utilization is |U| / |D|
+and the overfetch fraction is (|P| − |U|) / |P|. Undefined ratios are blank.
 
-预测表只含五个条件应用。在同一可评分集合比较访问次数估计与常数 1 的均方误差，未评分记录单列。利用率按关系和对象分开，P 为预取，D 为需求，U 为实际使用。accuracy = intersection/P，coverage = intersection/D，effective = U/D，overfetch_fraction = (P − U)/P。分母为零的比率留空。按 workflow 复核请使用 [逐工作流数据](results/usage-eval-workflows.csv)。
+Speedup divides the comparison mean by the Adaptive mean for each workload.
+Geometric means give each workload equal weight. Values below one indicate
+slower Adaptive execution. Point estimates alone do not establish statistical
+significance.
 
-七组协议的比较以各应用的三进程均值为单位。加速比为对照时间除以 Adaptive 时间，各应用等权取几何平均。比值小于 1 表示 Adaptive 较慢。
+## Client protocol time
 
-## Client Protocol Time
-
-|应用|Seq|Reform|DBridge|Off|Base|Adaptive|One|
+|Workload|Seq|Reform|DBridge|Off|Base|Adaptive|One|
 |---|---:|---:|---:|---:|---:|---:|---:|
 |JDrive|99.73|99.37|99.55|94.08|12.07|12.86|12.80|
 |DayTrader|55.70|3.30|3.31|47.98|9.73|9.70|9.49|
@@ -58,21 +113,18 @@ Client Protocol Time (cpt) 单位为毫秒，合并客户端前后台发送到 P
 |TYPO3|166.64|166.99|154.76|169.28|166.88|76.86|168.21|
 |Contao|211.59|216.70|222.19|236.00|220.36|117.39|195.06|
 
-相对 Seq，Adaptive 均值较低的应用占 21/21，几何平均加速比为 4.952×。
+| Comparison | Workloads with lower Adaptive mean | Geometric mean speedup |
+|---|---:|---:|
+| Seq | 21/21 | 4.952× |
+| Reform | 20/21 | 3.775× |
+| DBridge | 20/21 | 3.718× |
+| Off | 21/21 | 4.742× |
+| Base | 16/21 | 1.339× |
+| One | 11/21 | 0.986× |
 
-相对 Reform，Adaptive 均值较低的应用占 20/21，几何平均加速比为 3.775×。
+## Protocol exchanges per workflow
 
-相对 DBridge，Adaptive 均值较低的应用占 20/21，几何平均加速比为 3.718×。
-
-相对 Off，Adaptive 均值较低的应用占 21/21，几何平均加速比为 4.742×。
-
-相对 Base，Adaptive 均值较低的应用占 16/21，几何平均加速比为 1.339×。
-
-相对 One，Adaptive 均值较低的应用占 11/21，几何平均加速比为 0.986×。
-
-## 协议交换次数
-
-|应用|Seq|Reform|DBridge|Off|Base|Adaptive|One|
+|Workload|Seq|Reform|DBridge|Off|Base|Adaptive|One|
 |---|---:|---:|---:|---:|---:|---:|---:|
 |JDrive|196.00|196.00|196.00|196.00|5.00|5.00|5.00|
 |DayTrader|103.00|4.00|3.00|103.00|4.00|4.00|4.00|
@@ -96,9 +148,9 @@ Client Protocol Time (cpt) 单位为毫秒，合并客户端前后台发送到 P
 |TYPO3|302.00|302.00|302.00|302.00|302.00|43.88|37.00|
 |Contao|378.00|378.00|378.00|378.00|378.00|95.88|25.00|
 
-## 独立 HTTP E2E
+## HTTP end-to-end time measured separately
 
-|应用|Off|Base|Adaptive|One|
+|Workload|Off|Base|Adaptive|One|
 |---|---:|---:|---:|---:|
 |JDrive|186.08|110.45|109.13|109.72|
 |DayTrader|111.28|76.23|76.94|77.56|
@@ -122,12 +174,24 @@ Client Protocol Time (cpt) 单位为毫秒，合并客户端前后台发送到 P
 |TYPO3|382.61|399.48|360.54|525.51|
 |Contao|529.30|544.84|506.95|676.53|
 
-相对 Off，Adaptive 均值较低的应用占 21/21，几何平均加速比为 1.457×。
+| Comparison | Workloads with lower Adaptive mean | Geometric mean speedup |
+|---|---:|---:|
+| Off | 21/21 | 1.457× |
+| Base | 18/21 | 1.109× |
+| One | 13/21 | 1.016× |
 
-相对 Base，Adaptive 均值较低的应用占 18/21，几何平均加速比为 1.109×。
+## OpenMRS foreground breakdown
 
-相对 One，Adaptive 均值较低的应用占 13/21，几何平均加速比为 1.016×。
+The [breakdown](summary/openmrs-foreground.csv) groups eight evaluation
+workflows by mode, process and category and reports per-workflow means.
+Neither configuration had background exchanges or overlapping intervals.
+`remainder_ms` subtracts server log time from client protocol time. It
+includes sources of delay beyond the network. `sent_bytes` covers outbound
+traffic only.
 
-[OpenMRS 前台拆分](summary/openmrs-foreground.csv) · 按模式、进程、类型归并 8 个评估 workflow，单位为每 workflow。两组均无后台与重叠。remainder_ms 是客户端协议时间减服务端日志时间，不等于网络耗时。sent_bytes 仅计发送。
-
-OpenMRS 的 1,540 次交换中，1,531 次业务读取的客户端协议时间为 Sequelize 743.32 ms、Jac Off 766.94 ms。其余 9 次为 3 次入口加载和 6 次事务控制。业务读取解释了总差距 25.22 ms 中的 23.62 ms。业务读取的服务端日志耗时却是 Jac Off 较短，现有埋点无法继续分解客户端协议时间中余下的驱动、传输及调度成本。
+Of 1,540 exchanges, 1,531 business reads took 743.32 ms in Sequelize and
+766.94 ms in Jac Off. The other nine exchanges covered three entry loads
+and six transaction controls. Business reads explain 23.62 ms of the
+25.22 ms total difference. PostgreSQL logged less processing time for
+Jac Off on those reads. The instrumentation cannot partition the remaining
+client time among the driver, transport and scheduling.

@@ -1,43 +1,95 @@
-# 12 月 28 日扩展实验
+# Sensitivity experiments, December 28, 2026
 
-主指标是 Client Protocol Time（ms/workflow），取客户端发送至 PostgreSQL ReadyForQuery 之间的前后台区间并集。服务端处理时间之和和协议交换次数单列，未独立测 HTTP E2E。本表没有 Base。使用和本轮主实验相同的固定身份、单事务只读配置和运行时，关闭命名预备语句与按起点缓存，保留原生缓存，开启等待点，容量 16384。
+The primary metric is client protocol time in milliseconds per workflow.
+It measures the union of foreground and background intervals from client
+send to PostgreSQL ReadyForQuery. We report the sum of server processing
+durations and the exchange count separately. This study omits VW Block
+and has no independent HTTP latency campaign.
 
-三项各 3 个应用、3 个点和 6 个系列。每个新测点每组 3 个独立进程，进程内在本点配置下执行 1 次冷启动、2 次预热、3 次评估。先求评估均值，再对进程等权平均。使用 [六组汇总](../dbridge/supplemental-6.csv) 中的 min_ms 和 max_ms 查看进程波动。表中不据微小差异推断统计显著性。
+The runtime matches the primary study. Read-only requests use a fixed
+identity and a single transaction. Named prepared statements and per-origin
+reuse are disabled. Native caching and the wait point are enabled. Capacity
+is 16,384.
 
-新测 432 个单元，其中预跑 48、正式 384。486 条进程级表项中，45 条复用主实验五组 6.5 GB 数据，另有 3 条复用 OpenMRS DBridge 主测，均只取最先 3 次评估。JDrive、OpenFGA 的 DBridge 复现保留 Sequelize 代码，54 条对应记录直接引用同一测量，不是独立重复。OpenMRS 另跑 24 个正式 DBridge 进程。身份与映射见 [DBridge 明细](../dbridge/supplemental-process.csv)。
+## Design and reuse
 
-[前五组进程](process.csv) · [工作流](workflows.csv) · [DBridge 新测工作流](../dbridge/supplemental-workflows.csv) · [复用工作流](../measurements/protocol-workflows.csv) · [五组 RTT 探针](probes.csv) · [DBridge 探针](../dbridge/probes.csv) · [归档索引](audit.csv) · [DBridge 归档](../dbridge/receipts.csv)
+Each of the three sweeps covers three workloads, three settings and six
+series. Each fresh configuration uses three independent processes. Each
+process runs one cold workflow, two warmups and three evaluations at the
+specified setting. We average evaluations within each process and then
+give the three means equal weight. The [six-series summary](../dbridge/supplemental-6.csv)
+reports process ranges in `min_ms` and `max_ms`. Small differences alone
+do not establish statistical significance.
 
-在上一级运行 `python3 -B verify.py`。在论文绘图环境运行 `python3 -B rebuild.py NEW_OUTPUT_DIR`，扩展图为 sensitivity-combined。
+The 432 fresh runs include 48 pilots and 384 measured processes. The
+486 process entries include 102 references to existing measurements.
 
-[下载九面板 PDF](sensitivity-combined.pdf) · [六组原始汇总 CSV](../dbridge/supplemental-6.csv)
+- The 6.5 GB points reuse 45 primary processes for the first five series and
+  three primary OpenMRS DBridge processes. Only the first three evaluations
+  of each are included.
+- The DBridge reproduction leaves JDrive and OpenFGA unchanged. Its 54
+  entries for these workloads reference the Sequelize observations. Count
+  each observation once. The 384 new measurements include 24 additional
+  OpenMRS DBridge processes. See the [process mapping](../dbridge/supplemental-process.csv).
 
-![12 月 28 日的库规模、请求规模与 RTT 实验](sensitivity-combined.png)
+[First five series](process.csv) · [Workflows](workflows.csv) ·
+[Fresh DBridge workflows](../dbridge/supplemental-workflows.csv) ·
+[Reused workflows](../measurements/protocol-workflows.csv) ·
+[RTT probes](probes.csv) · [DBridge probes](../dbridge/probes.csv) ·
+[Archive inventory](audit.csv) · [DBridge receipts](../dbridge/receipts.csv)
 
-### Figure 8 取数核对
+Run `python3 -B verify.py` in the parent directory. With the plotting
+dependencies installed, run `python3 -B rebuild.py NEW_OUTPUT_DIR` there
+to produce `sensitivity-combined`. The current manuscript labels this Figure 6.
 
-12 月 28 日的主实验与扩展实验采用同一运行时配置。下表列出切换图稿时需要同步核对的数字。两轮分别取自[12 月 25 日](../../2026-12-25-full-round2/dbridge/supplemental-6.csv)和[12 月 28 日](../dbridge/supplemental-6.csv)的六组汇总。这个对照仅用于辨别数据版本，不能据此把轮次间的差异归因于单项改动。
+[Nine-panel PDF](sensitivity-combined.pdf) · [Summary CSV](../dbridge/supplemental-6.csv)
 
-|工作负载及指标|12 月 25 日第二轮|12 月 28 日|
+![Database size, request size and RTT sweeps](sensitivity-combined.png)
+
+## Identifying the measurement round
+
+The following checks distinguish the December 28 data from the earlier
+December 25 second run. Only the December 28 round supplies the current
+figure. The earlier summary is included here for identification. Differences
+between rounds cannot be attributed to any single change.
+
+| Workload and metric | December 25, second run | December 28 |
 |---|---:|---:|
-|OpenMRS 三档请求规模下 Adaptive 的交换次数|42|15|
-|OpenMRS 规模 63 → 1023，Adaptive 协议时间（ms）|54.51 → 603.89|42.21 → 559.45|
-|OpenMRS 规模 63 → 1023，Adaptive 服务端处理时间之和（ms）|40.17 → 561.75|32.09 → 516.51|
-|OpenMRS 额外 RTT 0 → 3 ms，Adaptive 相对 Reformulator 加速比|3.53× → 11.39×|3.98× → 19.31×|
-|OpenMRS 额外 RTT 0 → 3 ms，Adaptive 相对 DBridge 复现加速比|2.84× → 6.38×|3.40× → 10.89×|
-|OpenFGA 三档 RTT 下的交换次数，Assume One / Adaptive|56 / 457|20 / 421|
+| OpenMRS Adaptive exchanges at each of the three request sizes | 42 | 15 |
+| OpenMRS Adaptive protocol time in ms, request size 63 → 1023 | 54.51 → 603.89 | 42.21 → 559.45 |
+| OpenMRS Adaptive summed server time in ms, request size 63 → 1023 | 40.17 → 561.75 | 32.09 → 516.51 |
+| OpenMRS Adaptive speedup over Reformulator, added RTT 0 → 3 ms | 3.53× → 11.39× | 3.98× → 19.31× |
+| OpenMRS Adaptive speedup over the DBridge reproduction, added RTT 0 → 3 ms | 2.84× → 6.38× | 3.40× → 10.89× |
+| OpenFGA exchanges at each RTT, Assume One / Adaptive | 56 / 457 | 20 / 421 |
 
-两轮各自的 27 个设置中，Adaptive 的平均客户端协议时间均低于 Reformulator 和 DBridge 复现。该比较不包含 Assume One，也不表示差异都具有统计显著性。
+In each round, Adaptive had lower mean client protocol time than Reformulator
+and the DBridge reproduction at all 27 settings. This comparison excludes
+Assume One and makes no claim about statistical significance.
 
-## 结果解读
+## Interpretation
 
-固定请求扩大数据库时，三个应用的 Adaptive 均值在各自三档间的最大值与最小值之比均小于 1.08。这个范围只描述本次取样，不能外推到任意数据库大小。扩大请求时，最大一档的 Adaptive 相对 Off 加速分别为 JDrive 9.41 倍、OpenMRS 5.38 倍、OpenFGA 3.89 倍。
+At fixed request size, the largest and smallest Adaptive means across the
+three database sizes differed by a factor below 1.08 for each workload.
+This observation applies only to the sampled range. At the largest request
+size, Adaptive speedups over Off were 9.41× for JDrive, 5.38× for OpenMRS
+and 3.89× for OpenFGA.
 
-RTT 实验中，OpenFGA 的 Adaptive 和 Assume One 每个工作流分别有 421 和 20 次交换。额外注入 0、1、3 ms 时，两者协议时间之比分别为 2.79、5.02、8.19。该差距与额外串行通信的代价一致，无法仅由总次数拆出因果贡献。换到请求规模 1023，两组均为 1,573 次交换，协议时间的进程范围重叠。JDrive 和 OpenMRS 在额外 3 ms 下，两种预取策略的交换数分别同为 5 和 15，进程范围也各有重叠。
+In the RTT sweep, OpenFGA used 421 exchanges per workflow with Adaptive and
+20 with Assume One. The Adaptive to Assume One protocol time ratios were
+2.79, 5.02 and 8.19 at added delays of 0, 1 and 3 ms. This pattern is
+consistent with additional serial communication. Exchange totals alone
+cannot quantify its causal contribution. In the separate request-size sweep
+at 1023, both modes used 1,573 exchanges and their process ranges overlapped.
+At 3 ms added RTT, the two modes each used 5 exchanges on JDrive and 15 on
+OpenMRS. Their process ranges overlapped for both workloads.
 
-## 总库大小，实际 GB（十进制），请求范围固定
+All three tables report mean client protocol time in ms per workflow.
+Seq denotes Sequelize, Reform denotes Reformulator, DBridge denotes the
+manual reproduction and One denotes VW Assume One.
 
-|应用|参数|Seq|Reform|DBridge|Off|Adaptive|One|
+## Actual database size in decimal GB with fixed requests
+
+|Workload|Setting|Seq|Reform|DBridge|Off|Adaptive|One|
 |---|---:|---:|---:|---:|---:|---:|---:|
 |JDrive|5.250|107.96|102.87|107.96|93.49|13.97|12.48|
 |JDrive|6.500|100.37|99.26|100.37|92.77|13.79|13.81|
@@ -49,9 +101,12 @@ RTT 实验中，OpenFGA 的 Adaptive 和 Assume One 每个工作流分别有 421
 |OpenFGA|6.499|1350.22|1353.28|1350.22|1230.60|324.09|147.56|
 |OpenFGA|9.502|1372.50|1363.20|1372.50|1254.05|326.78|153.51|
 
-## 选定组件的输入规模，总库约 6.5 GB。规模参数不等于实访节点数
+## Selected component size at approximately 6.5 GB
 
-|应用|参数|Seq|Reform|DBridge|Off|Adaptive|One|
+The setting gives the input size. Early exits and shared paths can change the
+number of objects actually visited.
+
+|Workload|Setting|Seq|Reform|DBridge|Off|Adaptive|One|
 |---|---:|---:|---:|---:|---:|---:|---:|
 |JDrive|256|46.82|47.83|46.82|43.65|7.81|7.25|
 |JDrive|1024|120.29|121.32|120.29|115.59|15.44|16.13|
@@ -63,9 +118,11 @@ RTT 实验中，OpenFGA 的 Adaptive 和 Assume One 每个工作流分别有 421
 |OpenFGA|255|1343.96|1347.99|1343.96|1282.95|324.76|150.26|
 |OpenFGA|1023|5301.57|5253.78|5301.57|5047.18|1296.04|1303.52|
 
-## 额外注入的 RTT（ms），0 仍包含真实链路延迟
+## Added RTT in ms
 
-|应用|参数|Seq|Reform|DBridge|Off|Adaptive|One|
+The zero setting retains the physical link latency.
+
+|Workload|Setting|Seq|Reform|DBridge|Off|Adaptive|One|
 |---|---:|---:|---:|---:|---:|---:|---:|
 |JDrive|0|129.01|125.84|129.01|128.69|15.12|14.82|
 |JDrive|1|352.88|360.04|352.88|361.71|18.08|19.26|
@@ -77,10 +134,7 @@ RTT 实验中，OpenFGA 的 Adaptive 和 Assume One 每个工作流分别有 421
 |OpenFGA|1|4820.25|4754.83|4820.25|4739.35|891.60|177.49|
 |OpenFGA|3|11333.83|11284.20|11333.83|11256.96|1783.07|217.69|
 
-同路数据库探针的观测值如下。每个进程分别取运行前后探针的中位值，再在该档所有前后记录中取中位数。
-
-- 额外 0 ms 档的实测中位值为 0.385 ms。
-
-- 额外 1 ms 档的实测中位值为 1.553 ms。
-
-- 额外 3 ms 档的实测中位值为 3.835 ms。
+Database probes follow the same path as the workload. We took a median
+before and after each process, then the median across these records at
+each setting. The measured medians were 0.385 ms at 0 ms added delay,
+1.553 ms at 1 ms and 3.835 ms at 3 ms.

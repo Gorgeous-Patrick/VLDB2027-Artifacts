@@ -1,7 +1,7 @@
 {
   "version": "dbridge-manual-20261225-v1",
   "input_repository_head": "a96428795f75591ce2d18e46fef5cb7c58e036ea",
-  "rules": "experiments/dbridge/frozen-v1/RULES-zh.md",
+  "rules": "experiments/dbridge/frozen-v1/RULES.md",
   "program_manifest": "experiments/dbridge/current/manifest.json",
   "site_ledger": "experiments/dbridge/frozen-v1/sites.csv",
   "workloads": {
@@ -137,7 +137,7 @@
     "experiments/dbridge/diffs/openmrs_concept_set.diff": "0a08aa6dbaa32ff93919fcfec481a8426539d01aa8741cc87fdd11367074ab60",
     "experiments/dbridge/diffs/supply_provenance.diff": "5a4b096f60f8c66e5a75bea8ac14b8d3aece2c6a9b84dd83bdbe409ed069f046",
     "experiments/dbridge/diffs/watershed_reaches.diff": "c6e433fbf92abe291ce9cae4462788caa27825d6ea51d1dc2e235b523f9949d9",
-    "experiments/dbridge/frozen-v1/RULES-zh.md": "ce23d30c4a5d69fa1ba512bd4e88f3f7c3a21ee90ee744be605b03d2b01681c2",
+    "experiments/dbridge/frozen-v1/RULES.md": "98b4917710c5a47a2cd4e2e47791275fbf0f71ab2553ac94f2c7f13ab4b0dc08",
     "experiments/dbridge/frozen-v1/sites.csv": "606bfccabf7bc38861c8447a5934268b9ea10b1b66a33944e43768b10ffe249b",
     "experiments/dbridge/manifest.json": "9d7d860ffd2e009b4d5e4ae8b5d16a5a3538ab617683d646689782e48cd424be",
     "experiments/dbridge/prepare.py": "b80989c3d400745db819db9920bf57bf5ae80c9526190207cfdddf83fd2ce6c9",

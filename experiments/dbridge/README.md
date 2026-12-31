@@ -4,7 +4,7 @@ This is a manual application of selected published query rewrites to the origina
 
 ## Frozen rule set · 2026-12-25 v1
 
-For measurements use the [frozen rules](frozen-v1/RULES-zh.md), [reviewed sites](frozen-v1/sites.csv) and [file lock](frozen-v1/lock.json). The lock digest is 91859cb1b17ac45f7deadb11817e059525f6c44e21d1f888ef97c652b13523ec. The frozen ledger corrects the enclosing function for two Keycloak sites (lines 33 and 48). Both belong to workflow. The corrections leave all programs and decisions unchanged.
+For measurements use the [frozen rules](frozen-v1/RULES.md), [reviewed sites](frozen-v1/sites.csv) and [file lock](frozen-v1/lock.json). The lock digest is b53688d7fe3e8d0f642185edb86bc0fb364c8396eb2b20a9c82af95760ff4944. The frozen ledger corrects the enclosing function for two Keycloak sites (lines 33 and 48). Both belong to workflow. The corrections leave all programs and decisions unchanged.
 
 For direct staging, use a clean checkout before installing npm dependencies. From the VisitWeave root, verify the lock before staging. The verifier also recomputes both generations of programs, checks the current selection and refuses to overwrite an existing output directory.
 
@@ -12,6 +12,11 @@ For direct staging, use a clean checkout before installing npm dependencies. Fro
 python3 -B experiments/dbridge/frozen-v1/verify.py
 python3 -B experiments/dbridge/frozen-v1/verify.py --stage assembly_bom out/assembly-frozen
 ~~~
+
+The English documentation release renames the rules file and updates its
+digest in the lock. All pinned programs, source inputs and decisions retain
+their original hashes. The previous lock at revision `208c2c2` had SHA-256
+`91859cb1b17ac45f7deadb11817e059525f6c44e21d1f888ef97c652b13523ec`.
 
 ## Generation and review
 

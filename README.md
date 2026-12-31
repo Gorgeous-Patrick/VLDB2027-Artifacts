@@ -81,5 +81,5 @@ responses and server logs before launching. Allow a long uninterrupted run.
 * [Paper crosswalk, statistics and execution protocol](docs/PAPER.md)
 * [Per-application source identities](docs/workload-sources.csv) and [check receipts](docs/checks.json)
 * [Application inputs](workloads/), [generators](datasets/), [JS programs](baselines/)
-* [Frozen DBridge rules](experiments/dbridge/frozen-v1/RULES-zh.md)
+* [Frozen DBridge rules](experiments/dbridge/frozen-v1/RULES.md)
 * [Jac license](jac/LICENSE) and upstream notices in the relevant workloads

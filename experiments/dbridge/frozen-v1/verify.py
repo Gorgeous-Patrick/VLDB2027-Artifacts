@@ -10,7 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DB = HERE.parent
 ROOT = DB.parents[1]
-LOCK_SHA256 = "91859cb1b17ac45f7deadb11817e059525f6c44e21d1f888ef97c652b13523ec"
+LOCK_SHA256 = "b53688d7fe3e8d0f642185edb86bc0fb364c8396eb2b20a9c82af95760ff4944"
 
 
 def digest(path):
