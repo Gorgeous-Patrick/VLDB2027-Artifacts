@@ -1,7 +1,0 @@
-# Preserve the exact bytes of the experiment exports on all platforms.
-*.csv -text whitespace=cr-at-eol
-*.gz binary
-*.py text eol=lf
-*.json text eol=lf
-*.md text eol=lf
-SHA256SUMS text eol=lf

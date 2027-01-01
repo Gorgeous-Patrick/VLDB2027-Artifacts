@@ -9,5 +9,6 @@
 # Keep archived patch context and the frozen module byte-exact.
 /experiments/dbridge/**/*.diff whitespace=-blank-at-eol
 /overlay/pair_lane.py whitespace=-blank-at-eof
-/evidence/2027-01-01-visit-limit/**/*.csv whitespace=cr-at-eol
-/evidence/2027-01-01-visit-limit/audit/limit.patch whitespace=-blank-at-eol
+/evidence/**/*.csv whitespace=cr-at-eol
+/evidence/*.csv whitespace=cr-at-eol
+/evidence/**/*.gz binary

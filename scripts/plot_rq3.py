@@ -67,4 +67,4 @@ def draw(results, output):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1]
-    draw(root / "evidence/2026-12-28-full/results", root / "figures")
+    draw(root / "evidence/results", root / "figures")

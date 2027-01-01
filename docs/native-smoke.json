@@ -7,7 +7,7 @@
     "evaluation": 2
   },
   "native_sources_sha256": "47b57e1fd8a51ab5ed6eacdd0a27f0a02126a7e736ca9f0d6ee58e4df422fc3f",
-  "primary_reference": "evidence/2026-12-28-full/measurements/protocol-workflows.csv",
+  "primary_reference_commit": "e4529076eafdfc21556869e40f4ab62a950b14f1",
   "reference_sha256": "f0dae0959e872dd6685e75ad802cd9a6b3b19cab0c5e88476b0c909a823ff334",
   "processes": 25,
   "business_responses": 180,

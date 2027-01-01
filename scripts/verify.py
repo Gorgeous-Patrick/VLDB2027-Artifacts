@@ -4,8 +4,7 @@ from pathlib import Path
 import json, hashlib, subprocess, sys, tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "evidence/2026-12-28-full"
-RETEST = ROOT / "evidence/2027-01-01-visit-limit"
+DATA = ROOT / "evidence"
 
 
 def check_historical_runtime(checks):
@@ -90,7 +89,6 @@ def check():
         [sys.executable, "-B", ROOT / "scripts/database.py", "check"], check=True
     )
     subprocess.run([sys.executable, "-B", DATA / "verify.py"], check=True)
-    subprocess.run([sys.executable, "-B", RETEST / "replay.py"], check=True)
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ import subprocess
 from graph_seed import ROOT, GENERATORS, digest, recipe_for, seed_rows
 from datasets.clone_layout import layout, remap_row
 
-EVIDENCE = ROOT / "evidence/2026-12-28-full"
+EVIDENCE = ROOT / "evidence"
 VOLUMES = {"db525": 5_250_000_000, "db950": 9_500_000_000}
 STUDIES = ("main", *VOLUMES, "request")
 
@@ -68,6 +68,9 @@ def check_population(record, study, recipe, rows, component):
             (int(r["point"]), int(r["actual_bytes"]))
             for r in csv.DictReader(stream)
             if r["app"] == record["app"]
+            # The Off measurement records the original image from the recipe.
+            # Rebuilt copies for other arms may occupy different physical bytes.
+            and r["arm"] == "jac-off"
             and r["dimension"] == dimension
             and int(r["point"]) in points
         }

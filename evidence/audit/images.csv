@@ -1,0 +1,15 @@
+stage,name,new_bytes,graph_metadata_equal,verification
+protocol-4,vw_openfga_check_paper,6501062335,True,full
+protocol-4,vw_contao_navigation_paper,6501127871,True,schema-counts-seed-first-last
+protocol-4,vw_typo3_menu_paper,6501242559,True,schema-counts-seed-first-last
+protocol-2,vw_erpnext_cost_rollup_typed_paper,6502143679,True,schema-counts-seed-first-last
+protocol-2,vw_atlas_lineage_paper,6500234943,True,schema-counts-seed-first-last
+http-4,vw_openfga_check_paper,6501070527,True,schema-counts-seed-first-last
+http-4,vw_contao_navigation_paper,6501136063,True,schema-counts-seed-first-last
+http-4,vw_typo3_menu_paper,6501242559,True,schema-counts-seed-first-last
+http-2,vw_erpnext_cost_rollup_typed_paper,6502143679,True,schema-counts-seed-first-last
+http-2,vw_atlas_lineage_paper,6500243135,True,schema-counts-seed-first-last
+supp-db525,vw_openfga_check_db525_paper,5259417279,True,schema-counts-seed-first-last
+supp-db950,vw_openfga_check_db950_paper,9529366207,True,schema-counts-seed-first-last
+supp-rtt,vw_openfga_check_paper,6501078719,True,schema-counts-seed-first-last
+request,vw_openfga_check_request_paper,6500349631,True,full

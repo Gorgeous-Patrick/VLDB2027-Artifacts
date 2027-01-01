@@ -3,8 +3,7 @@
 ## January 1 retest
 
 The measured artifact was `e4529076eafdfc21556869e40f4ab62a950b14f1`
-with [one source patch](../evidence/2027-01-01-visit-limit/audit/limit.patch).
-This checkout already includes the patch. The recursive SQL in
+with the visit expansion limit change included in this checkout. The recursive SQL in
 [ttg_visit_region_sql.py](../jac/jaclang/runtime/ttg_visit_region_sql.py)
 admits at most 16,384 cumulative distinct visit origins, including the root.
 The previous limit was 2,048. The candidate query reads up to 16,385
@@ -18,7 +17,7 @@ The [current source hashes](runtime.sha256) cover the retested code.
 The December receipts in checks.json remain tied to their original manifest.
 After checking the current files, scripts/verify.py checks that restoring
 the single earlier SQL module digest reconstructs the historical manifest
-hash. See the [data release](../evidence/2027-01-01-visit-limit/README.md)
+hash. See the [data release](../evidence/README.md)
 for measured and reused cells. A fresh full run uses the current code for
 every cell.
 

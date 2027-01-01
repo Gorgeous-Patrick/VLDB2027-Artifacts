@@ -10,14 +10,14 @@ direct invocation tests and the native HTTP path used by the current runner.
 
 ## January 1 capacity retest and replay
 
-The [retest](../evidence/2027-01-01-visit-limit/README.md) covers 132 independent
+The [retest](../evidence/README.md) covers 132 independent
 processes with 4,320 checked responses and six references to primary processes.
 The retest replaces 42 primary protocol rows, 42 primary HTTP rows and
 18 sensitivity means. Some masters used a reduced image recheck, recorded
-in [the image ledger](../evidence/2027-01-01-visit-limit/audit/images.csv).
+in [the image ledger](../evidence/audit/images.csv).
 This release keeps the standard two-host image verification procedure.
 
-Offline checks passed for the two archives, all 21 grouping replays and
+Offline checks passed for the complete dataset, all 21 grouping replays and
 15 controller tests. A fresh CPython 3.14t virtual environment verified
 the 2,330 source entries and loaded the local module with the 16,384 limit.
 An offline dispatch check matched the documented retest commands against
@@ -120,12 +120,6 @@ the paper exports and checksum list.
   after seeding, checks transaction receipts and verifies RW reset. All four
   modes were run from scratch with that harness. This does not change the
   archived measurements or add an index.
-* Replayed 1,711 archived receipts, including 147 primary protocol groups
-  and 162 sensitivity groups. With Matplotlib 3.10.5 the four manuscript
-  PNGs and Table 4 match the December 30 paper working copy byte for byte.
-  See [the evaluation map](PAPER.md) for the revision and hash check.
-  PDF metadata and SVG element identifiers can vary across runs.
-
 ## Reconstructed database checks
 
 The separate [database workflow](DATABASES.md) was checked on PostgreSQL

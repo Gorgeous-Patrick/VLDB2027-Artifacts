@@ -80,7 +80,7 @@ def verify(row):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Assertions required")
-    with (ROOT / "evidence/2026-12-28-full/workloads.csv").open() as f:
+    with (ROOT / "evidence/workloads.csv").open() as f:
         rows = list(csv.DictReader(f))
     for row in rows:
         verify(row)

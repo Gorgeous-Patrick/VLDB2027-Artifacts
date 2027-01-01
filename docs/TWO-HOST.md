@@ -197,7 +197,7 @@ No automatic removal of existing databases occurs on the next launch.
 ## January 1 retest coverage
 
 After the two-host setup above, use new output directories for the following
-commands. They select the [January retest](../evidence/2027-01-01-visit-limit/README.md)
+commands. They select the [January retest](../evidence/README.md)
 cells with the regular image checks. The campaigns below combine the original
 invocations by workload and keep HTTP and protocol in separate processes.
 These commands perform real measurements. For the archived figures alone,

@@ -7,7 +7,7 @@ from statistics import geometric_mean
 from plot_read_grouping import ABBREVIATIONS, graph_records
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = ROOT / "evidence/2026-12-28-full"
+ARCHIVE = ROOT / "evidence"
 MODES = ("off", "base", "adaptive-one", "adaptive")
 
 
@@ -25,12 +25,10 @@ def render_cells(cells, graph_dir=ARCHIVE):
         records = graph_records(list(csv.DictReader(source)))
     multi = {label for label, _, _, blocks, regions in records if blocks > regions}
     comment = (
-        "% December 28 HTTP measurements: results/operations.csv; groups: graph-counts/graph-counts.csv."
+        "% Generated from the merged January 1 E2E measurements and graph counts."
         if graph_dir == ARCHIVE
         else "% Live HTTP measurements: main/processes.csv; groups: main/graph-counts/graph-counts.csv."
     )
-    if graph_dir.name == "2027-01-01-visit-limit":
-        comment = "% Generated from the merged January 1 E2E measurements and graph counts."
     lines = [comment, r"""\begin{table}[t]
 \centering
 \caption{End-to-end workflow time. For each workload and configuration, we average three process means, each over eight measured workflows. Speedup is mean VW~Off time divided by the configuration's mean time. Geometric means weight workloads equally. Abbreviations follow Table~\ref{tab:eval-apps}.}

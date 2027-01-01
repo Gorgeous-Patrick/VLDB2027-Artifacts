@@ -16,7 +16,7 @@ def main():
 
     root = HERE.parent
     assert __debug__ and Path(jaclang.__file__).resolve().parent == root / "jac/jaclang"
-    evidence = root / "evidence/2026-12-28-full/graph-counts"
+    evidence = root / "evidence/graph-counts"
     seen = set()
     with (
         gzip.open(evidence / "input.jsonl.gz", "rt") as records,

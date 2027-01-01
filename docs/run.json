@@ -1,4 +1,5 @@
 {
+  "feedback_activation_limit": 4096,
   "flags": {
     "client_edge_order": true,
     "directed_only": false,
@@ -47,9 +48,10 @@
     "upstream.py": "85c5272933a9bd20bcf931dfda1ebc30d9a38490b847d899869fa8c05d01f1c3",
     "wire_record.py": "33bd3ff0de8070e3bd2989303716f4607d6250fbff26f61379c7b49afd434928"
   },
-  "paper_revision": "0e2aaf64b960eff3c7047f5d4c907968c05155fc",
-  "round_sha256": "3a90cc13daac1ee09e6411b11a0b8d6677ad29b7d0e1e0d7a5c92d7e485aedfb",
+  "paper_revision": "66f1a14f94f0f43850e1e47b11a71ded1de24664",
+  "round_sha256": "9b347e9b3395314b04faff71a2521945e67ed005ffed74864159ae31fee17b96",
   "snapshot_manifest_sha256": "ac94e56a7b44c01809ef97f58591aad6161793d78c01dc800b609d9ef3f297b2",
   "source_commit": "c470832bff05c1cea1294c201362fc83bbcf8a65",
-  "status": "closed"
+  "status": "closed",
+  "visit_origin_limit": 16384
 }

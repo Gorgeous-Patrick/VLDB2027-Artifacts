@@ -134,9 +134,11 @@ causes an error before any population step.
    covers the namespace, batch ends and original component including the
    [typed remapping paths](../datasets/clone_layout.py). Both digests use
    sorted JSON keys, ASCII escapes and compact separators. The primary count
-   reference is [workloads.csv](../evidence/2026-12-28-full/workloads.csv).
+   reference is [workloads.csv](../evidence/workloads.csv).
    The other populations use the build's exact structural row count and
-   [recorded size](../evidence/2026-12-28-full/supplemental/aggregate.csv).
+   [recorded size](../evidence/supplemental/aggregate.csv) for Off, which
+   used the reference build. The verifier checks the actual sizes of
+   rebuilt OpenFGA databases separately against the [image records](../evidence/audit/images.csv).
 3. [Schema](../datasets/schema.sql) follows Jac's store, identity and
    document DDL. PostgreSQL [generates IDs](../datasets/expand.sql) and
    [inserts copies](../datasets/copies.sql) in the recorded order. Only typed
