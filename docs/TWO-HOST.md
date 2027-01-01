@@ -339,9 +339,10 @@ lab pilot watchdog and cold-storage archive transfer.
   RTT runs include proxy.json and before.json/after.json.
 * processes.csv contains one mean per process or declared reference, excluding cold and
   warmup workflows. complete.json appears only after all checks and cleanup.
-  The plot command generates summary.csv and SVGs for available protocol,
-  exchange, server and HTTP metrics. Diagnostic-only runs verify their CSVs.
-  It averages process means and displays their range.
+  The plot command reads processes.csv directly and generates SVGs for
+  available protocol, exchange, server and HTTP metrics. Each chart shows
+  the mean and range of process means for each app, study, point, metric
+  and mode. Diagnostic-only runs verify their CSVs.
 * Use scripts/replay.py for the archived paper figures. Use scripts/live_figures.py
   for the new measurement set. Neither writes to evidence/.
 

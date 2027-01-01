@@ -47,7 +47,7 @@ python3 -B scripts/check_receipts.py out/first
 python3 -B run.py plot out/first
 ```
 
-Look for `complete.json`, `summary.csv`, `protocol.svg` and `http.svg` in
+Look for `complete.json`, `processes.csv`, `protocol.svg` and `http.svg` in
 `out/first`. A quick run uses the complete business requests with two
 additional background components. The launcher checks existing images or
 builds missing ones. Each app uses a disposable copy on the database host.

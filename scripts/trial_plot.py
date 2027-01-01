@@ -17,60 +17,21 @@ def plot_run(directory):
     if not (directory / "processes.csv").exists():
         print("Verified diagnostic CSVs in", directory)
         return
-    from trial import EXTRA
 
     with (directory / "processes.csv").open() as f:
         for row in csv.DictReader(f):
             key = tuple(row[k] for k in ("app", "study", "point", "metric", "mode"))
             groups[key].append(row)
     values = defaultdict(list)
-    with (directory / "summary.csv").open("w", newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(
-            [
-                "app",
-                "study",
-                "point",
-                "metric",
-                "mode",
-                "processes",
-                "mean_ms",
-                "min_ms",
-                "max_ms",
-                "mean_exchanges",
-                "mean_background",
-                *EXTRA,
-            ]
-        )
-        for key, rows in groups.items():
-            app, study, point, layer, mode = key
-            ms = [float(r[layer + "_ms"]) for r in rows]
-            counts = (
-                [mean(float(r[k]) for r in rows) for k in ("exchanges", "background")]
-                if layer == "protocol"
-                else ["", ""]
-            )
-            other = [
-                mean(float(r[k]) for r in rows) if all(r.get(k) for r in rows) else ""
-                for k in EXTRA
-            ]
-            writer.writerow(
-                [*key, len(rows), mean(ms), min(ms), max(ms), *counts, *other]
-            )
-            for field in ("server_ms", "exchanges"):
-                if all(r.get(field) for r in rows):
-                    samples = [float(r[field]) for r in rows]
-                    values[field].append(
-                        (
-                            f"{app} / {study} / {point} / {mode}",
-                            mean(samples),
-                            min(samples),
-                            max(samples),
-                        )
-                    )
-            values[layer].append(
-                (f"{app} / {study} / {point} / {mode}", mean(ms), min(ms), max(ms))
-            )
+    for (app, study, point, layer, mode), rows in groups.items():
+        label = f"{app} / {study} / {point} / {mode}"
+        for field in ("server_ms", "exchanges"):
+            if not all(r.get(field) for r in rows):
+                continue
+            samples = [float(r[field]) for r in rows]
+            values[field].append((label, mean(samples), min(samples), max(samples)))
+        ms = [float(r[layer + "_ms"]) for r in rows]
+        values[layer].append((label, mean(ms), min(ms), max(ms)))
     for layer, rows in values.items():
         title = {
             "exchanges": "Protocol exchanges",
@@ -103,4 +64,4 @@ def plot_run(directory):
                 )
                 print(f'<text x="1050" y="{y + 5}">{value:.3f}</text>', file=f)
             print("</svg>", file=f)
-    print(directory / "summary.csv")
+        print(directory / (layer + ".svg"))

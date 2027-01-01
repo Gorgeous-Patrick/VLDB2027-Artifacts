@@ -36,6 +36,28 @@ class TestTypedSeed(unittest.TestCase):
 
 
 class TrialTests(unittest.TestCase):
+    def test_plot_keeps_process_data_and_writes_only_charts(self):
+        from trial_plot import plot_run
+
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            (directory / "complete.json").write_text('{"passed":true}')
+            data = (
+                "app,study,point,metric,mode,protocol_ms,server_ms,exchanges\n"
+                "jdrive,main,1,protocol,off,10,5,3\n"
+                "jdrive,main,1,protocol,off,14,7,5\n"
+            )
+            (directory / "processes.csv").write_text(data)
+            with patch("check_receipts.check") as check:
+                plot_run(directory)
+            check.assert_called_once_with(directory)
+            self.assertEqual((directory / "processes.csv").read_text(), data)
+            self.assertEqual(
+                {p.name for p in directory.iterdir()},
+                {"complete.json", "processes.csv", "protocol.svg", "server_ms.svg", "exchanges.svg"},
+            )
+            self.assertIn(">12.000</text>", (directory / "protocol.svg").read_text())
+
     def test_native_sources(self):
         base = Path(__file__).parent / "native"
         files = json.loads((base / "sources.json").read_bytes())
