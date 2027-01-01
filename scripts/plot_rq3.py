@@ -42,8 +42,15 @@ def draw(results, output):
             ax.set_ylim(0, 1.04)
             ax.set_yticks([0, .5, 1])
             ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
-        for ax, title in zip(axes, ("(a) Count MSE", "(b) Relationships", "(c) Payloads")):
-            ax.set_title(title, fontsize=7, loc="left", pad=3)
+        axes[0].set_title("(a) Access counts", fontsize=7, loc="left", pad=3)
+        for ax, title in zip(axes[1:], ("(b) Relationship results", "(c) Object payloads")):
+            ax.set_title(title, x=.40, fontsize=7, pad=3)
+        utilization_center = (axes[1].get_position().x0 + axes[2].get_position().x1) / 2
+        mse_center = axes[0].get_position().x0 + axes[0].get_position().width / 2
+        for center, heading in ((mse_center, "Mean squared error"),
+                                (utilization_center, "Prefetch utilization (%)")):
+            fig.text(center, .825, heading, ha="center", va="center", fontsize=7)
+        for ax in axes:
             ax.set_xticks(range(len(WORKLOADS)), [ABBREVIATIONS[app] for app in WORKLOADS], rotation=65)
             ax.grid(axis="y", linewidth=.5, color="#d9dfe2")
             ax.set_axisbelow(True)

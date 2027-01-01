@@ -5,8 +5,10 @@ groups reads that can be issued together. A SQL region can cross conditional
 continuations. Adaptive estimates execution counts at runtime to decide how far to
 prefetch. Assume One uses the same mechanism with a constant estimate.
 
-This checkout accompanies the **December 28 evaluation**. It includes the
-[measurements](evidence/2026-12-28-full/README.md), the compiler and runtime
+This checkout reproduces the **January 1 evaluation**. The
+[merged measurements](evidence/2027-01-01-visit-limit/README.md) replace
+selected timings from the [December 28 archive](evidence/2026-12-28-full/README.md).
+The repository includes the compiler and runtime
 with a [compact configuration selector](docs/PROVENANCE.md#configuration-profiles),
 21 application workflows, and three executable JavaScript baselines per workflow.
 The [evaluation map](docs/PAPER.md) connects each result to its data and code.
@@ -28,7 +30,10 @@ The last step needs a new output path. Expect Figures 4–7 in PDF, SVG and PNG,
 Table 4 in LaTeX, and workloads.csv. Four additional plots expose the
 individual protocol, prediction and utilization results. See the
 [evaluation map](docs/PAPER.md) for filenames and reference checksums. No database or network is needed after
-installation. The main and sensitivity inputs both come from this round.
+installation. The January retest covers six workloads in the main study and
+OpenFGA in the sensitivity study. Figures 4 and 7 retain the December data.
+Check the four manuscript PNGs and Table 4 on Linux with
+`(cd out/replay && sha256sum -c ../../docs/paper-outputs.sha256)`.
 
 ## 2. Run a two-host experiment
 

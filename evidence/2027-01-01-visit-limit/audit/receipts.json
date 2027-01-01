@@ -1,0 +1,74 @@
+{
+  "http-2": {
+    "business_responses": 594,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 18,
+    "timed_fresh": 18,
+    "timed_reused": 0
+  },
+  "http-4": {
+    "business_responses": 990,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 24,
+    "timed_fresh": 24,
+    "timed_reused": 0
+  },
+  "protocol-2": {
+    "business_responses": 594,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 18,
+    "timed_fresh": 18,
+    "timed_reused": 0
+  },
+  "protocol-4": {
+    "business_responses": 990,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 24,
+    "timed_fresh": 24,
+    "timed_reused": 0
+  },
+  "request": {
+    "business_responses": 432,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 18,
+    "timed_fresh": 18,
+    "timed_reused": 0
+  },
+  "supp-db525": {
+    "business_responses": 144,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 6,
+    "timed_fresh": 6,
+    "timed_reused": 0
+  },
+  "supp-db950": {
+    "business_responses": 144,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 6,
+    "timed_fresh": 6,
+    "timed_reused": 0
+  },
+  "supp-main": {
+    "business_responses": 0,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 6,
+    "timed_fresh": 0,
+    "timed_reused": 6
+  },
+  "supp-rtt": {
+    "business_responses": 432,
+    "diagnostics": 0,
+    "passed": true,
+    "timed": 18,
+    "timed_fresh": 18,
+    "timed_reused": 0
+  }
+}

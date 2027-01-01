@@ -194,6 +194,29 @@ No automatic removal of existing databases occurs on the next launch.
   Only fresh points are needed when selecting --study rtt alone.
   The quick-scale schedule runs each requested arm independently.
 
+## January 1 retest coverage
+
+After the two-host setup above, use new output directories for the following
+commands. They select the [January retest](../evidence/2027-01-01-visit-limit/README.md)
+cells with the regular image checks. The campaigns below combine the original
+invocations by workload and keep HTTP and protocol in separate processes.
+These commands perform real measurements. For the archived figures alone,
+use [offline replay](../README.md#1-inspect-and-reproduce-the-results-offline).
+
+```sh
+python3 -B run.py main --app openfga_check openfga_rw typo3_menu contao_navigation \
+    --modes adaptive assume_one --metric both --output out/retest/conditional
+python3 -B run.py main --app erpnext_cost_rollup atlas_lineage \
+    --modes base adaptive assume_one --metric both --output out/retest/other
+python3 -B run.py supplemental --app openfga_check --scale paper \
+    --modes adaptive assume_one --metric protocol \
+    --primary out/retest/conditional --output out/retest/sensitivity
+```
+
+Expect 48 and 36 primary processes, then 48 new sensitivity processes plus
+six primary references. This two-arm selection includes neither DBridge nor
+its Sequelize source. Use the full schedule below for all comparisons.
+
 ## Full run
 
 The complete driver performs the following stages in order. Use the ordinary

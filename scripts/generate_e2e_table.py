@@ -29,6 +29,8 @@ def render_cells(cells, graph_dir=ARCHIVE):
         if graph_dir == ARCHIVE
         else "% Live HTTP measurements: main/processes.csv; groups: main/graph-counts/graph-counts.csv."
     )
+    if graph_dir.name == "2027-01-01-visit-limit":
+        comment = "% Generated from the merged January 1 E2E measurements and graph counts."
     lines = [comment, r"""\begin{table}[t]
 \centering
 \caption{End-to-end workflow time. For each workload and configuration, we average three process means, each over eight measured workflows. Speedup is mean VW~Off time divided by the configuration's mean time. Geometric means weight workloads equally. Abbreviations follow Table~\ref{tab:eval-apps}.}

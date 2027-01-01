@@ -1,0 +1,4 @@
+app,study,point,metric,repeat,mode,protocol_ms,exchanges,background,http_ms,server_ms,missing_durations,statements,id,payload,combined,control,write,unknown
+openfga_check,request,1023,protocol,0,adaptive,4163.342335333334,8484,4,,2032.6986666666667,0,8528,0,4,8468,12,0,0
+openfga_check,request,1023,protocol,1,adaptive,4225.678652333333,8484,4,,2130.749333333333,0,8528,0,4,8468,12,0,0
+openfga_check,request,1023,protocol,2,adaptive,4113.774574666667,8484,4,,1930.4276666666667,0,8528,0,4,8468,12,0,0

@@ -10,6 +10,10 @@ from uuid import UUID
 from jaclang.access_policy import actor_slots, target_visibility
 
 
+# Candidate overflow must reject the entire level, never a truncated frontier.
+MAX_VISIT_ORIGINS = 16_384
+
+
 def compile_visit_templates(certificate):
     from jaclang.runtime.graph_query import GraphQuery, QHop, QPred
     from jaclang.data.sqlcompile import compile_query
@@ -81,8 +85,8 @@ def compile_visit_templates(certificate):
             "FROM walk w CROSS JOIN LATERAL (SELECT array_agg(c.target_id ORDER BY c.target_id) AS ids,"
             "array_agg(c.expected ORDER BY c.target_id) AS weights FROM (SELECT x.target_id,LEAST(1e12,sum(x.expected)) AS expected "
             "FROM unnest(w.frontier,w.weights) f(origin_id,expected) JOIN anchors s ON s.id=f.origin_id "
-            f"CROSS JOIN LATERAL ({candidate}) x GROUP BY x.target_id HAVING sum(x.expected)>=:min_expected_visits LIMIT 2049) c) nxt "
-            "WHERE w.depth<:max_depth AND cardinality(nxt.ids)>0 AND cardinality(w.fetched)+cardinality(nxt.ids)<=2048)",
+            f"CROSS JOIN LATERAL ({candidate}) x GROUP BY x.target_id HAVING sum(x.expected)>=:min_expected_visits LIMIT {MAX_VISIT_ORIGINS + 1}) c) nxt "
+            f"WHERE w.depth<:max_depth AND cardinality(nxt.ids)>0 AND cardinality(w.fetched)+cardinality(nxt.ids)<={MAX_VISIT_ORIGINS})",
             f"reached AS (SELECT f.origin_id{depth_column} FROM walk w CROSS JOIN LATERAL unnest(w.frontier) f(origin_id))"]
         output=['SELECT c.origin_id,NULL::uuid AS target_id,NULL::uuid AS edge_id,'
             'NULL::text AS arch_type,NULL::text AS arch_module,NULL::bigint AS ord,NULL::bigint AS arity,'

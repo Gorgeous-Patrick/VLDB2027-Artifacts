@@ -1,5 +1,29 @@
 # Implementation provenance
 
+## January 1 retest
+
+The measured artifact was `e4529076eafdfc21556869e40f4ab62a950b14f1`
+with [one source patch](../evidence/2027-01-01-visit-limit/audit/limit.patch).
+This checkout already includes the patch. The recursive SQL in
+[ttg_visit_region_sql.py](../jac/jaclang/runtime/ttg_visit_region_sql.py)
+admits at most 16,384 cumulative distinct visit origins, including the root.
+The previous limit was 2,048. The candidate query reads up to 16,385
+distinct IDs so overflow rejects a whole level. This constant is independent
+of the existing profile limits and of the 4,096-activation feedback cap in
+[ttg_visit_region_runtime.py](../jac/jaclang/runtime/ttg_visit_region_runtime.py).
+The secondary diagnostic that raised the feedback cap is excluded from all
+paper outputs.
+
+The [current source hashes](runtime.sha256) cover the retested code.
+The December receipts in checks.json remain tied to their original manifest.
+After checking the current files, scripts/verify.py checks that restoring
+the single earlier SQL module digest reconstructs the historical manifest
+hash. See the [data release](../evidence/2027-01-01-visit-limit/README.md)
+for measured and reused cells. A fresh full run uses the current code for
+every cell.
+
+## December 28 implementation
+
 The formal December 28 controller used a frozen Jac tree identified by
 `ac94e56a7b44c01809ef97f58591aad6161793d78c01dc800b609d9ef3f297b2`
 (the source manifest SHA-256). Its source label c470832b predates the
@@ -24,7 +48,7 @@ The December 28 measurements used the explicit profiles in
 [recorded-modes](../experiments/recorded-modes). Their original hashes
 remain in [run.json](run.json). For the complete pre-selector checkout,
 use Git revision `5886a391a890ece4e15cfaf56694a8e8c03a6f86`.
-The evaluation data and plotting inputs are unchanged.
+The selector change alone left the original measurement files intact.
 
 The December 29 configuration check used two updated Jac files,
 `jac/jaclang/project/config.jac` and

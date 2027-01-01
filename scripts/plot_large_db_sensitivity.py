@@ -16,7 +16,7 @@ POINTS = {
 }
 PANELS = [
     ('database_total', '(a) Database size (GB)'),
-    ('request_scale', '(b) Selected component size'),
+    ('request_scale', '(b) Hierarchy size'),
     ('rtt', '(c) Added RTT (ms)'),
 ]
 STYLES = [('jac-off', 'o', '-'), ('jac-adaptive-wait', '^', '-'), ('jac-adaptive-one-wait', 'D', '--'), ('sequelize_original', 's', ':'), ('reformulator', 'v', '-.'), (DBRIDGE, 'x', '--')]

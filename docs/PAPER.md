@@ -1,10 +1,12 @@
 # Evaluation crosswalk
 
-This map follows the December 30 manuscript working copy based on
-`670c467dee565c51cbcd18fa7720f1b816fcf653`, including the revised
-protocol plot and combined RQ3 figure present locally after that commit.
-The measurements are still from December 28. All archive
-paths below are relative to [the current round](../evidence/2026-12-28-full/).
+The reference manuscript revision is `66f1a14f94f0f43850e1e47b11a71ded1de24664`.
+Archive paths in the table use **Dec** for the [December 28 full study](../evidence/2026-12-28-full/)
+and **Jan** for the [January 1 merged release](../evidence/2027-01-01-visit-limit/).
+The latter keeps December cells outside the retest. Each replacement uses
+three process means from the new configuration. See the
+[retest ledger](../evidence/2027-01-01-visit-limit/audit/paired-processes.csv)
+for their sources, including six references to primary runs.
 Run `python3 -B scripts/verify.py` and then
 `.venv/bin/python -B scripts/replay.py out/replay` from the repository root.
 The latter builds all the items below into a fresh destination.
@@ -17,18 +19,35 @@ and should not be checked against these hashes.
 
 | Item | Scope | Source and archived input | Output |
 |---|---|---|---|
-| Table 2, workloads | 21 workflows on 19 databases | scripts/tables.py, workloads.csv, [database reconstruction](DATABASES.md) | workloads.csv |
-| Table 3, rewrites | 21 original and 42 comparison programs | scripts/check_dbridge.py, scripts/tables.py, baselines/, dbridge/programs.json, dbridge/sites.csv | workloads.csv and the reviewed site ledger |
-| Figure 4, RQ1 | One dynamic workflow for each application | graph-counts/replay.py, graph-counts/graph-counts.csv, scripts/plot_read_grouping.py | access-fusion |
-| Figure 5, RQ2 | 21 workflows, seven series | measurements/protocol-workflows.csv, dbridge/main-7.csv, graph-counts/graph-counts.csv, scripts/plot_protocol_comparison.py | protocol-comparison, client-protocol-time, database-exchanges |
-| Figure 6, sensitivity | Three applications × three axes × three settings × six series | dbridge/supplemental-6.csv, supplemental/process.csv, supplemental/probes.csv, scripts/plot_large_db_sensitivity.py | sensitivity-combined |
-| Figure 7, RQ3 | Five conditional workloads, count MSE and two consumption fractions | measurements/prediction-events.jsonl.gz, results/prediction.csv, results/usage-eval-workflows.csv, scripts/plot_rq3.py | rq3-prediction-utilization |
-| Table 4, HTTP | 21 workflows, four Jac modes | results/operations.csv, results/e2e.csv, graph-counts/graph-counts.csv, scripts/generate_e2e_table.py | e2e-workflows-table.tex |
+| Table 2, workloads | 21 workflows on 19 databases | scripts/tables.py, Dec/workloads.csv, [database reconstruction](DATABASES.md) | workloads.csv |
+| Table 3, rewrites | 21 original and 42 comparison programs | scripts/check_dbridge.py, scripts/tables.py, baselines/, Dec/dbridge/programs.json, Dec/dbridge/sites.csv | workloads.csv and the reviewed site ledger |
+| Figure 4, RQ1 | One dynamic workflow for each application | Dec/graph-counts/replay.py, Dec/graph-counts/graph-counts.csv, scripts/plot_read_grouping.py | access-fusion |
+| Figure 5, RQ2 | 21 workflows, seven series | Jan/protocol/protocol-process.csv, Jan/graph-counts/graph-counts.csv, scripts/plot_protocol_comparison.py | protocol-comparison, client-protocol-time, database-exchanges |
+| Figure 6, sensitivity | Three applications × three axes × three settings × six series | Jan/dbridge/supplemental-6.csv, Jan/audit/paired-processes.csv, Dec/supplemental/process.csv (retained points), scripts/plot_large_db_sensitivity.py | sensitivity-combined |
+| Figure 7, RQ3 | Five conditional workloads, count MSE and two consumption fractions | Dec/measurements/prediction-events.jsonl.gz, Dec/results/prediction.csv, Dec/results/usage-eval-workflows.csv, scripts/plot_rq3.py | rq3-prediction-utilization |
+| Table 4, HTTP | 21 workflows, four Jac modes | Jan/results/e2e-process.csv, Jan/results/e2e.csv, Jan/graph-counts/graph-counts.csv, scripts/generate_e2e_table.py | e2e-workflows-table.tex |
 
 The individual plots `client-protocol-time`, `database-exchanges`,
 `recursive-call-prediction` and `prefetch-utilization` remain available
 for inspection. Use `scripts/replay.py` for the full set. The checksummed
 December 28 rebuild script predates the combined RQ3 figure.
+
+### Which measurements changed?
+
+For Figures 5 and 6 and Table 4, the January replay checks the source
+digests, reconstructs the retimed cells from
+[workflow records](../evidence/2027-01-01-visit-limit/audit/workflows.jsonl.gz)
+and checks the complete merged CSVs. Use the `source` column of each
+process or sensitivity file to identify replacements. Graph memberships
+and the prediction and utilization data in Figures 4 and 7 were retained.
+No new prediction or utilization campaign is implied by the timing update.
+
+At 1,023 groups in OpenFGA, the SQL frontier can grow past the old limit.
+A separate [feedback check](../evidence/2027-01-01-visit-limit/diagnostics/feedback-4096.csv)
+found scopes exceeding the 4,096-activation recording limit. Those scopes
+contributed no training samples. The resulting fallback estimate of one
+means the 20 exchanges for each strategy do not establish a learning gain.
+See [implementation provenance](PROVENANCE.md#january-1-retest).
 
 ## Population and metrics
 
@@ -56,7 +75,8 @@ and contributes three evaluation workflows. The 6.5 GB reference points take
 the first three evaluations from the main study. This matrix omits VW Block.
 The unchanged JDrive and OpenFGA DBridge programs share the original Sequelize
 observations here. Do not count those entries as independent runs. Inspect the
-[reuse ledger](../evidence/2026-12-28-full/dbridge/supplemental-process.csv).
+[December reuse ledger](../evidence/2026-12-28-full/dbridge/supplemental-process.csv)
+and the January retest ledger above.
 
 The evidence package identifies archives by digest and includes per-workflow
 and per-process exports. Workload labels are the stable join keys. A digest

@@ -1,21 +1,34 @@
-"""Use a fresh destination for each replay, preserving prior results."""
+"""Render the merged January evaluation and auxiliary charts to a new directory."""
 
 from pathlib import Path
 import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "evidence/2026-12-28-full"
-if __name__ == "__main__":
-    target = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "out/replay"
+ARCHIVE = ROOT / "evidence/2026-12-28-full"
+RETEST = ROOT / "evidence/2027-01-01-visit-limit"
+
+
+def main(target):
+    if target.exists():
+        raise SystemExit(f"Choose a new output directory: {target}")
+    subprocess.run([sys.executable, "-B", ARCHIVE / "verify.py"], check=True)
     subprocess.run(
-        [sys.executable, "-B", DATA / "rebuild.py", target.resolve()], check=True
+        [sys.executable, "-B", RETEST / "replay.py", "--render", target], check=True
     )
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import plot_rq3
+    import plot_protocol_comparison as protocol
+    import plot_current_results as prediction
+    import plot_prefetch_utilization as utilization
     import tables
 
-    # Keep the checksummed round intact. The current manuscript combines RQ3.
-    plot_rq3.draw(DATA / "results", target)
+    for exchanges in (False, True):
+        protocol.draw(target, exchanges=exchanges, directory=RETEST / "protocol")
+    results = ARCHIVE / "results"
+    prediction.plot_count_error(target, results / "prediction.csv")
+    utilization.draw(utilization.workflow_means(results / "usage-eval-workflows.csv"), target)
     tables.export(target)
     print("Replayed into", target)
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / "out/replay")

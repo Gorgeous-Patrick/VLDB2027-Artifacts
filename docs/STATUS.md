@@ -8,6 +8,24 @@ mentioned in the earlier checks below was retired after revision
 for the authenticated two-host checks and the distinction between historical
 direct invocation tests and the native HTTP path used by the current runner.
 
+## January 1 capacity retest and replay
+
+The [retest](../evidence/2027-01-01-visit-limit/README.md) covers 132 independent
+processes with 4,320 checked responses and six references to primary processes.
+The retest replaces 42 primary protocol rows, 42 primary HTTP rows and
+18 sensitivity means. Some masters used a reduced image recheck, recorded
+in [the image ledger](../evidence/2027-01-01-visit-limit/audit/images.csv).
+This release keeps the standard two-host image verification procedure.
+
+Offline checks passed for the two archives, all 21 grouping replays and
+15 controller tests. A fresh CPython 3.14t virtual environment verified
+the 2,330 source entries and loaded the local module with the 16,384 limit.
+An offline dispatch check matched the documented retest commands against
+all 138 entries by workload, study, point, metric, repeat and mode.
+The four PNGs and Table 4 matched the reference
+[checksums](paper-outputs.sha256). The January replay does not run PostgreSQL
+or repeat the other December measurements.
+
 ## Live campaign checks, December 29
 
 The [development check log](live-checks.json) identifies 19 completed
@@ -42,7 +60,7 @@ checker after integration.
   end-to-end performance or live data at full scale.
 * The full dispatch test replaces the services and checks the unique job and
   reference keys. The complete 1,386-process study, including all 21 large
-  workload runs, has not been rerun with this launcher. Reserve dedicated
+  workload runs, had not been rerun with this launcher as of December 29. Reserve dedicated
   storage and keep long runs independent of interactive terminal lifetimes.
 
 Recheck the controller and the archived grouping evidence from the checkout.

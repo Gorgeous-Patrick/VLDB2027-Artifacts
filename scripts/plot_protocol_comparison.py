@@ -159,7 +159,7 @@ def draw_combined(output, *, data=None, parent=None, directory=None):
     plt.close(fig)
 
 if __name__ == "__main__":
-    directory = ROOT / "evidence/2026-12-28-full/protocol"
+    directory = ROOT / "evidence/2027-01-01-visit-limit/protocol"
     output = ROOT / "figures"
     draw(output, exchanges=False, directory=directory)
     draw(output, exchanges=True, directory=directory)
